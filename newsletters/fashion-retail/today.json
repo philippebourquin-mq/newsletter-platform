@@ -1,53 +1,44 @@
 {
-  "date": "2026-11-28",
-  "date_longue": "Samedi 28 novembre 2026",
-  "chapeau": "Édition du Samedi 28 novembre 2026.",
+  "date": "2026-11-29",
+  "date_longue": "Dimanche 29 novembre 2026",
+  "chapeau": "Édition du Dimanche 29 novembre 2026.",
   "news": [
     {
-      "id": "2026-11-28-001",
+      "id": "2026-11-29-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "🔄 multi-sources",
-      "titre": "GFA puts cross-industry collaboration at centre of 2027 Copenhagen summit",
+      "confiance": "✅ source primaire",
+      "titre": "Meta launches AI shopping agent Muse in UK",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "Just Style",
-          "url": "https://www.just-style.com/news/gfa-2027-copenhagen-summit/"
-        },
-        {
-          "nom": "Just Style",
-          "url": "https://www.just-style.com/news/ftct-liz-jewitt-cross-ambassador-industry/"
+          "url": "https://www.just-style.com/news/meta-muse-ai-agent/"
         }
       ]
     },
     {
-      "id": "2026-11-28-002",
+      "id": "2026-11-29-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Why Small Brands Have to Talk Honestly About Prices",
+      "titre": "Japan-backed project gears Ethiopian factories up for tougher global sourcing rules",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "Just Style",
-          "url": "https://www.just-style.com/comment/why-small-brands-have-to-talk-honestly-about-prices/"
+          "url": "https://www.just-style.com/news/japan-backed-project-gears-ethiopian-factories-up-for-tougher-global-sourcing-rules/"
         }
       ]
     }
   ],
   "radar": [
     {
-      "titre": "Meta launches AI shopping agent Muse in UK",
+      "titre": "Black Friday, Cyber Monday shopping projected to slip",
       "desc": "",
-      "url": "https://www.just-style.com/news/meta-muse-ai-agent/"
-    },
-    {
-      "titre": "Japan-backed project gears Ethiopian factories up for tougher global sourcing rules",
-      "desc": "",
-      "url": "https://www.just-style.com/news/japan-backed-project-gears-ethiopian-factories-up-for-tougher-global-sourcing-rules/"
+      "url": "https://www.retaildive.com/news/black-friday-cyber-monday-shopping-projected-to-slip/875473/"
     },
     {
       "titre": "Beyond the Runway: How Technology Is Reshaping British Fashion",
@@ -63,6 +54,11 @@
       "titre": "Shein agrees to $100m settlement over US allegations",
       "desc": "",
       "url": "https://www.just-style.com/news/shein-agrees-to-10m-settlement-over-us-allegations/"
+    },
+    {
+      "titre": "Bangladesh wage dispute erupts as union leaders arrested",
+      "desc": "",
+      "url": "https://www.just-style.com/news/bangladesh-wage-dispute-erupts-as-union-leaders-arrested/"
     }
   ]
 }
