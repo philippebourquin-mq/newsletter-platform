@@ -1,44 +1,54 @@
 {
-  "date": "2026-11-28",
-  "date_longue": "Samedi 28 novembre 2026",
-  "chapeau": "Édition du Samedi 28 novembre 2026.",
+  "date": "2026-11-29",
+  "date_longue": "Dimanche 29 novembre 2026",
+  "chapeau": "Édition du Dimanche 29 novembre 2026.",
   "news": [
     {
-      "id": "2026-11-28-001",
+      "id": "2026-11-29-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "✅ source primaire",
-      "titre": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+      "titre": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "The Decoder",
-          "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/"
+          "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
         }
-      ],
-      "rebond_de": {
-        "titre": "OCR models now digitize a million pages for under $130 as costs drop fivefold in 18 months",
-        "date": "2026-11-21"
-      }
+      ]
     },
     {
-      "id": "2026-11-28-002",
+      "id": "2026-11-29-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "✅ source primaire",
-      "titre": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
+      "confiance": "🔄 multi-sources",
+      "titre": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "The Decoder",
-          "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/"
+          "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/"
+        },
+        {
+          "nom": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "titre": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
+      "desc": "",
+      "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/"
+    },
+    {
+      "titre": "Anthropic study shows the hardest part of adopting AI at work has little to do with learning the tools",
+      "desc": "",
+      "url": "https://the-decoder.com/anthropic-study-shows-the-hardest-part-of-adopting-ai-at-work-has-little-to-do-with-learning-the-tools/"
+    },
     {
       "titre": "Cutting-edge prosthetics allow researchers to probe the human mind",
       "desc": "",
@@ -58,16 +68,6 @@
       "titre": "Yooka-Laylee’s free upgrade is skipping Xbox",
       "desc": "",
       "url": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox"
-    },
-    {
-      "titre": "Anthropic researcher stands by his AI-assisted Riemann proof but owns up to \"stupid things\" in the rollout",
-      "desc": "",
-      "url": "https://the-decoder.com/anthropic-researcher-stands-by-his-ai-assisted-riemann-proof-but-owns-up-to-stupid-things-in-the-rollout/"
-    },
-    {
-      "titre": "X is finally getting its first parental controls",
-      "desc": "",
-      "url": "https://www.theverge.com/news/1043078/x-parental-controls-features"
     }
   ]
 }

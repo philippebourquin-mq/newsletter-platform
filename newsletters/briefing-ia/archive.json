@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-11-29",
+    "date_longue": "Dimanche 29 novembre 2026",
+    "fichier": "newsletter-2026-11-29.html",
+    "is_today": true,
+    "categories": [
+      "fonctionnel"
+    ],
+    "news": [
+      {
+        "titre": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      },
+      {
+        "titre": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "date_longue": "Samedi 28 novembre 2026",
     "fichier": "newsletter-2026-11-28.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "fonctionnel"
     ],
