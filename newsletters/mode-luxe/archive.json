@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-11-30",
+    "date_longue": "Lundi 30 novembre 2026",
+    "fichier": "newsletter-2026-11-30.html",
+    "is_today": true,
+    "categories": [
+      "tendances"
+    ],
+    "news": [
+      {
+        "titre": "Climax Books Founder Isabella Burley Shares Her Top Books Just in Time for the Holidays",
+        "categorie": "tendances",
+        "label": "Tendances"
+      },
+      {
+        "titre": "Hollywood Trainer Jason Walsh on What It Really Takes to Get in Shape",
+        "categorie": "tendances",
+        "label": "Tendances"
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "date_longue": "Dimanche 29 novembre 2026",
     "fichier": "newsletter-2026-11-29.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "tendances"
     ],
