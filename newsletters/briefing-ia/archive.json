@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-11-30",
+    "date_longue": "Lundi 30 novembre 2026",
+    "fichier": "newsletter-2026-11-30.html",
+    "is_today": true,
+    "categories": [
+      "fonctionnel"
+    ],
+    "news": [
+      {
+        "titre": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      },
+      {
+        "titre": "AI learns from us. How can we learn from AI?",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "date_longue": "Dimanche 29 novembre 2026",
     "fichier": "newsletter-2026-11-29.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "fonctionnel"
     ],

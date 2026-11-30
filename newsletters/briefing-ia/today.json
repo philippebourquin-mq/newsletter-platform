@@ -1,73 +1,77 @@
 {
-  "date": "2026-11-29",
-  "date_longue": "Dimanche 29 novembre 2026",
-  "chapeau": "Édition du Dimanche 29 novembre 2026.",
+  "date": "2026-11-30",
+  "date_longue": "Lundi 30 novembre 2026",
+  "chapeau": "Édition du Lundi 30 novembre 2026.",
   "news": [
     {
-      "id": "2026-11-29-001",
+      "id": "2026-11-30-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "✅ source primaire",
-      "titre": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+      "confiance": "🔄 multi-sources",
+      "titre": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "The Decoder",
-          "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
+          "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/"
+        },
+        {
+          "nom": "The Decoder",
+          "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/"
         }
-      ]
+      ],
+      "rebond_de": {
+        "titre": "OpenAI’s data suggests that frontier models are hiding their thoughts because developers optimize for capability and compute",
+        "date": "2026-11-16"
+      }
     },
     {
-      "id": "2026-11-29-002",
+      "id": "2026-11-30-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "🔄 multi-sources",
-      "titre": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
+      "confiance": "✅ source primaire",
+      "titre": "AI learns from us. How can we learn from AI?",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "The Decoder",
-          "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/"
-        },
-        {
-          "nom": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+          "nom": "MIT Technology Review - AI",
+          "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/"
         }
       ]
     }
   ],
   "radar": [
     {
-      "titre": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
+      "titre": "Hackers breached the US Air Force's flagship Cloud One platform, report says",
       "desc": "",
-      "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/"
+      "url": "https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says/"
     },
     {
-      "titre": "Anthropic study shows the hardest part of adopting AI at work has little to do with learning the tools",
+      "titre": "Edge AI in wonderland",
       "desc": "",
-      "url": "https://the-decoder.com/anthropic-study-shows-the-hardest-part-of-adopting-ai-at-work-has-little-to-do-with-learning-the-tools/"
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
     },
     {
-      "titre": "Cutting-edge prosthetics allow researchers to probe the human mind",
+      "titre": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
       "desc": "",
-      "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/"
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
     },
     {
-      "titre": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
+      "titre": "Whatever you do with AI, don’t use it to secretly record your dates",
       "desc": "",
-      "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale"
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
     },
     {
-      "titre": "This purple electric Chinese minivan can go up to 559 miles on a charge",
+      "titre": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
       "desc": "",
-      "url": "https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge"
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
     },
     {
-      "titre": "Yooka-Laylee’s free upgrade is skipping Xbox",
+      "titre": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
       "desc": "",
-      "url": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox"
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
     }
   ]
 }
