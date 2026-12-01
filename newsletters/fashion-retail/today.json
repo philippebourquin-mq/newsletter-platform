@@ -1,40 +1,66 @@
 {
-  "date": "2026-11-30",
-  "date_longue": "Lundi 30 novembre 2026",
-  "chapeau": "Édition du Lundi 30 novembre 2026.",
+  "date": "2026-12-01",
+  "date_longue": "Mardi 1 décembre 2026",
+  "chapeau": "Édition du Mardi 1 décembre 2026.",
   "news": [
     {
-      "id": "2026-11-30-001",
+      "id": "2026-12-01-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "✅ source primaire",
-      "titre": "From Nobody’s Child to Superdry: Seven brands investing in UK outlets",
+      "confiance": "🔄 multi-sources",
+      "titre": "Lidl to open 36 stores in 90 days and create more than 1,350 jobs",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "Retail Gazette",
-          "url": "https://www.retailgazette.co.uk/blog/2026/11/brands-investing-in-uk-outlets/"
+          "url": "https://www.retailgazette.co.uk/blog/2026/11/lidl-to-open-36-stores-in-90-days-and-create-more-than-1350-jobs/"
+        },
+        {
+          "nom": "Just Style",
+          "url": "https://www.just-style.com/features/uk-reindustrialisation-needs-more-than-a-government-promise/"
+        },
+        {
+          "nom": "Retail Gazette",
+          "url": "https://www.retailgazette.co.uk/blog/2026/12/tg-jones-close-100-more-stores/"
         }
-      ]
+      ],
+      "rebond_de": {
+        "titre": "Artiso raises more than $3.4m in pre-seed funding for AI fashion platform",
+        "date": "2026-11-19"
+      }
     },
     {
-      "id": "2026-11-30-002",
+      "id": "2026-12-01-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "✅ source primaire",
-      "titre": "IN PICTURES packable jacket K-Way opens Covent Garden flagship",
+      "confiance": "🔄 multi-sources",
+      "titre": "Waitrose online party food sales jump 68 per cent as shoppers start Christmas early",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "Retail Gazette",
-          "url": "https://www.retailgazette.co.uk/blog/2026/11/in-pictures-packable-jacket-k-way-opens-covent-garden-flagship/"
+          "url": "https://www.retailgazette.co.uk/blog/2026/11/waitrose-online-party-food-sales-jump-68-per-cent-as-shoppers-start-christmas-early/"
+        },
+        {
+          "nom": "Retail Dive",
+          "url": "https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "titre": "Swimwear brand Summersalt shuts down",
+      "desc": "",
+      "url": "https://www.retaildive.com/news/dtc-swimwear-brand-summersalt-shuts-down/875998/"
+    },
+    {
+      "titre": "Skims hires familiar face for first marketing chief as brand scales globally",
+      "desc": "",
+      "url": "https://www.retaildive.com/news/skims-hires-first-chief-marketing-officer-j-crew-vet-julia-collier/875980/"
+    },
     {
       "titre": "Poundland owner sought extra £7.5m upfront in failed rescue talks",
       "desc": "",
@@ -46,19 +72,9 @@
       "url": "https://www.retailgazette.co.uk/blog/2026/11/jellycat-opens-ambitious-restaurant-activation-at-harrods/"
     },
     {
-      "titre": "Waitrose online party food sales jump 68 per cent as shoppers start Christmas early",
-      "desc": "",
-      "url": "https://www.retailgazette.co.uk/blog/2026/11/waitrose-online-party-food-sales-jump-68-per-cent-as-shoppers-start-christmas-early/"
-    },
-    {
       "titre": "Sainsbury’s apologises after staff wrongly ban shopper over facial recognition alert",
       "desc": "",
       "url": "https://www.retailgazette.co.uk/blog/2026/11/sainsburys-staff-ban-shopper/"
-    },
-    {
-      "titre": "Poundland owes suppliers £65m after collapse into administration",
-      "desc": "",
-      "url": "https://www.retailgazette.co.uk/blog/2026/11/poundland-owes-suppliers-65m-after-collapse-into-administration/"
     }
   ]
 }
