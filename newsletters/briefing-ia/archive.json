@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-01",
+    "date_longue": "Mardi 1 décembre 2026",
+    "fichier": "newsletter-2026-12-01.html",
+    "is_today": true,
+    "categories": [
+      "fonctionnel"
+    ],
+    "news": [
+      {
+        "titre": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      },
+      {
+        "titre": "Building the next cognitive network",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "date_longue": "Lundi 30 novembre 2026",
     "fichier": "newsletter-2026-11-30.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "fonctionnel"
     ],
