@@ -3426,27 +3426,53 @@
       "nom": "WWD",
       "url": "https://wwd.com/beauty-industry-news/wellness/jason-walsh-trainer-matt-damon-jessica-biel-pedro-pascal-fitness-tips-1239411775/",
       "ajoute_le": "2026-11-30"
+    },
+    {
+      "nom": "WWD",
+      "url": "https://wwd.com/business-news/business-features/china-wto-fashion-future-trade-consumers-1239468613/",
+      "ajoute_le": "2026-12-01"
+    },
+    {
+      "nom": "WWD",
+      "url": "https://wwd.com/sourcing-journal/industry-news/osca-open-source-color-forecasting-fashion-textiles-2-1239469934/",
+      "ajoute_le": "2026-12-01"
+    },
+    {
+      "nom": "Numéro Magazine",
+      "url": "https://numero.com/culture/series/serie-orgueil-et-prejuges-netflix-avec-emma-corrin-et-olivia-colman/",
+      "ajoute_le": "2026-12-01"
+    },
+    {
+      "nom": "Numéro Magazine",
+      "url": "https://numero.com/culture/cinema/qui-est-emma-corrin-actrice-de-nosferatu-et-deadpool-et-wolverine/",
+      "ajoute_le": "2026-12-01"
     }
   ],
-  "derniere_maj": "2026-11-30",
+  "derniere_maj": "2026-12-01",
   "sources_candidates": [
     {
       "nom": "WWD",
       "domaine": "wwd.com",
       "url": "https://wwd.com",
-      "occurrences": 53
+      "occurrences": 42
     },
     {
       "nom": "Numéro Magazine",
       "domaine": "numero.com",
       "url": "https://numero.com",
-      "occurrences": 32
+      "occurrences": 31
     },
     {
       "nom": "Luxury Daily",
       "domaine": "www.luxurydaily.com",
       "url": "https://www.luxurydaily.com",
-      "occurrences": 5
+      "occurrences": 10
+    },
+    {
+      "nom": "Figaro Mode",
+      "domaine": "madame.lefigaro.fr",
+      "url": "https://madame.lefigaro.fr",
+      "occurrences": 3
     }
   ]
 }
