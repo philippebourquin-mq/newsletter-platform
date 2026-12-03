@@ -1,80 +1,76 @@
 {
-  "date": "2026-12-01",
-  "date_longue": "Mardi 1 décembre 2026",
-  "chapeau": "Édition du Mardi 1 décembre 2026.",
+  "date": "2026-12-03",
+  "date_longue": "Jeudi 3 décembre 2026",
+  "chapeau": "Édition du Jeudi 3 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-01-001",
+      "id": "2026-12-03-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "🔄 multi-sources",
-      "titre": "Lidl to open 36 stores in 90 days and create more than 1,350 jobs",
+      "titre": "Black Friday, Cyber Monday shopping projected to slip",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Retail Gazette",
-          "url": "https://www.retailgazette.co.uk/blog/2026/11/lidl-to-open-36-stores-in-90-days-and-create-more-than-1350-jobs/"
+          "nom": "Retail Dive",
+          "url": "https://www.retaildive.com/news/black-friday-cyber-monday-shopping-projected-to-slip/875473/"
         },
         {
-          "nom": "Just Style",
-          "url": "https://www.just-style.com/features/uk-reindustrialisation-needs-more-than-a-government-promise/"
+          "nom": "Retail Dive",
+          "url": "https://www.retaildive.com/news/winners-and-losers-black-friday-2026/875821/"
         },
         {
-          "nom": "Retail Gazette",
-          "url": "https://www.retailgazette.co.uk/blog/2026/12/tg-jones-close-100-more-stores/"
-        }
-      ],
-      "rebond_de": {
-        "titre": "Artiso raises more than $3.4m in pre-seed funding for AI fashion platform",
-        "date": "2026-11-19"
-      }
-    },
-    {
-      "id": "2026-12-01-002",
-      "num": 2,
-      "categorie": "tendances",
-      "label": "Tendances",
-      "confiance": "🔄 multi-sources",
-      "titre": "Waitrose online party food sales jump 68 per cent as shoppers start Christmas early",
-      "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
-      "sources": [
-        {
-          "nom": "Retail Gazette",
-          "url": "https://www.retailgazette.co.uk/blog/2026/11/waitrose-online-party-food-sales-jump-68-per-cent-as-shoppers-start-christmas-early/"
+          "nom": "Retail Dive",
+          "url": "https://www.retaildive.com/news/nrf-holiday-retail-sales-forecast-record-black-friday-shopping/876006/"
         },
         {
           "nom": "Retail Dive",
           "url": "https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/"
         }
       ]
+    },
+    {
+      "id": "2026-12-03-002",
+      "num": 2,
+      "categorie": "tendances",
+      "label": "Tendances",
+      "confiance": "✅ source primaire",
+      "titre": "Swimwear brand Summersalt shuts down",
+      "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
+      "sources": [
+        {
+          "nom": "Retail Dive",
+          "url": "https://www.retaildive.com/news/dtc-swimwear-brand-summersalt-shuts-down/875998/"
+        }
+      ]
     }
   ],
   "radar": [
-    {
-      "titre": "Swimwear brand Summersalt shuts down",
-      "desc": "",
-      "url": "https://www.retaildive.com/news/dtc-swimwear-brand-summersalt-shuts-down/875998/"
-    },
     {
       "titre": "Skims hires familiar face for first marketing chief as brand scales globally",
       "desc": "",
       "url": "https://www.retaildive.com/news/skims-hires-first-chief-marketing-officer-j-crew-vet-julia-collier/875980/"
     },
     {
-      "titre": "Poundland owner sought extra £7.5m upfront in failed rescue talks",
+      "titre": "Authentic Brands acquires O’Neill IP",
       "desc": "",
-      "url": "https://www.retailgazette.co.uk/blog/2026/11/poundland-owner-sought-extra-7-5m-upfront-in-failed-rescue-talks/"
+      "url": "https://www.just-style.com/news/authentic-brands-acquires-oneill-ip/"
     },
     {
-      "titre": "Jellycat opens ambitious restaurant activation at Harrods",
+      "titre": "Former RadioShack owners ordered to pay SEC over $6.6M",
       "desc": "",
-      "url": "https://www.retailgazette.co.uk/blog/2026/11/jellycat-opens-ambitious-restaurant-activation-at-harrods/"
+      "url": "https://www.retaildive.com/news/retail-ecommerce-ventures-pay-sec-over-6-million-tai-lopez/876148/"
     },
     {
-      "titre": "Sainsbury’s apologises after staff wrongly ban shopper over facial recognition alert",
+      "titre": "Macy’s hits its stride",
       "desc": "",
-      "url": "https://www.retailgazette.co.uk/blog/2026/11/sainsburys-staff-ban-shopper/"
+      "url": "https://www.retaildive.com/news/macys-hits-its-stride-q3/876122/"
+    },
+    {
+      "titre": "Signet is focused on value this holiday season. And it’s working.",
+      "desc": "",
+      "url": "https://www.retaildive.com/news/signet-value-focus-holiday-season/876140/"
     }
   ]
 }
