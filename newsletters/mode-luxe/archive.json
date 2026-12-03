@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-03",
+    "date_longue": "Jeudi 3 décembre 2026",
+    "fichier": "newsletter-2026-12-03.html",
+    "is_today": true,
+    "categories": [
+      "tendances"
+    ],
+    "news": [
+      {
+        "titre": "Louis Vuitton presents 2026 holiday campaign",
+        "categorie": "tendances",
+        "label": "Tendances"
+      },
+      {
+        "titre": "Meet JYT, the Gen Alpha Boy Band Who Are Gap’s First ‘Fashiontainment’ Partner",
+        "categorie": "tendances",
+        "label": "Tendances"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "date_longue": "Mardi 1 décembre 2026",
     "fichier": "newsletter-2026-12-01.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "tendances"
     ],
