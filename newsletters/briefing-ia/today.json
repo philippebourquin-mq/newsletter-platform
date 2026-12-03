@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-01",
-  "date_longue": "Mardi 1 décembre 2026",
-  "chapeau": "Édition du Mardi 1 décembre 2026.",
+  "date": "2026-12-03",
+  "date_longue": "Jeudi 3 décembre 2026",
+  "chapeau": "Édition du Jeudi 3 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-01-001",
+      "id": "2026-12-03-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "🔄 multi-sources",
-      "titre": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models",
+      "titre": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "The Decoder",
-          "url": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/"
+          "nom": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
         },
         {
-          "nom": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+          "nom": "The Rundown AI (Rowan Cheung)",
+          "url": "https://www.therundown.ai/articles/amazon-the-open-weight-ai-lab"
         },
         {
           "nom": "The Decoder",
-          "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/"
+          "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/"
         }
       ],
       "rebond_de": {
@@ -31,51 +31,51 @@
       }
     },
     {
-      "id": "2026-12-01-002",
+      "id": "2026-12-03-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "✅ source primaire",
-      "titre": "Building the next cognitive network",
+      "titre": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "MIT Technology Review - AI",
-          "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
+          "nom": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
         }
       ]
     }
   ],
   "radar": [
     {
-      "titre": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "titre": "GameStop is auctioning off the ‘Game Informer Vault’",
       "desc": "",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+      "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction"
     },
     {
-      "titre": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "titre": "The iPhone Duo might have more hinge issues",
       "desc": "",
-      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
+      "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs"
     },
     {
-      "titre": "Huang defends China chip strategy, denies national security violations",
+      "titre": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
       "desc": "",
-      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+      "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed"
     },
     {
-      "titre": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
+      "titre": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
       "desc": "",
-      "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/"
+      "url": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale"
     },
     {
-      "titre": "GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap",
+      "titre": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
       "desc": "",
-      "url": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/"
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2"
     },
     {
-      "titre": "Meta is launching a new app to help you find local events",
+      "titre": "The demand for frontier intelligence",
       "desc": "",
-      "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app"
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
     }
   ]
 }

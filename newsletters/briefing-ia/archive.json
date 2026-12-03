@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-03",
+    "date_longue": "Jeudi 3 décembre 2026",
+    "fichier": "newsletter-2026-12-03.html",
+    "is_today": true,
+    "categories": [
+      "fonctionnel"
+    ],
+    "news": [
+      {
+        "titre": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      },
+      {
+        "titre": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "date_longue": "Mardi 1 décembre 2026",
     "fichier": "newsletter-2026-12-01.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "fonctionnel"
     ],
