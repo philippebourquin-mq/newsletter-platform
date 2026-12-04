@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-04",
+    "date_longue": "Vendredi 4 décembre 2026",
+    "fichier": "newsletter-2026-12-04.html",
+    "is_today": true,
+    "categories": [
+      "fonctionnel"
+    ],
+    "news": [
+      {
+        "titre": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      },
+      {
+        "titre": "How renewables can work together for cheaper power",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "date_longue": "Jeudi 3 décembre 2026",
     "fichier": "newsletter-2026-12-03.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "fonctionnel"
     ],

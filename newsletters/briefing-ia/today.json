@@ -1,81 +1,77 @@
 {
-  "date": "2026-12-03",
-  "date_longue": "Jeudi 3 décembre 2026",
-  "chapeau": "Édition du Jeudi 3 décembre 2026.",
+  "date": "2026-12-04",
+  "date_longue": "Vendredi 4 décembre 2026",
+  "chapeau": "Édition du Vendredi 4 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-03-001",
+      "id": "2026-12-04-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "🔄 multi-sources",
-      "titre": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "titre": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
-        },
-        {
-          "nom": "The Rundown AI (Rowan Cheung)",
-          "url": "https://www.therundown.ai/articles/amazon-the-open-weight-ai-lab"
+          "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
         },
         {
           "nom": "The Decoder",
-          "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/"
+          "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/"
         }
-      ],
-      "rebond_de": {
-        "titre": "PrismML shrinks a 54 GB language model to 5.9 GB by reducing every weight to just three possible values",
-        "date": "2026-11-25"
-      }
+      ]
     },
     {
-      "id": "2026-12-03-002",
+      "id": "2026-12-04-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "✅ source primaire",
-      "titre": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "confiance": "🔄 multi-sources",
+      "titre": "How renewables can work together for cheaper power",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+          "nom": "MIT Technology Review - AI",
+          "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/"
+        },
+        {
+          "nom": "MIT Technology Review - AI",
+          "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/"
         }
       ]
     }
   ],
   "radar": [
     {
-      "titre": "GameStop is auctioning off the ‘Game Informer Vault’",
+      "titre": "Vibe-coding startups look to advertising for growth, but spam risks loom",
       "desc": "",
-      "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction"
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
     },
     {
-      "titre": "The iPhone Duo might have more hinge issues",
+      "titre": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
       "desc": "",
-      "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs"
+      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
     },
     {
-      "titre": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
+      "titre": "Silicon Valley, is this your king?",
       "desc": "",
-      "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
     },
     {
-      "titre": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
+      "titre": "Rumors of the encryption AI apocalypse keep coming",
       "desc": "",
-      "url": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
     },
     {
-      "titre": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "titre": "Anthropic researcher stands by his AI-assisted Riemann proof but owns up to \"stupid things\" in the rollout",
       "desc": "",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+      "url": "https://the-decoder.com/anthropic-researcher-stands-by-his-ai-assisted-riemann-proof-but-owns-up-to-stupid-things-in-the-rollout/"
     },
     {
-      "titre": "The demand for frontier intelligence",
+      "titre": "Pinterest will now let parents limit the AI-generated content their teens see",
       "desc": "",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+      "url": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see/"
     }
   ]
 }
