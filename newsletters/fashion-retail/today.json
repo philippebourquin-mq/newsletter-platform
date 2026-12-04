@@ -1,76 +1,72 @@
 {
-  "date": "2026-12-03",
-  "date_longue": "Jeudi 3 décembre 2026",
-  "chapeau": "Édition du Jeudi 3 décembre 2026.",
+  "date": "2026-12-04",
+  "date_longue": "Vendredi 4 décembre 2026",
+  "chapeau": "Édition du Vendredi 4 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-03-001",
+      "id": "2026-12-04-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "🔄 multi-sources",
-      "titre": "Black Friday, Cyber Monday shopping projected to slip",
+      "titre": "Poundland owner sought extra £7.5m upfront in failed rescue talks",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Retail Dive",
-          "url": "https://www.retaildive.com/news/black-friday-cyber-monday-shopping-projected-to-slip/875473/"
+          "nom": "Retail Gazette",
+          "url": "https://www.retailgazette.co.uk/blog/2026/11/poundland-owner-sought-extra-7-5m-upfront-in-failed-rescue-talks/"
         },
         {
-          "nom": "Retail Dive",
-          "url": "https://www.retaildive.com/news/winners-and-losers-black-friday-2026/875821/"
-        },
-        {
-          "nom": "Retail Dive",
-          "url": "https://www.retaildive.com/news/nrf-holiday-retail-sales-forecast-record-black-friday-shopping/876006/"
-        },
-        {
-          "nom": "Retail Dive",
-          "url": "https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/"
+          "nom": "Retail Gazette",
+          "url": "https://www.retailgazette.co.uk/blog/2026/12/mps-call-poundland-owner-back-to-parliament-over-collapse/"
         }
       ]
     },
     {
-      "id": "2026-12-03-002",
+      "id": "2026-12-04-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "✅ source primaire",
-      "titre": "Swimwear brand Summersalt shuts down",
+      "confiance": "🔄 multi-sources",
+      "titre": "Inditex Q3 sales accelerate amid Middle East freight cost pressure",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Retail Dive",
-          "url": "https://www.retaildive.com/news/dtc-swimwear-brand-summersalt-shuts-down/875998/"
+          "nom": "Just Style",
+          "url": "https://www.just-style.com/news/inditex-q3-result-2026/"
+        },
+        {
+          "nom": "Retail Gazette",
+          "url": "https://www.retailgazette.co.uk/blog/2026/12/zara-owner-inditex-lifts-nine-month-sales-to-e30-5bn-as-profits-rise/"
         }
       ]
     }
   ],
   "radar": [
     {
+      "titre": "Could more store associates solve Dollar General’s FTC woes?",
+      "desc": "",
+      "url": "https://www.retaildive.com/news/dollar-general-store-associates-solve-ftc-pricing-lawsuit-q3-earnings/876285/"
+    },
+    {
+      "titre": "Allbirds owner acquires Toms in joint venture with Iconix",
+      "desc": "",
+      "url": "https://www.retaildive.com/news/toms-footwear-brand-acquired-iconix-allbirds-owner-american-exchange-group/876268/"
+    },
+    {
+      "titre": "CircKit tool helps fashion brands track French eco-scores and fees",
+      "desc": "",
+      "url": "https://www.just-style.com/news/circkit-tool-france-fashion/"
+    },
+    {
+      "titre": "Tenue champêtre pour femme, quelles matières et quelles chaussures choisir ?",
+      "desc": "",
+      "url": "https://www.journaldutextile.com/tenue-champetre-femme"
+    },
+    {
       "titre": "Skims hires familiar face for first marketing chief as brand scales globally",
       "desc": "",
       "url": "https://www.retaildive.com/news/skims-hires-first-chief-marketing-officer-j-crew-vet-julia-collier/875980/"
-    },
-    {
-      "titre": "Authentic Brands acquires O’Neill IP",
-      "desc": "",
-      "url": "https://www.just-style.com/news/authentic-brands-acquires-oneill-ip/"
-    },
-    {
-      "titre": "Former RadioShack owners ordered to pay SEC over $6.6M",
-      "desc": "",
-      "url": "https://www.retaildive.com/news/retail-ecommerce-ventures-pay-sec-over-6-million-tai-lopez/876148/"
-    },
-    {
-      "titre": "Macy’s hits its stride",
-      "desc": "",
-      "url": "https://www.retaildive.com/news/macys-hits-its-stride-q3/876122/"
-    },
-    {
-      "titre": "Signet is focused on value this holiday season. And it’s working.",
-      "desc": "",
-      "url": "https://www.retaildive.com/news/signet-value-focus-holiday-season/876140/"
     }
   ]
 }
