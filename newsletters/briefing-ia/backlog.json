@@ -1,5 +1,55 @@
 [
   {
+    "titre": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+    "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+    "categorie": "fonctionnel",
+    "label": "Fonctionnel",
+    "sources": [
+      {
+        "nom": "The Decoder",
+        "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/"
+      }
+    ],
+    "score": 42.5,
+    "body": ""
+  },
+  {
+    "titre": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+    "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+    "categorie": "fonctionnel",
+    "label": "Fonctionnel",
+    "sources": [
+      {
+        "nom": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+      },
+      {
+        "nom": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+      }
+    ],
+    "score": 38.2,
+    "body": ""
+  },
+  {
+    "titre": "Cutting-edge prosthetics allow researchers to probe the human mind",
+    "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
+    "categorie": "fonctionnel",
+    "label": "Fonctionnel",
+    "sources": [
+      {
+        "nom": "MIT Technology Review - AI",
+        "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/"
+      },
+      {
+        "nom": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/qwen4"
+      }
+    ],
+    "score": 37.2,
+    "body": ""
+  },
+  {
     "titre": "Vibe-coding startups look to advertising for growth, but spam risks loom",
     "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
     "categorie": "fonctionnel",
@@ -10,7 +60,21 @@
         "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
       }
     ],
-    "score": 42.5,
+    "score": 36.1,
+    "body": ""
+  },
+  {
+    "titre": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "categorie": "fonctionnel",
+    "label": "Fonctionnel",
+    "sources": [
+      {
+        "nom": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+      }
+    ],
+    "score": 35.7,
     "body": ""
   },
   {
@@ -24,7 +88,7 @@
         "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
       }
     ],
-    "score": 42.0,
+    "score": 35.7,
     "body": ""
   },
   {
@@ -38,7 +102,7 @@
         "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
       }
     ],
-    "score": 42.0,
+    "score": 35.7,
     "body": ""
   },
   {
@@ -52,7 +116,21 @@
         "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
       }
     ],
-    "score": 42.0,
+    "score": 35.7,
+    "body": ""
+  },
+  {
+    "titre": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+    "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+    "categorie": "fonctionnel",
+    "label": "Fonctionnel",
+    "sources": [
+      {
+        "nom": "The Verge AI",
+        "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+      }
+    ],
+    "score": 35.2,
     "body": ""
   },
   {
@@ -74,7 +152,7 @@
         "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/"
       }
     ],
-    "score": 37.3,
+    "score": 31.7,
     "body": ""
   },
   {
@@ -96,7 +174,7 @@
         "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
       }
     ],
-    "score": 36.5,
+    "score": 31.0,
     "body": ""
   },
   {
@@ -110,7 +188,7 @@
         "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction"
       }
     ],
-    "score": 35.9,
+    "score": 30.5,
     "body": ""
   },
   {
@@ -124,7 +202,7 @@
         "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs"
       }
     ],
-    "score": 35.9,
+    "score": 30.5,
     "body": ""
   },
   {
@@ -138,7 +216,7 @@
         "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed"
       }
     ],
-    "score": 35.9,
+    "score": 30.5,
     "body": ""
   },
   {
@@ -152,7 +230,7 @@
         "url": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale"
       }
     ],
-    "score": 35.9,
+    "score": 30.5,
     "body": ""
   },
   {
@@ -166,7 +244,7 @@
         "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
       }
     ],
-    "score": 35.7,
+    "score": 30.3,
     "body": ""
   },
   {
@@ -180,21 +258,7 @@
         "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/"
       }
     ],
-    "score": 35.7,
-    "body": ""
-  },
-  {
-    "titre": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
-    "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
-    "categorie": "fonctionnel",
-    "label": "Fonctionnel",
-    "sources": [
-      {
-        "nom": "The Decoder",
-        "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/"
-      }
-    ],
-    "score": 35.7,
+    "score": 30.3,
     "body": ""
   },
   {
@@ -208,7 +272,7 @@
         "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/"
       }
     ],
-    "score": 35.7,
+    "score": 30.3,
     "body": ""
   },
   {
@@ -222,7 +286,7 @@
         "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming"
       }
     ],
-    "score": 35.2,
+    "score": 29.9,
     "body": ""
   },
   {
@@ -236,7 +300,7 @@
         "url": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026"
       }
     ],
-    "score": 35.2,
+    "score": 29.9,
     "body": ""
   },
   {
@@ -250,7 +314,7 @@
         "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
       }
     ],
-    "score": 35.2,
+    "score": 29.9,
     "body": ""
   },
   {
@@ -264,7 +328,105 @@
         "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders"
       }
     ],
-    "score": 35.2,
+    "score": 29.9,
+    "body": ""
+  },
+  {
+    "titre": "The biggest obstacle to runaway AI is paying for compute",
+    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "categorie": "fonctionnel",
+    "label": "Fonctionnel",
+    "sources": [
+      {
+        "nom": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+      }
+    ],
+    "score": 29.8,
+    "body": ""
+  },
+  {
+    "titre": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+    "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
+    "categorie": "fonctionnel",
+    "label": "Fonctionnel",
+    "sources": [
+      {
+        "nom": "The Decoder",
+        "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/"
+      }
+    ],
+    "score": 29.8,
+    "body": ""
+  },
+  {
+    "titre": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+    "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+    "categorie": "fonctionnel",
+    "label": "Fonctionnel",
+    "sources": [
+      {
+        "nom": "The Decoder",
+        "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/"
+      }
+    ],
+    "score": 29.8,
+    "body": ""
+  },
+  {
+    "titre": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+    "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+    "categorie": "fonctionnel",
+    "label": "Fonctionnel",
+    "sources": [
+      {
+        "nom": "The Decoder",
+        "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/"
+      }
+    ],
+    "score": 29.8,
+    "body": ""
+  },
+  {
+    "titre": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+    "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+    "categorie": "fonctionnel",
+    "label": "Fonctionnel",
+    "sources": [
+      {
+        "nom": "The Decoder",
+        "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/"
+      }
+    ],
+    "score": 29.8,
+    "body": ""
+  },
+  {
+    "titre": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+    "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+    "categorie": "fonctionnel",
+    "label": "Fonctionnel",
+    "sources": [
+      {
+        "nom": "The Decoder",
+        "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/"
+      }
+    ],
+    "score": 29.8,
+    "body": ""
+  },
+  {
+    "titre": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+    "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+    "categorie": "fonctionnel",
+    "label": "Fonctionnel",
+    "sources": [
+      {
+        "nom": "The Decoder",
+        "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/"
+      }
+    ],
+    "score": 29.8,
     "body": ""
   },
   {
@@ -282,7 +444,91 @@
         "url": "https://huggingface.co/blog/allenai/molmoweb2"
       }
     ],
-    "score": 34.5,
+    "score": 29.3,
+    "body": ""
+  },
+  {
+    "titre": "Drugs aren’t good for everyone",
+    "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+    "categorie": "fonctionnel",
+    "label": "Fonctionnel",
+    "sources": [
+      {
+        "nom": "The Verge AI",
+        "url": "https://www.theverge.com/tldr/1050779/dare-for-adults"
+      }
+    ],
+    "score": 29.2,
+    "body": ""
+  },
+  {
+    "titre": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+    "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+    "categorie": "fonctionnel",
+    "label": "Fonctionnel",
+    "sources": [
+      {
+        "nom": "The Verge AI",
+        "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook"
+      }
+    ],
+    "score": 29.2,
+    "body": ""
+  },
+  {
+    "titre": "The Verge’s 2026 holiday gift guide",
+    "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+    "categorie": "fonctionnel",
+    "label": "Fonctionnel",
+    "sources": [
+      {
+        "nom": "The Verge AI",
+        "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
+      }
+    ],
+    "score": 29.2,
+    "body": ""
+  },
+  {
+    "titre": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+    "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+    "categorie": "fonctionnel",
+    "label": "Fonctionnel",
+    "sources": [
+      {
+        "nom": "The Verge AI",
+        "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale"
+      }
+    ],
+    "score": 29.2,
+    "body": ""
+  },
+  {
+    "titre": "Sonos adds iPhone home screen widgets to its iOS app",
+    "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+    "categorie": "fonctionnel",
+    "label": "Fonctionnel",
+    "sources": [
+      {
+        "nom": "The Verge AI",
+        "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets"
+      }
+    ],
+    "score": 29.2,
+    "body": ""
+  },
+  {
+    "titre": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+    "url": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+    "categorie": "fonctionnel",
+    "label": "Fonctionnel",
+    "sources": [
+      {
+        "nom": "The Verge AI",
+        "url": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix"
+      }
+    ],
+    "score": 29.2,
     "body": ""
   },
   {
@@ -296,7 +542,7 @@
         "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
       }
     ],
-    "score": 30.9,
+    "score": 26.3,
     "body": ""
   },
   {
@@ -310,7 +556,7 @@
         "url": "https://openai.com/business/customer-stories/leave-a-nest"
       }
     ],
-    "score": 30.9,
+    "score": 26.3,
     "body": ""
   },
   {
@@ -324,7 +570,7 @@
         "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
       }
     ],
-    "score": 30.7,
+    "score": 26.1,
     "body": ""
   },
   {
@@ -338,7 +584,7 @@
         "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/"
       }
     ],
-    "score": 30.7,
+    "score": 26.1,
     "body": ""
   },
   {
@@ -352,7 +598,7 @@
         "url": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/"
       }
     ],
-    "score": 30.7,
+    "score": 26.1,
     "body": ""
   },
   {
@@ -366,7 +612,7 @@
         "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app"
       }
     ],
-    "score": 30.5,
+    "score": 25.9,
     "body": ""
   },
   {
@@ -380,7 +626,7 @@
         "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale"
       }
     ],
-    "score": 30.5,
+    "score": 25.9,
     "body": ""
   },
   {
@@ -394,7 +640,7 @@
         "url": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps"
       }
     ],
-    "score": 30.5,
+    "score": 25.9,
     "body": ""
   },
   {
@@ -408,7 +654,7 @@
         "url": "https://www.theverge.com/report/1048298/mlb-union-negotiations-salary-cap-influencers-ads"
       }
     ],
-    "score": 30.5,
+    "score": 25.9,
     "body": ""
   },
   {
@@ -422,7 +668,7 @@
         "url": "https://www.theverge.com/gadgets/1048189/beats-powerbeats-pro-2-earbuds-cyber-monday-2026-deal-sale"
       }
     ],
-    "score": 30.5,
+    "score": 25.9,
     "body": ""
   },
   {
@@ -436,7 +682,7 @@
         "url": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad"
       }
     ],
-    "score": 30.5,
+    "score": 25.9,
     "body": ""
   },
   {
@@ -450,7 +696,7 @@
         "url": "https://www.theverge.com/tech/1048128/threads-vote-new-communities"
       }
     ],
-    "score": 30.5,
+    "score": 25.9,
     "body": ""
   },
   {
@@ -464,7 +710,7 @@
         "url": "https://www.theverge.com/streaming/1048107/disney-plus-hulu-combined-app-launch"
       }
     ],
-    "score": 30.5,
+    "score": 25.9,
     "body": ""
   },
   {
@@ -478,7 +724,7 @@
         "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
       }
     ],
-    "score": 30.2,
+    "score": 25.7,
     "body": ""
   },
   {
@@ -492,7 +738,7 @@
         "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
       }
     ],
-    "score": 30.2,
+    "score": 25.7,
     "body": ""
   },
   {
@@ -506,7 +752,7 @@
         "url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review"
       }
     ],
-    "score": 30.1,
+    "score": 25.6,
     "body": ""
   },
   {
@@ -520,7 +766,7 @@
         "url": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale"
       }
     ],
-    "score": 30.1,
+    "score": 25.6,
     "body": ""
   },
   {
@@ -534,25 +780,7 @@
         "url": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down"
       }
     ],
-    "score": 30.1,
-    "body": ""
-  },
-  {
-    "titre": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-    "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-    "categorie": "fonctionnel",
-    "label": "Fonctionnel",
-    "sources": [
-      {
-        "nom": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
-      },
-      {
-        "nom": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
-      }
-    ],
-    "score": 29.9,
+    "score": 25.6,
     "body": ""
   },
   {
@@ -566,7 +794,7 @@
         "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
       }
     ],
-    "score": 29.8,
+    "score": 25.3,
     "body": ""
   },
   {
@@ -580,7 +808,7 @@
         "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
       }
     ],
-    "score": 29.8,
+    "score": 25.3,
     "body": ""
   },
   {
@@ -594,7 +822,7 @@
         "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
       }
     ],
-    "score": 29.8,
+    "score": 25.3,
     "body": ""
   },
   {
@@ -608,7 +836,7 @@
         "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
       }
     ],
-    "score": 29.8,
+    "score": 25.3,
     "body": ""
   },
   {
@@ -622,7 +850,7 @@
         "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/"
       }
     ],
-    "score": 29.8,
+    "score": 25.3,
     "body": ""
   },
   {
@@ -636,7 +864,7 @@
         "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/"
       }
     ],
-    "score": 29.8,
+    "score": 25.3,
     "body": ""
   },
   {
@@ -662,25 +890,7 @@
         "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
       }
     ],
-    "score": 29.1,
-    "body": ""
-  },
-  {
-    "titre": "Cutting-edge prosthetics allow researchers to probe the human mind",
-    "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-    "categorie": "fonctionnel",
-    "label": "Fonctionnel",
-    "sources": [
-      {
-        "nom": "MIT Technology Review - AI",
-        "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/"
-      },
-      {
-        "nom": "Hugging Face Blog",
-        "url": "https://huggingface.co/blog/qwen4"
-      }
-    ],
-    "score": 28.8,
+    "score": 24.7,
     "body": ""
   },
   {
@@ -702,7 +912,35 @@
         "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/"
       }
     ],
-    "score": 28.3,
+    "score": 24.1,
+    "body": ""
+  },
+  {
+    "titre": "Air-breathing engines are in a race for the lowest Earth orbits",
+    "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+    "categorie": "fonctionnel",
+    "label": "Fonctionnel",
+    "sources": [
+      {
+        "nom": "MIT Technology Review - AI",
+        "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
+      }
+    ],
+    "score": 23.8,
+    "body": ""
+  },
+  {
+    "titre": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "categorie": "fonctionnel",
+    "label": "Fonctionnel",
+    "sources": [
+      {
+        "nom": "OpenAI Blog",
+        "url": "https://openai.com/index/expanding-ai-access-california-government"
+      }
+    ],
+    "score": 23.6,
     "body": ""
   },
   {
@@ -724,7 +962,7 @@
         "url": "https://openai.com/business/customer-stories/godaddy"
       }
     ],
-    "score": 27.0,
+    "score": 22.9,
     "body": ""
   },
   {
@@ -738,7 +976,7 @@
         "url": "https://openai.com/index/openai-aws-reinvent-2026"
       }
     ],
-    "score": 26.3,
+    "score": 22.4,
     "body": ""
   },
   {
@@ -752,7 +990,7 @@
         "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/"
       }
     ],
-    "score": 25.8,
+    "score": 21.9,
     "body": ""
   },
   {
@@ -766,7 +1004,7 @@
         "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
       }
     ],
-    "score": 25.8,
+    "score": 21.9,
     "body": ""
   },
   {
@@ -780,7 +1018,7 @@
         "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
       }
     ],
-    "score": 25.8,
+    "score": 21.9,
     "body": ""
   },
   {
@@ -794,7 +1032,7 @@
         "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
       }
     ],
-    "score": 25.8,
+    "score": 21.9,
     "body": ""
   },
   {
@@ -808,7 +1046,7 @@
         "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
       }
     ],
-    "score": 25.8,
+    "score": 21.9,
     "body": ""
   },
   {
@@ -822,7 +1060,7 @@
         "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
       }
     ],
-    "score": 25.8,
+    "score": 21.9,
     "body": ""
   },
   {
@@ -836,7 +1074,7 @@
         "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/"
       }
     ],
-    "score": 25.8,
+    "score": 21.9,
     "body": ""
   },
   {
@@ -850,7 +1088,7 @@
         "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
       }
     ],
-    "score": 25.3,
+    "score": 21.5,
     "body": ""
   },
   {
@@ -864,7 +1102,7 @@
         "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/"
       }
     ],
-    "score": 25.3,
+    "score": 21.5,
     "body": ""
   },
   {
@@ -878,7 +1116,7 @@
         "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
       }
     ],
-    "score": 25.2,
+    "score": 21.4,
     "body": ""
   },
   {
@@ -892,7 +1130,7 @@
         "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
       }
     ],
-    "score": 25.2,
+    "score": 21.4,
     "body": ""
   },
   {
@@ -906,7 +1144,35 @@
         "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
       }
     ],
-    "score": 25.2,
+    "score": 21.4,
+    "body": ""
+  },
+  {
+    "titre": "The Rundown AI: Your Go-To Source For AI News And Insights",
+    "url": "https://thepixel.ai/rundown-ai-newsletter-insights",
+    "categorie": "fonctionnel",
+    "label": "Fonctionnel",
+    "sources": [
+      {
+        "nom": "Rowan Cheung",
+        "url": "https://thepixel.ai/rundown-ai-newsletter-insights"
+      }
+    ],
+    "score": 21.2,
+    "body": ""
+  },
+  {
+    "titre": "Ash: a leading Physical AI model built for the edge",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "categorie": "fonctionnel",
+    "label": "Fonctionnel",
+    "sources": [
+      {
+        "nom": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+      }
+    ],
+    "score": 20.2,
     "body": ""
   },
   {
@@ -920,7 +1186,7 @@
         "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
       }
     ],
-    "score": 23.8,
+    "score": 20.2,
     "body": ""
   },
   {
@@ -934,7 +1200,7 @@
         "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/"
       }
     ],
-    "score": 23.8,
+    "score": 20.2,
     "body": ""
   },
   {
@@ -948,7 +1214,7 @@
         "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
       }
     ],
-    "score": 23.7,
+    "score": 20.1,
     "body": ""
   },
   {
@@ -962,7 +1228,7 @@
         "url": "https://openai.com/index/how-we-measure-alignment"
       }
     ],
-    "score": 23.6,
+    "score": 20.1,
     "body": ""
   },
   {
@@ -976,7 +1242,7 @@
         "url": "https://openai.com/business/customer-stories/intuit"
       }
     ],
-    "score": 23.6,
+    "score": 20.1,
     "body": ""
   },
   {
@@ -990,7 +1256,7 @@
         "url": "https://openai.com/business/customer-stories/pillsbury"
       }
     ],
-    "score": 23.6,
+    "score": 20.1,
     "body": ""
   },
   {
@@ -1004,293 +1270,7 @@
         "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
       }
     ],
-    "score": 22.4,
-    "body": ""
-  },
-  {
-    "titre": "Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports",
-    "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
-    "categorie": "fonctionnel",
-    "label": "Fonctionnel",
-    "sources": [
-      {
-        "nom": "The Decoder",
-        "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/"
-      },
-      {
-        "nom": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
-      }
-    ],
-    "score": 22.4,
-    "body": ""
-  },
-  {
-    "titre": "CellGemma: Predicting cell responses to help accelerate cancer research",
-    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-    "categorie": "fonctionnel",
-    "label": "Fonctionnel",
-    "sources": [
-      {
-        "nom": "Google DeepMind Blog",
-        "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
-      }
-    ],
-    "score": 21.5,
-    "body": ""
-  },
-  {
-    "titre": "Accurate scientific data curation and citation verification with Google Antigravity",
-    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-    "categorie": "fonctionnel",
-    "label": "Fonctionnel",
-    "sources": [
-      {
-        "nom": "Google DeepMind Blog",
-        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
-      }
-    ],
-    "score": 21.5,
-    "body": ""
-  },
-  {
-    "titre": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
-    "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-    "categorie": "fonctionnel",
-    "label": "Fonctionnel",
-    "sources": [
-      {
-        "nom": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
-      }
-    ],
-    "score": 21.5,
-    "body": ""
-  },
-  {
-    "titre": "Hackers breached the US Air Force's flagship Cloud One platform, report says",
-    "url": "https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says/",
-    "categorie": "fonctionnel",
-    "label": "Fonctionnel",
-    "sources": [
-      {
-        "nom": "The Decoder",
-        "url": "https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says/"
-      },
-      {
-        "nom": "The Verge AI",
-        "url": "https://www.theverge.com/tech/1045947/runescape-breach"
-      }
-    ],
-    "score": 21.1,
-    "body": ""
-  },
-  {
-    "titre": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-    "categorie": "fonctionnel",
-    "label": "Fonctionnel",
-    "sources": [
-      {
-        "nom": "Hugging Face Blog",
-        "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
-      }
-    ],
-    "score": 20.2,
-    "body": ""
-  },
-  {
-    "titre": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
-    "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
-    "categorie": "fonctionnel",
-    "label": "Fonctionnel",
-    "sources": [
-      {
-        "nom": "The Decoder",
-        "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/"
-      }
-    ],
-    "score": 20.2,
-    "body": ""
-  },
-  {
-    "titre": "Edge AI in wonderland",
-    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-    "categorie": "fonctionnel",
-    "label": "Fonctionnel",
-    "sources": [
-      {
-        "nom": "Hugging Face Blog",
-        "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
-      }
-    ],
-    "score": 20.1,
-    "body": ""
-  },
-  {
-    "titre": "You can now use Claude by talking to your Apple Watch",
-    "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-    "categorie": "fonctionnel",
-    "label": "Fonctionnel",
-    "sources": [
-      {
-        "nom": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
-      }
-    ],
-    "score": 20.1,
-    "body": ""
-  },
-  {
-    "titre": "OpenAI rolls out Dots agent to ChatGPT Plus",
-    "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-    "categorie": "fonctionnel",
-    "label": "Fonctionnel",
-    "sources": [
-      {
-        "nom": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
-      }
-    ],
-    "score": 18.7,
-    "body": ""
-  },
-  {
-    "titre": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-    "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-    "categorie": "fonctionnel",
-    "label": "Fonctionnel",
-    "sources": [
-      {
-        "nom": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
-      }
-    ],
-    "score": 18.3,
-    "body": ""
-  },
-  {
-    "titre": "Whatever you do with AI, don’t use it to secretly record your dates",
-    "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-    "categorie": "fonctionnel",
-    "label": "Fonctionnel",
-    "sources": [
-      {
-        "nom": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
-      }
-    ],
-    "score": 18.3,
-    "body": ""
-  },
-  {
-    "titre": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-    "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-    "categorie": "fonctionnel",
-    "label": "Fonctionnel",
-    "sources": [
-      {
-        "nom": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
-      }
-    ],
-    "score": 18.3,
-    "body": ""
-  },
-  {
-    "titre": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
-    "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
-    "categorie": "fonctionnel",
-    "label": "Fonctionnel",
-    "sources": [
-      {
-        "nom": "The Decoder",
-        "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
-      }
-    ],
-    "score": 18.3,
-    "body": ""
-  },
-  {
-    "titre": "Jensen Huang scheduled to testify before Congress this week",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-    "categorie": "fonctionnel",
-    "label": "Fonctionnel",
-    "sources": [
-      {
-        "nom": "The Verge AI",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
-      }
-    ],
-    "score": 18.0,
-    "body": ""
-  },
-  {
-    "titre": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
-    "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
-    "categorie": "fonctionnel",
-    "label": "Fonctionnel",
-    "sources": [
-      {
-        "nom": "The Verge AI",
-        "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review"
-      }
-    ],
-    "score": 18.0,
-    "body": ""
-  },
-  {
-    "titre": "US financial crimes bureau discloses ‘cybersecurity incident’",
-    "url": "https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident",
-    "categorie": "fonctionnel",
-    "label": "Fonctionnel",
-    "sources": [
-      {
-        "nom": "The Verge AI",
-        "url": "https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident"
-      },
-      {
-        "nom": "The Verge AI",
-        "url": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings"
-      }
-    ],
-    "score": 17.6,
-    "body": ""
-  },
-  {
-    "titre": "Daniel Ek backs AI researcher’s fusion power startup. Here’s what they’re building.",
-    "url": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
-    "categorie": "fonctionnel",
-    "label": "Fonctionnel",
-    "sources": [
-      {
-        "nom": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/"
-      },
-      {
-        "nom": "MIT Technology Review - AI",
-        "url": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/"
-      },
-      {
-        "nom": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
-      }
-    ],
-    "score": 17.6,
-    "body": ""
-  },
-  {
-    "titre": "AI has helped crack the No. 1 problem in math. What now?",
-    "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-    "categorie": "fonctionnel",
-    "label": "Fonctionnel",
-    "sources": [
-      {
-        "nom": "MIT Technology Review - AI",
-        "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
-      }
-    ],
-    "score": 17.2,
+    "score": 19.0,
     "body": ""
   }
 ]
