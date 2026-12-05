@@ -1,44 +1,50 @@
 {
-  "date": "2026-12-04",
-  "date_longue": "Vendredi 4 décembre 2026",
-  "chapeau": "Édition du Vendredi 4 décembre 2026.",
+  "date": "2026-12-05",
+  "date_longue": "Samedi 5 décembre 2026",
+  "chapeau": "Édition du Samedi 5 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-04-001",
+      "id": "2026-12-05-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "🔄 multi-sources",
-      "titre": "Anderson .Paak Gives Another Cult-favorite Tory Burch Shoe a Red Carpet Moment at the 2026 FNAAs",
+      "confiance": "✅ source primaire",
+      "titre": "Clémence von Mueffling’s Go-to Facialist, Caterer, Chocolatier and More",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "WWD",
-          "url": "https://wwd.com/footwear-news/shoe-trends/anderson-paak-tory-burch-pierced-loafers-2026-fnaas-1239477077/"
-        },
-        {
-          "nom": "WWD",
-          "url": "https://wwd.com/pop-culture/celebrity-news/sabrina-elba-simkhai-dress-the-trust-red-carpet-premiere-1239479484/"
+          "url": "https://wwd.com/beauty-industry-news/wellness/clemence-von-mueffling-black-book-top-facialist-caterer-chocolatier-1239425886/"
         }
       ]
     },
     {
-      "id": "2026-12-04-002",
+      "id": "2026-12-05-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Heart and Sole: Celebrating Footwear, and Family, at the 40th Annual FNAAs",
+      "titre": "Harry’s Legendary Piano Bar Gets a Glow Up",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "WWD",
-          "url": "https://wwd.com/footwear-news/shoe-industry-news/fnaas-2026-jaden-smith-spike-lee-tory-burch-best-moments-1239478877/"
+          "url": "https://wwd.com/eye/lifestyle/harrys-bar-paris-piano-bar-renovation-115-anniversary-1239417456/"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "titre": "Brooks Nader on Christie Brinkley Discovering Her, Her Sisters’ Fashion Influence and the Importance of Shoes: ‘I Feel So Carrie Bradshaw’",
+      "desc": "",
+      "url": "https://wwd.com/footwear-news/shoe-features/brooks-nader-fnaas-2026-red-carpet-interview-1239480828/"
+    },
+    {
+      "titre": "Zendaya Kicks Off ‘Dune: Part Three’ Press Tour in Gray Monochrome Look With Sharp Miss Z Pumps",
+      "desc": "",
+      "url": "https://wwd.com/footwear-news/shoe-trends/zendaya-dune-part-three-press-tour-gray-louboutin-pumps-1239473115/"
+    },
     {
       "titre": "A New Skims Advent Calendar Arrives After November’s Bobby Pin and Scrunchie Backlash – Shop the Updated Version Here",
       "desc": "",
@@ -53,16 +59,6 @@
       "titre": "Former Eddie Bauer, Cotopaxi Exec Launches New Outdoor Brand",
       "desc": "",
       "url": "https://wwd.com/menswear-news/mens-sportswear/eddie-bauer-cotopaxi-damien-huang-maveral-1239479510/"
-    },
-    {
-      "titre": "Ulta Beauty Surpasses Q3 Expectations, Unveils NFL Partnership",
-      "desc": "",
-      "url": "https://wwd.com/beauty-industry-news/beauty-features/ulta-beauty-surpasses-q3-expectation-nfl-partnership-1239479697/"
-    },
-    {
-      "titre": "EU Panel Votes to Drop SCIP Chemical Reporting Rule",
-      "desc": "",
-      "url": "https://wwd.com/sourcing-journal/industry-news/eu-environment-omnibus-scip-chemicals-industrial-emissions-1239478883/"
     }
   ]
 }
