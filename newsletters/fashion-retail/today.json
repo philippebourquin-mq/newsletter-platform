@@ -1,53 +1,48 @@
 {
-  "date": "2026-12-04",
-  "date_longue": "Vendredi 4 décembre 2026",
-  "chapeau": "Édition du Vendredi 4 décembre 2026.",
+  "date": "2026-12-05",
+  "date_longue": "Samedi 5 décembre 2026",
+  "chapeau": "Édition du Samedi 5 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-04-001",
+      "id": "2026-12-05-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "🔄 multi-sources",
-      "titre": "Poundland owner sought extra £7.5m upfront in failed rescue talks",
+      "titre": "Tenue champêtre pour femme, quelles matières et quelles chaussures choisir ?",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Retail Gazette",
-          "url": "https://www.retailgazette.co.uk/blog/2026/11/poundland-owner-sought-extra-7-5m-upfront-in-failed-rescue-talks/"
+          "nom": "Journal du Textile",
+          "url": "https://www.journaldutextile.com/tenue-champetre-femme"
         },
         {
-          "nom": "Retail Gazette",
-          "url": "https://www.retailgazette.co.uk/blog/2026/12/mps-call-poundland-owner-back-to-parliament-over-collapse/"
+          "nom": "Journal du Textile",
+          "url": "https://www.journaldutextile.com/quelles-chaussures-avec-un-pantalon-large"
         }
       ]
     },
     {
-      "id": "2026-12-04-002",
+      "id": "2026-12-05-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "🔄 multi-sources",
-      "titre": "Inditex Q3 sales accelerate amid Middle East freight cost pressure",
+      "confiance": "✅ source primaire",
+      "titre": "Could more store associates solve Dollar General’s FTC woes?",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Just Style",
-          "url": "https://www.just-style.com/news/inditex-q3-result-2026/"
-        },
-        {
-          "nom": "Retail Gazette",
-          "url": "https://www.retailgazette.co.uk/blog/2026/12/zara-owner-inditex-lifts-nine-month-sales-to-e30-5bn-as-profits-rise/"
+          "nom": "Retail Dive",
+          "url": "https://www.retaildive.com/news/dollar-general-store-associates-solve-ftc-pricing-lawsuit-q3-earnings/876285/"
         }
-      ]
+      ],
+      "rebond_de": {
+        "titre": "Majority of states now battling Dollar General over pricing practices",
+        "date": "2026-11-27"
+      }
     }
   ],
   "radar": [
-    {
-      "titre": "Could more store associates solve Dollar General’s FTC woes?",
-      "desc": "",
-      "url": "https://www.retaildive.com/news/dollar-general-store-associates-solve-ftc-pricing-lawsuit-q3-earnings/876285/"
-    },
     {
       "titre": "Allbirds owner acquires Toms in joint venture with Iconix",
       "desc": "",
@@ -59,14 +54,19 @@
       "url": "https://www.just-style.com/news/circkit-tool-france-fashion/"
     },
     {
-      "titre": "Tenue champêtre pour femme, quelles matières et quelles chaussures choisir ?",
+      "titre": "Ulta inks multiyear partnership with NFL",
       "desc": "",
-      "url": "https://www.journaldutextile.com/tenue-champetre-femme"
+      "url": "https://www.retaildive.com/news/ulta-raises-guidance-adjusts-store-hours-holidays/876435/"
     },
     {
-      "titre": "Skims hires familiar face for first marketing chief as brand scales globally",
+      "titre": "Rhone names first president and apparel faces new tariff woes",
       "desc": "",
-      "url": "https://www.retaildive.com/news/skims-hires-first-chief-marketing-officer-j-crew-vet-julia-collier/875980/"
+      "url": "https://www.retaildive.com/news/rhone-tom-ford-fashion-exec-first-president-apparel-retailers-tariff-woes/876375/"
+    },
+    {
+      "titre": "Tenue invitée pour un mariage : que porter selon la cérémonie et la saison",
+      "desc": "",
+      "url": "https://www.journaldutextile.com/tenue-invitee-mariage"
     }
   ]
 }
