@@ -1,45 +1,41 @@
 {
-  "date": "2026-12-05",
-  "date_longue": "Samedi 5 décembre 2026",
-  "chapeau": "Édition du Samedi 5 décembre 2026.",
+  "date": "2026-12-06",
+  "date_longue": "Dimanche 6 décembre 2026",
+  "chapeau": "Édition du Dimanche 6 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-05-001",
+      "id": "2026-12-06-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "🔄 multi-sources",
-      "titre": "Tenue champêtre pour femme, quelles matières et quelles chaussures choisir ?",
+      "confiance": "✅ source primaire",
+      "titre": "Coupe de jean : comment reconnaître un droit, un bootcut ou un flare ?",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "Journal du Textile",
-          "url": "https://www.journaldutextile.com/tenue-champetre-femme"
-        },
-        {
-          "nom": "Journal du Textile",
-          "url": "https://www.journaldutextile.com/quelles-chaussures-avec-un-pantalon-large"
+          "url": "https://www.journaldutextile.com/coupe-jean"
         }
       ]
     },
     {
-      "id": "2026-12-05-002",
+      "id": "2026-12-06-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "✅ source primaire",
-      "titre": "Could more store associates solve Dollar General’s FTC woes?",
+      "confiance": "🔄 multi-sources",
+      "titre": "Beyond the Runway: How Technology Is Reshaping British Fashion",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Retail Dive",
-          "url": "https://www.retaildive.com/news/dollar-general-store-associates-solve-ftc-pricing-lawsuit-q3-earnings/876285/"
+          "nom": "Just Style",
+          "url": "https://www.just-style.com/comment/beyond-the-runway-how-technology-is-reshaping-british-fashion/"
+        },
+        {
+          "nom": "Drapers",
+          "url": "https://www.drapersonline.com/topics/digital-and-tech/headline-how-ai-is-reshaping-fashion-merchandising"
         }
-      ],
-      "rebond_de": {
-        "titre": "Majority of states now battling Dollar General over pricing practices",
-        "date": "2026-11-27"
-      }
+      ]
     }
   ],
   "radar": [
