@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-06",
+    "date_longue": "Dimanche 6 décembre 2026",
+    "fichier": "newsletter-2026-12-06.html",
+    "is_today": true,
+    "categories": [
+      "fonctionnel"
+    ],
+    "news": [
+      {
+        "titre": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      },
+      {
+        "titre": "AI models may be building Plato's vision of one shared factual world",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "date_longue": "Samedi 5 décembre 2026",
     "fichier": "newsletter-2026-12-05.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "fonctionnel"
     ],

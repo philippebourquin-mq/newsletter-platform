@@ -1,48 +1,53 @@
 {
-  "date": "2026-12-05",
-  "date_longue": "Samedi 5 décembre 2026",
-  "chapeau": "Édition du Samedi 5 décembre 2026.",
+  "date": "2026-12-06",
+  "date_longue": "Dimanche 6 décembre 2026",
+  "chapeau": "Édition du Dimanche 6 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-05-001",
+      "id": "2026-12-06-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "🔄 multi-sources",
-      "titre": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+      "titre": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "The Decoder",
-          "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/"
+          "nom": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
         },
         {
-          "nom": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
-        },
-        {
-          "nom": "The Decoder",
-          "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+          "nom": "The Verge AI",
+          "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
         }
       ]
     },
     {
-      "id": "2026-12-05-002",
+      "id": "2026-12-06-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "✅ source primaire",
-      "titre": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+      "titre": "AI models may be building Plato's vision of one shared factual world",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "The Decoder",
-          "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/"
+          "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/"
         }
-      ]
+      ],
+      "rebond_de": {
+        "titre": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models",
+        "date": "2026-12-01"
+      }
     }
   ],
   "radar": [
+    {
+      "titre": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "desc": "",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+    },
     {
       "titre": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
       "desc": "",
@@ -67,11 +72,6 @@
       "titre": "OpenAI’s annualized revenue reportedly hovers at $50B",
       "desc": "",
       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-    },
-    {
-      "titre": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-      "desc": "",
-      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
     }
   ]
 }
