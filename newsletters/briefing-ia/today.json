@@ -1,57 +1,54 @@
 {
-  "date": "2026-12-06",
-  "date_longue": "Dimanche 6 décembre 2026",
-  "chapeau": "Édition du Dimanche 6 décembre 2026.",
+  "date": "2026-12-07",
+  "date_longue": "Lundi 7 décembre 2026",
+  "chapeau": "Édition du Lundi 7 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-06-001",
+      "id": "2026-12-07-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "🔄 multi-sources",
-      "titre": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
-      "sources": [
-        {
-          "nom": "The Verge AI",
-          "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
-        },
-        {
-          "nom": "The Verge AI",
-          "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-06-002",
-      "num": 2,
-      "categorie": "fonctionnel",
-      "label": "Fonctionnel",
       "confiance": "✅ source primaire",
-      "titre": "AI models may be building Plato's vision of one shared factual world",
+      "titre": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "The Decoder",
-          "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/"
+          "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/"
         }
-      ],
-      "rebond_de": {
-        "titre": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models",
-        "date": "2026-12-01"
-      }
+      ]
+    },
+    {
+      "id": "2026-12-07-002",
+      "num": 2,
+      "categorie": "fonctionnel",
+      "label": "Fonctionnel",
+      "confiance": "✅ source primaire",
+      "titre": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
+      "sources": [
+        {
+          "nom": "MIT Technology Review - AI",
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+        }
+      ]
     }
   ],
   "radar": [
     {
-      "titre": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "titre": "Welcome to the age of AI paranoia",
       "desc": "",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia"
     },
     {
-      "titre": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+      "titre": "The biggest game of the year is made up of the tiniest details",
       "desc": "",
-      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/"
+      "url": "https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee"
+    },
+    {
+      "titre": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
+      "desc": "",
+      "url": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero"
     },
     {
       "titre": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
@@ -59,19 +56,14 @@
       "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
     },
     {
-      "titre": "Cutting-edge prosthetics allow researchers to probe the human mind",
+      "titre": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
       "desc": "",
-      "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/"
+      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
     },
     {
-      "titre": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "titre": "Silicon Valley, is this your king?",
       "desc": "",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
-    },
-    {
-      "titre": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "desc": "",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
     }
   ]
 }
