@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-07",
+    "date_longue": "Lundi 7 décembre 2026",
+    "fichier": "newsletter-2026-12-07.html",
+    "is_today": true,
+    "categories": [
+      "tendances"
+    ],
+    "news": [
+      {
+        "titre": "Memflation, AI and the slow death of BYOD: 5 mobility trends for 2027",
+        "categorie": "tendances",
+        "label": "Tendances"
+      },
+      {
+        "titre": "Pantalon patte d’eph, comment reconnaître et porter cette coupe évasée ?",
+        "categorie": "tendances",
+        "label": "Tendances"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "date_longue": "Dimanche 6 décembre 2026",
     "fichier": "newsletter-2026-12-06.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "tendances"
     ],
