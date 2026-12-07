@@ -3546,33 +3546,37 @@
       "nom": "Numéro Magazine",
       "url": "https://numero.com/mode/fashion-week/stars-defile-dior-dublin/",
       "ajoute_le": "2026-12-06"
+    },
+    {
+      "nom": "Numéro Magazine",
+      "url": "https://numero.com/culture/musique/phoebe-bridgers-concert-paris/",
+      "ajoute_le": "2026-12-07"
+    },
+    {
+      "nom": "Numéro Magazine",
+      "url": "https://numero.com/culture/cinema/lily-collins-audrey-hepburn-biopic/",
+      "ajoute_le": "2026-12-07"
     }
   ],
-  "derniere_maj": "2026-12-06",
+  "derniere_maj": "2026-12-07",
   "sources_candidates": [
     {
       "nom": "WWD",
       "domaine": "wwd.com",
       "url": "https://wwd.com",
-      "occurrences": 42
+      "occurrences": 44
     },
     {
       "nom": "Numéro Magazine",
       "domaine": "numero.com",
       "url": "https://numero.com",
-      "occurrences": 24
+      "occurrences": 26
     },
     {
       "nom": "Luxury Daily",
       "domaine": "www.luxurydaily.com",
       "url": "https://www.luxurydaily.com",
-      "occurrences": 7
-    },
-    {
-      "nom": "Figaro Mode",
-      "domaine": "madame.lefigaro.fr",
-      "url": "https://madame.lefigaro.fr",
-      "occurrences": 4
+      "occurrences": 5
     }
   ]
 }
