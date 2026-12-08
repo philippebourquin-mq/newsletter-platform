@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-08",
+    "date_longue": "Mardi 8 décembre 2026",
+    "fichier": "newsletter-2026-12-08.html",
+    "is_today": true,
+    "categories": [
+      "tendances"
+    ],
+    "news": [
+      {
+        "titre": "Academy’s Shares Fall After a Mixed Q3 Earnings Report",
+        "categorie": "tendances",
+        "label": "Tendances"
+      },
+      {
+        "titre": "DSW Parent Stock Jumps on Earnings Beat in Q3",
+        "categorie": "tendances",
+        "label": "Tendances"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "date_longue": "Lundi 7 décembre 2026",
     "fichier": "newsletter-2026-12-07.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "tendances"
     ],

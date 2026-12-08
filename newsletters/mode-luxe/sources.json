@@ -3556,27 +3556,43 @@
       "nom": "Numéro Magazine",
       "url": "https://numero.com/culture/cinema/lily-collins-audrey-hepburn-biopic/",
       "ajoute_le": "2026-12-07"
+    },
+    {
+      "nom": "WWD",
+      "url": "https://wwd.com/footwear-news/shoe-industry-news/academy-sports-outdoors-aso-q3-earnings-mixed-results-1239484919/",
+      "ajoute_le": "2026-12-08"
+    },
+    {
+      "nom": "WWD",
+      "url": "https://wwd.com/footwear-news/shoe-industry-news/designer-brands-dbi-q3-2026-earnings-stock-price-1239484928/",
+      "ajoute_le": "2026-12-08"
     }
   ],
-  "derniere_maj": "2026-12-07",
+  "derniere_maj": "2026-12-08",
   "sources_candidates": [
     {
       "nom": "WWD",
       "domaine": "wwd.com",
       "url": "https://wwd.com",
-      "occurrences": 44
+      "occurrences": 51
     },
     {
       "nom": "Numéro Magazine",
       "domaine": "numero.com",
       "url": "https://numero.com",
-      "occurrences": 26
+      "occurrences": 19
     },
     {
       "nom": "Luxury Daily",
       "domaine": "www.luxurydaily.com",
       "url": "https://www.luxurydaily.com",
       "occurrences": 5
+    },
+    {
+      "nom": "Figaro Mode",
+      "domaine": "madame.lefigaro.fr",
+      "url": "https://madame.lefigaro.fr",
+      "occurrences": 3
     }
   ]
 }
