@@ -1,44 +1,54 @@
 {
-  "date": "2026-12-07",
-  "date_longue": "Lundi 7 décembre 2026",
-  "chapeau": "Édition du Lundi 7 décembre 2026.",
+  "date": "2026-12-08",
+  "date_longue": "Mardi 8 décembre 2026",
+  "chapeau": "Édition du Mardi 8 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-07-001",
+      "id": "2026-12-08-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Memflation, AI and the slow death of BYOD: 5 mobility trends for 2027",
+      "titre": "Shoppers have kept debt in check. Will the holidays break that?",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "Retail Dive",
-          "url": "https://www.retaildive.com/spons/memflation-ai-and-the-slow-death-of-byod-5-mobility-trends-for-2027/875810/"
+          "url": "https://www.retaildive.com/news/us-consumers-debt-credit-holiday-season-bnpl/876206/"
         }
       ]
     },
     {
-      "id": "2026-12-07-002",
+      "id": "2026-12-08-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Pantalon patte d’eph, comment reconnaître et porter cette coupe évasée ?",
+      "titre": "Comment porter un gilet sans manche, de la maille au gilet tailleur ?",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "Journal du Textile",
-          "url": "https://www.journaldutextile.com/pantalon-patte-d-eph"
+          "url": "https://www.journaldutextile.com/comment-porter-un-gilet-sans-manche"
         }
       ],
       "rebond_de": {
-        "titre": "Coupe de jean : comment reconnaître un droit, un bootcut ou un flare ?",
-        "date": "2026-12-06"
+        "titre": "Pantalon patte d’eph, comment reconnaître et porter cette coupe évasée ?",
+        "date": "2026-12-07"
       }
     }
   ],
   "radar": [
+    {
+      "titre": "Week in review: Why is ‘polyester’ 2026’s top insult?",
+      "desc": "",
+      "url": "https://www.just-style.com/comment/week-in-review-why-is-polyester-2026s-top-insult/"
+    },
+    {
+      "titre": "Has November stolen Christmas? Why the UK’s biggest shopping month could be changing",
+      "desc": "",
+      "url": "https://www.retailgazette.co.uk/blog/2026/12/uks-biggest-shopping-month/"
+    },
     {
       "titre": "Worldly acquired by safety company UL Solutions Inc",
       "desc": "",
@@ -53,16 +63,6 @@
       "titre": "Shipping delays prompt UK retailers to reassess peak-season stock plans",
       "desc": "",
       "url": "https://www.just-style.com/news/uk-retailers-shipping-delays/"
-    },
-    {
-      "titre": "Week in review: Why is ‘polyester’ 2026’s top insult?",
-      "desc": "",
-      "url": "https://www.just-style.com/comment/week-in-review-why-is-polyester-2026s-top-insult/"
-    },
-    {
-      "titre": "Has November stolen Christmas? Why the UK’s biggest shopping month could be changing",
-      "desc": "",
-      "url": "https://www.retailgazette.co.uk/blog/2026/12/uks-biggest-shopping-month/"
     }
   ]
 }

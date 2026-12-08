@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-08",
+    "date_longue": "Mardi 8 décembre 2026",
+    "fichier": "newsletter-2026-12-08.html",
+    "is_today": true,
+    "categories": [
+      "tendances"
+    ],
+    "news": [
+      {
+        "titre": "Shoppers have kept debt in check. Will the holidays break that?",
+        "categorie": "tendances",
+        "label": "Tendances"
+      },
+      {
+        "titre": "Comment porter un gilet sans manche, de la maille au gilet tailleur ?",
+        "categorie": "tendances",
+        "label": "Tendances"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "date_longue": "Lundi 7 décembre 2026",
     "fichier": "newsletter-2026-12-07.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "tendances"
     ],
