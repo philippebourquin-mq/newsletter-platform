@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-08",
+    "date_longue": "Mardi 8 décembre 2026",
+    "fichier": "newsletter-2026-12-08.html",
+    "is_today": true,
+    "categories": [
+      "fonctionnel"
+    ],
+    "news": [
+      {
+        "titre": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      },
+      {
+        "titre": "The Verge’s 2026 holiday gift guide",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "date_longue": "Lundi 7 décembre 2026",
     "fichier": "newsletter-2026-12-07.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "fonctionnel"
     ],

@@ -1,69 +1,85 @@
 {
-  "date": "2026-12-07",
-  "date_longue": "Lundi 7 décembre 2026",
-  "chapeau": "Édition du Lundi 7 décembre 2026.",
+  "date": "2026-12-08",
+  "date_longue": "Mardi 8 décembre 2026",
+  "chapeau": "Édition du Mardi 8 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-07-001",
+      "id": "2026-12-08-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "✅ source primaire",
-      "titre": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
+      "confiance": "🔄 multi-sources",
+      "titre": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "The Decoder",
-          "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/"
+          "nom": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+        },
+        {
+          "nom": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+        },
+        {
+          "nom": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
         }
       ]
     },
     {
-      "id": "2026-12-07-002",
+      "id": "2026-12-08-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "✅ source primaire",
-      "titre": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "confiance": "🔄 multi-sources",
+      "titre": "The Verge’s 2026 holiday gift guide",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "MIT Technology Review - AI",
-          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+          "nom": "The Verge AI",
+          "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
+        },
+        {
+          "nom": "The Verge AI",
+          "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026"
+        },
+        {
+          "nom": "The Verge AI",
+          "url": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026"
         }
       ]
     }
   ],
   "radar": [
     {
-      "titre": "Welcome to the age of AI paranoia",
+      "titre": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
       "desc": "",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia"
+      "url": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/"
     },
     {
-      "titre": "The biggest game of the year is made up of the tiniest details",
+      "titre": "AI systems raise more money and collect more signatures than seasoned pros",
       "desc": "",
-      "url": "https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee"
+      "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/"
     },
     {
-      "titre": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
+      "titre": "A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat",
       "desc": "",
-      "url": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero"
+      "url": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/"
     },
     {
-      "titre": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "titre": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
       "desc": "",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
     },
     {
-      "titre": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "titre": "The year the techlash came to city council",
       "desc": "",
-      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
+      "url": "https://www.theverge.com/policy/1051418/techlash-2026-data-centers-flock-city-council"
     },
     {
-      "titre": "Silicon Valley, is this your king?",
+      "titre": "Laptops in 2026 are all about the haves and the have-nots",
       "desc": "",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
+      "url": "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia"
     }
   ]
 }
