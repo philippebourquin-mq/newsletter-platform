@@ -859,6 +859,10 @@ Les entrées automatiques (génération quotidienne) sont ajoutées par le workf
 
 - Édition du 2026-12-08 générée et publiée (fetch RSS + Claude)
 
+## [2026-12-09] — génération automatique
+
+- Édition du 2026-12-09 générée et publiée (fetch RSS + Claude)
+
 ---
 
 ## [2026-04-29]
