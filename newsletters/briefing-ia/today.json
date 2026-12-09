@@ -1,85 +1,77 @@
 {
-  "date": "2026-12-08",
-  "date_longue": "Mardi 8 décembre 2026",
-  "chapeau": "Édition du Mardi 8 décembre 2026.",
+  "date": "2026-12-09",
+  "date_longue": "Mercredi 9 décembre 2026",
+  "chapeau": "Édition du Mercredi 9 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-08-001",
+      "id": "2026-12-09-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "🔄 multi-sources",
-      "titre": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "titre": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+          "nom": "The Decoder",
+          "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/"
         },
         {
-          "nom": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+          "nom": "The Decoder",
+          "url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/"
         },
         {
-          "nom": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+          "nom": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/"
         }
       ]
     },
     {
-      "id": "2026-12-08-002",
+      "id": "2026-12-09-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "🔄 multi-sources",
-      "titre": "The Verge’s 2026 holiday gift guide",
+      "confiance": "✅ source primaire",
+      "titre": "The Download: AI maps the world, and reverse game theory",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "The Verge AI",
-          "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
-        },
-        {
-          "nom": "The Verge AI",
-          "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026"
-        },
-        {
-          "nom": "The Verge AI",
-          "url": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026"
+          "nom": "MIT Technology Review - AI",
+          "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/"
         }
       ]
     }
   ],
   "radar": [
     {
-      "titre": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
+      "titre": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
       "desc": "",
-      "url": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/"
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"
     },
     {
-      "titre": "AI systems raise more money and collect more signatures than seasoned pros",
+      "titre": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
       "desc": "",
-      "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/"
+      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
     },
     {
-      "titre": "A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat",
+      "titre": "Ferrari’s CEO blames the Luce’s paint job for design backlash",
       "desc": "",
-      "url": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/"
+      "url": "https://www.theverge.com/transportation/1052817/ferrari-ceo-luce-blue"
     },
     {
-      "titre": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "titre": "What we predict will happen in 2027",
       "desc": "",
-      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+      "url": "https://www.theverge.com/video/1052441/2027-predictions-tech-car-buttons-ai-home-robots-auracast"
     },
     {
-      "titre": "The year the techlash came to city council",
+      "titre": "Vevo is shutting down",
       "desc": "",
-      "url": "https://www.theverge.com/policy/1051418/techlash-2026-data-centers-flock-city-council"
+      "url": "https://www.theverge.com/entertainment/1052757/vevo-shutting-down-2027"
     },
     {
-      "titre": "Laptops in 2026 are all about the haves and the have-nots",
+      "titre": "Spotify added a new catalog of unlimited audiobooks",
       "desc": "",
-      "url": "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia"
+      "url": "https://www.theverge.com/tech/1052759/spotify-unlimited-listening-catalog-audiobooks-plus-subscribers"
     }
   ]
 }
