@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-09",
+    "date_longue": "Mercredi 9 décembre 2026",
+    "fichier": "newsletter-2026-12-09.html",
+    "is_today": true,
+    "categories": [
+      "tendances"
+    ],
+    "news": [
+      {
+        "titre": "AI influenced nearly $1 in $4 spent during Cyber Week",
+        "categorie": "tendances",
+        "label": "Tendances"
+      },
+      {
+        "titre": "New wardrobe app ‘Fit Not Found’ aims to curb holiday overspending",
+        "categorie": "tendances",
+        "label": "Tendances"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "date_longue": "Mardi 8 décembre 2026",
     "fichier": "newsletter-2026-12-08.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "tendances"
     ],
