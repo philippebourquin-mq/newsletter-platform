@@ -1,64 +1,72 @@
 {
-  "date": "2026-12-09",
-  "date_longue": "Mercredi 9 décembre 2026",
-  "chapeau": "Édition du Mercredi 9 décembre 2026.",
+  "date": "2026-12-10",
+  "date_longue": "Jeudi 10 décembre 2026",
+  "chapeau": "Édition du Jeudi 10 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-09-001",
+      "id": "2026-12-10-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "✅ source primaire",
-      "titre": "AI influenced nearly $1 in $4 spent during Cyber Week",
+      "confiance": "🔄 multi-sources",
+      "titre": "All Children’s Place stores to close despite $31M bid",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "Retail Dive",
-          "url": "https://www.retaildive.com/news/ai-influenced-spending-cyber-week-holiday-retail/876674/"
+          "url": "https://www.retaildive.com/news/childrens-place-stores-close-despite-bankruptcy-bid/876541/"
+        },
+        {
+          "nom": "Retail Dive",
+          "url": "https://www.retaildive.com/news/famous-footwear-to-close-50-stores-caleres-q3/876680/"
+        },
+        {
+          "nom": "Just Style",
+          "url": "https://www.just-style.com/news/the-childrens-place-seeks-buyer-in-chapter-11-sale/"
         }
       ]
     },
     {
-      "id": "2026-12-09-002",
+      "id": "2026-12-10-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "New wardrobe app ‘Fit Not Found’ aims to curb holiday overspending",
+      "titre": "Classic Birkenstock clog is a ‘monster’ holding back the US business, CEO says",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Just Style",
-          "url": "https://www.just-style.com/news/fit-not-found-launch/"
+          "nom": "Retail Dive",
+          "url": "https://www.retaildive.com/news/birkenstock-boston-clog-monster-us-business-q4-earnings-sales-growth/876937/"
         }
       ]
     }
   ],
   "radar": [
     {
-      "titre": "All Children’s Place stores to close despite $31M bid",
+      "titre": "Lovesac ignites turnaround plan aiming to restore competitive value",
       "desc": "",
-      "url": "https://www.retaildive.com/news/childrens-place-stores-close-despite-bankruptcy-bid/876541/"
+      "url": "https://www.retaildive.com/news/lovesac-turnaround-plan-restore-competitive-value-q3/876968/"
     },
     {
-      "titre": "Consumer spending beyond the holidays",
+      "titre": "Petco has been barking up the wrong tree",
       "desc": "",
-      "url": "https://www.retaildive.com/news/consumer-discretionary-spending-behavior-beyond-holiday-season-inflation-budgets/875997/"
+      "url": "https://www.retaildive.com/news/petco-q3-earnings-sales-decline-cat-growth/876938/"
     },
     {
-      "titre": "Lands’ End swings to Q3 loss on sluggish US online sales, higher costs",
+      "titre": "Oddbox on brand partnerships that “care about people and the planet as much as we do”",
       "desc": "",
-      "url": "https://www.just-style.com/news/lands-end-q3-result/"
+      "url": "https://www.retailgazette.co.uk/blog/2026/12/oddbox-brand-partnerships/"
     },
     {
-      "titre": "Week in review: Why is ‘polyester’ 2026’s top insult?",
+      "titre": "Frasers profits jump 30.9% as luxury strategy gathers pace",
       "desc": "",
-      "url": "https://www.just-style.com/comment/week-in-review-why-is-polyester-2026s-top-insult/"
+      "url": "https://www.retailgazette.co.uk/blog/2026/12/frasers-profits-jump-30-9/"
     },
     {
-      "titre": "Has November stolen Christmas? Why the UK’s biggest shopping month could be changing",
+      "titre": "Ocado drops £191m claim against M&S as partners agree new Merseyside warehouse",
       "desc": "",
-      "url": "https://www.retailgazette.co.uk/blog/2026/12/uks-biggest-shopping-month/"
+      "url": "https://www.retailgazette.co.uk/blog/2026/12/ocado-drops-191m-claim-against-ms-as-partners-agree-new-merseyside-warehouse/"
     }
   ]
 }
