@@ -1,77 +1,73 @@
 {
-  "date": "2026-12-09",
-  "date_longue": "Mercredi 9 décembre 2026",
-  "chapeau": "Édition du Mercredi 9 décembre 2026.",
+  "date": "2026-12-10",
+  "date_longue": "Jeudi 10 décembre 2026",
+  "chapeau": "Édition du Jeudi 10 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-09-001",
+      "id": "2026-12-10-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "🔄 multi-sources",
-      "titre": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+      "titre": "AI systems raise more money and collect more signatures than seasoned pros",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "The Decoder",
-          "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/"
+          "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/"
         },
         {
-          "nom": "The Decoder",
-          "url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/"
-        },
-        {
-          "nom": "The Decoder",
-          "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/"
+          "nom": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
         }
       ]
     },
     {
-      "id": "2026-12-09-002",
+      "id": "2026-12-10-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "✅ source primaire",
-      "titre": "The Download: AI maps the world, and reverse game theory",
+      "titre": "The Download: An AI doomsday forecast and the end of gas stations",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "MIT Technology Review - AI",
-          "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/"
+          "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"
         }
       ]
     }
   ],
   "radar": [
     {
-      "titre": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "titre": "Muse now integrates with Adobe, HubSpot, and more business platforms",
       "desc": "",
-      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
     },
     {
-      "titre": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "titre": "Sunflower’s AI email app is designed to make your inbox a calmer place",
       "desc": "",
-      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
     },
     {
-      "titre": "Ferrari’s CEO blames the Luce’s paint job for design backlash",
+      "titre": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
       "desc": "",
-      "url": "https://www.theverge.com/transportation/1052817/ferrari-ceo-luce-blue"
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
     },
     {
-      "titre": "What we predict will happen in 2027",
+      "titre": "Sony’s XM4C headphones are cheaper now than they were on Black Friday",
       "desc": "",
-      "url": "https://www.theverge.com/video/1052441/2027-predictions-tech-car-buttons-ai-home-robots-auracast"
+      "url": "https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale"
     },
     {
-      "titre": "Vevo is shutting down",
+      "titre": "FCC Chair Brendan Carr indicates more China tech bans are coming",
       "desc": "",
-      "url": "https://www.theverge.com/entertainment/1052757/vevo-shutting-down-2027"
+      "url": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans"
     },
     {
-      "titre": "Spotify added a new catalog of unlimited audiobooks",
+      "titre": "YouTube’s new hub is all about books",
       "desc": "",
-      "url": "https://www.theverge.com/tech/1052759/spotify-unlimited-listening-catalog-audiobooks-plus-subscribers"
+      "url": "https://www.theverge.com/streaming/1053585/youtube-books-section-launch"
     }
   ]
 }
