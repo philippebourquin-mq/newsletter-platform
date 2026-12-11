@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-11",
+    "date_longue": "Vendredi 11 décembre 2026",
+    "fichier": "newsletter-2026-12-11.html",
+    "is_today": true,
+    "categories": [
+      "fonctionnel"
+    ],
+    "news": [
+      {
+        "titre": "Logitech’s Pro X2 Superstrike is a great PC gaming gift that’s $50 off",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      },
+      {
+        "titre": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "date_longue": "Jeudi 10 décembre 2026",
     "fichier": "newsletter-2026-12-10.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "fonctionnel"
     ],

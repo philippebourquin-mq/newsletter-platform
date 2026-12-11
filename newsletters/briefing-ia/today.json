@@ -1,73 +1,81 @@
 {
-  "date": "2026-12-10",
-  "date_longue": "Jeudi 10 décembre 2026",
-  "chapeau": "Édition du Jeudi 10 décembre 2026.",
+  "date": "2026-12-11",
+  "date_longue": "Vendredi 11 décembre 2026",
+  "chapeau": "Édition du Vendredi 11 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-10-001",
+      "id": "2026-12-11-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "🔄 multi-sources",
-      "titre": "AI systems raise more money and collect more signatures than seasoned pros",
+      "titre": "Logitech’s Pro X2 Superstrike is a great PC gaming gift that’s $50 off",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "The Decoder",
-          "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/"
+          "nom": "The Verge AI",
+          "url": "https://www.theverge.com/gadgets/1053642/logitech-superstrike-mouse-pebblebee-hoto-deal-sale"
         },
         {
-          "nom": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
+          "nom": "The Verge AI",
+          "url": "https://www.theverge.com/gadgets/1054043/amazon-alexa-photo-frame-govee-floor-lamp-3-deal-sale"
         }
       ]
     },
     {
-      "id": "2026-12-10-002",
+      "id": "2026-12-11-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "✅ source primaire",
-      "titre": "The Download: An AI doomsday forecast and the end of gas stations",
+      "confiance": "🔄 multi-sources",
+      "titre": "The creator of Pokémon Go has built an AI model that mirrors the real world",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "MIT Technology Review - AI",
-          "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"
+          "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+        },
+        {
+          "nom": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
         }
-      ]
+      ],
+      "rebond_de": {
+        "titre": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
+        "date": "2026-11-28"
+      }
     }
   ],
   "radar": [
     {
-      "titre": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "titre": "Why dim software factories are the way forward",
       "desc": "",
-      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
     },
     {
-      "titre": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "titre": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
       "desc": "",
-      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
     },
     {
-      "titre": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "titre": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
       "desc": "",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/"
     },
     {
-      "titre": "Sony’s XM4C headphones are cheaper now than they were on Black Friday",
+      "titre": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
       "desc": "",
-      "url": "https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale"
+      "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/"
     },
     {
-      "titre": "FCC Chair Brendan Carr indicates more China tech bans are coming",
+      "titre": "This is Microsoft’s new Windows 11 wallpaper",
       "desc": "",
-      "url": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans"
+      "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper"
     },
     {
-      "titre": "YouTube’s new hub is all about books",
+      "titre": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
       "desc": "",
-      "url": "https://www.theverge.com/streaming/1053585/youtube-books-section-launch"
+      "url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google"
     }
   ]
 }
