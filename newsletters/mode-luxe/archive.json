@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-11",
+    "date_longue": "Vendredi 11 décembre 2026",
+    "fichier": "newsletter-2026-12-11.html",
+    "is_today": true,
+    "categories": [
+      "tendances"
+    ],
+    "news": [
+      {
+        "titre": "Faut-il (re)voir L’Amour ouf avec Adèle Exarchopoulos ?",
+        "categorie": "tendances",
+        "label": "Tendances"
+      },
+      {
+        "titre": "Skims, The North Face Return With Snowboard-Inspired Collection",
+        "categorie": "tendances",
+        "label": "Tendances"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "date_longue": "Jeudi 10 décembre 2026",
     "fichier": "newsletter-2026-12-10.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "tendances"
     ],

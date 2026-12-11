@@ -1,64 +1,88 @@
 {
-  "date": "2026-12-10",
-  "date_longue": "Jeudi 10 décembre 2026",
-  "chapeau": "Édition du Jeudi 10 décembre 2026.",
+  "date": "2026-12-11",
+  "date_longue": "Vendredi 11 décembre 2026",
+  "chapeau": "Édition du Vendredi 11 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-10-001",
+      "id": "2026-12-11-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "✅ source primaire",
-      "titre": "The Best Affordable Mattresses of 2026 (That Rival Those Found at Luxury Hotels)",
+      "confiance": "🔄 multi-sources",
+      "titre": "Faut-il (re)voir L’Amour ouf avec Adèle Exarchopoulos ?",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "WWD",
-          "url": "https://wwd.com/shop/shop-home/best-affordable-mattresses-1235944198/"
+          "nom": "Numéro Magazine",
+          "url": "https://numero.com/culture/cinema/l-amour-ouf-adele-exarchopoulos/"
+        },
+        {
+          "nom": "Numéro Magazine",
+          "url": "https://numero.com/culture/cinema/dakota-johnson-materialists-celine-song/"
+        },
+        {
+          "nom": "Numéro Magazine",
+          "url": "https://numero.com/culture/cinema/babylon-brad-pitt-margot-robbie/"
+        },
+        {
+          "nom": "Numéro Magazine",
+          "url": "https://numero.com/culture/cinema/mariage-au-gout-dorange-critique/"
+        },
+        {
+          "nom": "Numéro Magazine",
+          "url": "https://numero.com/culture/cinema/le-testament-d-ann-lee-chronique/"
+        },
+        {
+          "nom": "Numéro Magazine",
+          "url": "https://numero.com/culture/cinema/drole-mais-inegal-que-vaut-fumer-fait-tousser-le-nouveau-quentin-dupieux/"
         }
       ]
     },
     {
-      "id": "2026-12-10-002",
+      "id": "2026-12-11-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "✅ source primaire",
-      "titre": "FN’s Collab of the Year Between Celine and Reebok Just Got Two New Colorways",
+      "confiance": "🔄 multi-sources",
+      "titre": "Skims, The North Face Return With Snowboard-Inspired Collection",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "WWD",
-          "url": "https://wwd.com/footwear-news/sneaker-news/celine-reebok-freestyle-lo-oxblood-red-beige-december-2026-1239489860/"
+          "url": "https://wwd.com/fashion-news/fashion-scoops/skims-the-north-face-snowboard-collection-kim-kardashian-1239481050/"
+        },
+        {
+          "nom": "Céline Dior Valentino",
+          "url": "https://www.artnews.com/art-news/news/loewes-fall-2026-collection-cosima-von-bonins-in-stores-1234797445"
         }
       ]
     }
   ],
   "radar": [
     {
-      "titre": "Nike Already Has New Air Force 1s Ready for Valentine’s Day — Here’s a First Look",
+      "titre": "Textile Mills May Already Have the Tools to Track Microfiber Pollution",
       "desc": "",
-      "url": "https://wwd.com/footwear-news/sneaker-news/nike-air-force-1-low-valentines-day-release-date-iu2702-601-1239489831/"
+      "url": "https://wwd.com/sourcing-journal/industry-news/textile-wastewater-microfiber-pollution-tmc-zdhc-1239489418/"
     },
     {
-      "titre": "Nike Is Doing Up Foamposites in Phoenix Suns Colors for NBA All-Star Weekend",
+      "titre": "Rhea Norwood Wants You to Understand Lydia Bennet",
       "desc": "",
-      "url": "https://wwd.com/footwear-news/sneaker-news/nike-foamposite-phoenix-suns-release-date-iq0159-500-1239489488/"
+      "url": "https://wwd.com/eye/people/rhea-norwood-pride-and-prejudice-netflix-1239491766/"
     },
     {
-      "titre": "Birkenstock Shares Down After Warning of Slower Growth Ahead as U.S. Business Slows",
+      "titre": "OTB’s Andrea Rosso Named Vice President of EPR-Aimed Consortium Re.Crea",
       "desc": "",
-      "url": "https://wwd.com/footwear-news/shoe-industry-news/birkenstock-birk-q4-2026-earnings-us-market-slower-growth-1239489315/"
+      "url": "https://wwd.com/fashion-news/fashion-scoops/otb-group-andrea-rosso-vice-president-re-crea-consortium-1239491760/"
     },
     {
-      "titre": "Lisa Bonet Sports Glowing Gold Third Eye at ‘Dune: Part Three’ U.K. Premiere",
+      "titre": "Talk to My Agent: Small Wins for Agentic Commerce",
       "desc": "",
-      "url": "https://wwd.com/pop-culture/celebrity-news/lisa-bonet-gold-third-eye-dune-part-three-uk-premiere-1239489396/"
+      "url": "https://wwd.com/sourcing-journal/industry-news/talk-to-my-agent-small-wins-gap-meta-threedium-1239491001/"
     },
     {
-      "titre": "Northwestern Researchers Target Cost Barrier to Nylon Recycling",
+      "titre": "After Miami Art Basel Debut, Vans and Andrew Skate’s Era 59 Gets Wider Release",
       "desc": "",
-      "url": "https://wwd.com/sourcing-journal/sustainability/northwestern-nylanova-nylon-chemical-textile-recycling-1239488830/"
+      "url": "https://wwd.com/footwear-news/sneaker-news/vans-andrew-skate-era-59-release-date-1239491868/"
     }
   ]
 }
