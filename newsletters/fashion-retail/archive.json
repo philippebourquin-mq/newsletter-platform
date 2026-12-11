@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-11",
+    "date_longue": "Vendredi 11 décembre 2026",
+    "fichier": "newsletter-2026-12-11.html",
+    "is_today": true,
+    "categories": [
+      "tendances"
+    ],
+    "news": [
+      {
+        "titre": "Shipping delays prompt UK retailers to reassess peak-season stock plans",
+        "categorie": "tendances",
+        "label": "Tendances"
+      },
+      {
+        "titre": "Pantalon taille haute femme, comment vérifier la coupe à l’essayage ?",
+        "categorie": "tendances",
+        "label": "Tendances"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "date_longue": "Jeudi 10 décembre 2026",
     "fichier": "newsletter-2026-12-10.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "tendances"
     ],
