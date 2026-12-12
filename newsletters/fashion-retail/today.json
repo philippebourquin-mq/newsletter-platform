@@ -1,57 +1,48 @@
 {
-  "date": "2026-12-11",
-  "date_longue": "Vendredi 11 décembre 2026",
-  "chapeau": "Édition du Vendredi 11 décembre 2026.",
+  "date": "2026-12-12",
+  "date_longue": "Samedi 12 décembre 2026",
+  "chapeau": "Édition du Samedi 12 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-11-001",
+      "id": "2026-12-12-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "🔄 multi-sources",
-      "titre": "Shipping delays prompt UK retailers to reassess peak-season stock plans",
+      "titre": "Has November stolen Christmas? Why the UK’s biggest shopping month could be changing",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Just Style",
-          "url": "https://www.just-style.com/news/uk-retailers-shipping-delays/"
+          "nom": "Retail Gazette",
+          "url": "https://www.retailgazette.co.uk/blog/2026/12/uks-biggest-shopping-month/"
         },
         {
           "nom": "Just Style",
-          "url": "https://www.just-style.com/news/us-import-cargo-tariff-4/"
+          "url": "https://www.just-style.com/news/us-consumers-spent-15-6bn-on-cyber-monday-in-biggest-online-shopping-day-of-all-time/"
+        },
+        {
+          "nom": "Just Style",
+          "url": "https://www.just-style.com/news/us-retail-sales-november-2/"
         }
       ]
     },
     {
-      "id": "2026-12-11-002",
+      "id": "2026-12-12-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "🔄 multi-sources",
-      "titre": "Pantalon taille haute femme, comment vérifier la coupe à l’essayage ?",
+      "confiance": "✅ source primaire",
+      "titre": "Beauty, apparel set to win with last-minute holiday shoppers",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Journal du Textile",
-          "url": "https://www.journaldutextile.com/pantalon-taille-haute-femme"
-        },
-        {
-          "nom": "Journal du Textile",
-          "url": "https://www.journaldutextile.com/chaussures-pieds-larges-femme"
+          "nom": "Retail Dive",
+          "url": "https://www.retaildive.com/news/beauty-apparel-set-to-win-with-last-minute-holiday-shoppers/876897/"
         }
-      ],
-      "rebond_de": {
-        "titre": "Pantalon patte d’eph, comment reconnaître et porter cette coupe évasée ?",
-        "date": "2026-12-07"
-      }
+      ]
     }
   ],
   "radar": [
-    {
-      "titre": "Beauty, apparel set to win with last-minute holiday shoppers",
-      "desc": "",
-      "url": "https://www.retaildive.com/news/beauty-apparel-set-to-win-with-last-minute-holiday-shoppers/876897/"
-    },
     {
       "titre": "RH blames low demand on housing market. Analysts are skeptical.",
       "desc": "",
@@ -71,6 +62,11 @@
       "titre": "L.L. Bean exits Japan and Vera Bradley raises outlook",
       "desc": "",
       "url": "https://www.retaildive.com/news/ll-bean-exits-japan-and-vera-bradley-raises-outlook/877020/"
+    },
+    {
+      "titre": "Marketplace France: the 10 best platforms to sell on in 2026",
+      "desc": "",
+      "url": "https://www.shippypro.com/blog/en/best-marketplaces-in-france-2026"
     }
   ]
 }

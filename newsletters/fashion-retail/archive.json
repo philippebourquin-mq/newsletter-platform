@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-12",
+    "date_longue": "Samedi 12 décembre 2026",
+    "fichier": "newsletter-2026-12-12.html",
+    "is_today": true,
+    "categories": [
+      "tendances"
+    ],
+    "news": [
+      {
+        "titre": "Has November stolen Christmas? Why the UK’s biggest shopping month could be changing",
+        "categorie": "tendances",
+        "label": "Tendances"
+      },
+      {
+        "titre": "Beauty, apparel set to win with last-minute holiday shoppers",
+        "categorie": "tendances",
+        "label": "Tendances"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "date_longue": "Vendredi 11 décembre 2026",
     "fichier": "newsletter-2026-12-11.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "tendances"
     ],
