@@ -13,7 +13,7 @@
       "primaute": 5,
       "clarte": 4,
       "pertinence": 5,
-      "score_global": 3.04,
+      "score_global": 3.02,
       "notes": "Source primaire directe, annonces officielles"
     },
     {
@@ -24,7 +24,7 @@
       "primaute": 5,
       "clarte": 5,
       "pertinence": 5,
-      "score_global": 1.24,
+      "score_global": 1.22,
       "notes": "Source primaire, recherche et annonces Claude"
     },
     {
@@ -35,7 +35,7 @@
       "primaute": 5,
       "clarte": 4,
       "pertinence": 5,
-      "score_global": 1.16,
+      "score_global": 1.14,
       "notes": "Recherche fondamentale et produits Google AI"
     },
     {
@@ -68,7 +68,7 @@
       "primaute": 3,
       "clarte": 5,
       "pertinence": 5,
-      "score_global": 5.0,
+      "score_global": 4.98,
       "notes": "Analyse approfondie, perspective académique"
     },
     {
@@ -79,7 +79,7 @@
       "primaute": 4,
       "clarte": 4,
       "pertinence": 5,
-      "score_global": 4.98,
+      "score_global": 4.96,
       "notes": "Couverture rapide, levées de fonds, produits"
     },
     {
@@ -101,7 +101,7 @@
       "primaute": 3,
       "clarte": 5,
       "pertinence": 4,
-      "score_global": 2.46,
+      "score_global": 2.44,
       "notes": "Analyse technique approfondie"
     },
     {
@@ -112,7 +112,7 @@
       "primaute": 3,
       "clarte": 5,
       "pertinence": 5,
-      "score_global": 1.02,
+      "score_global": 1.0,
       "notes": "Newsletter populaire, bon filtre éditorial"
     },
     {
@@ -123,7 +123,7 @@
       "primaute": 4,
       "clarte": 4,
       "pertinence": 5,
-      "score_global": 2.06,
+      "score_global": 2.04,
       "notes": "Open source, modèles, communauté"
     },
     {
@@ -145,7 +145,7 @@
       "primaute": 3,
       "clarte": 5,
       "pertinence": 5,
-      "score_global": 4.98,
+      "score_global": 4.96,
       "notes": "Couverture AI quotidienne, clair et rapide"
     }
   ],
@@ -5246,8 +5246,18 @@
       "nom": "Google DeepMind Blog",
       "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "ajoute_le": "2026-12-11"
+    },
+    {
+      "nom": "The Verge AI",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "ajoute_le": "2026-12-12"
+    },
+    {
+      "nom": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "ajoute_le": "2026-12-12"
     }
   ],
-  "derniere_maj": "2026-12-11",
+  "derniere_maj": "2026-12-12",
   "sources_candidates": []
 }

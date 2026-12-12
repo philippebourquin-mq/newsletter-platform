@@ -1,81 +1,69 @@
 {
-  "date": "2026-12-11",
-  "date_longue": "Vendredi 11 décembre 2026",
-  "chapeau": "Édition du Vendredi 11 décembre 2026.",
+  "date": "2026-12-12",
+  "date_longue": "Samedi 12 décembre 2026",
+  "chapeau": "Édition du Samedi 12 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-11-001",
+      "id": "2026-12-12-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "🔄 multi-sources",
-      "titre": "Logitech’s Pro X2 Superstrike is a great PC gaming gift that’s $50 off",
+      "confiance": "✅ source primaire",
+      "titre": "OpenAI’s new water and power numbers are missing the big picture",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "The Verge AI",
-          "url": "https://www.theverge.com/gadgets/1053642/logitech-superstrike-mouse-pebblebee-hoto-deal-sale"
-        },
-        {
-          "nom": "The Verge AI",
-          "url": "https://www.theverge.com/gadgets/1054043/amazon-alexa-photo-frame-govee-floor-lamp-3-deal-sale"
+          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
         }
       ]
     },
     {
-      "id": "2026-12-11-002",
+      "id": "2026-12-12-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "🔄 multi-sources",
-      "titre": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "confiance": "✅ source primaire",
+      "titre": "Ledger tells Taproot users to move funds",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "MIT Technology Review - AI",
-          "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
-        },
-        {
-          "nom": "Google DeepMind Blog",
-          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+          "nom": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds"
         }
-      ],
-      "rebond_de": {
-        "titre": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
-        "date": "2026-11-28"
-      }
+      ]
     }
   ],
   "radar": [
     {
-      "titre": "Why dim software factories are the way forward",
+      "titre": "Boys Noize on his tech obsessions and investing in yourself",
       "desc": "",
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+      "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire"
     },
     {
-      "titre": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "titre": "Teenage Engineering’s KO-Amp is almost a knockout",
       "desc": "",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+      "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review"
     },
     {
-      "titre": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+      "titre": "Time to get back into Fortnite",
       "desc": "",
-      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/"
+      "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer"
     },
     {
-      "titre": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+      "titre": "AI fan films have none of their low-budget predecessors’ human charm",
       "desc": "",
-      "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
     },
     {
-      "titre": "This is Microsoft’s new Windows 11 wallpaper",
+      "titre": "Britain's AI safety watchdog laid out its first playbook for frontier models",
       "desc": "",
-      "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper"
+      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/"
     },
     {
-      "titre": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
+      "titre": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
       "desc": "",
-      "url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google"
+      "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/"
     }
   ]
 }
