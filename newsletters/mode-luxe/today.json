@@ -1,64 +1,61 @@
 {
-  "date": "2026-12-11",
-  "date_longue": "Vendredi 11 décembre 2026",
-  "chapeau": "Édition du Vendredi 11 décembre 2026.",
+  "date": "2026-12-12",
+  "date_longue": "Samedi 12 décembre 2026",
+  "chapeau": "Édition du Samedi 12 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-11-001",
+      "id": "2026-12-12-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "🔄 multi-sources",
-      "titre": "Faut-il (re)voir L’Amour ouf avec Adèle Exarchopoulos ?",
-      "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
-      "sources": [
-        {
-          "nom": "Numéro Magazine",
-          "url": "https://numero.com/culture/cinema/l-amour-ouf-adele-exarchopoulos/"
-        },
-        {
-          "nom": "Numéro Magazine",
-          "url": "https://numero.com/culture/cinema/dakota-johnson-materialists-celine-song/"
-        },
-        {
-          "nom": "Numéro Magazine",
-          "url": "https://numero.com/culture/cinema/babylon-brad-pitt-margot-robbie/"
-        },
-        {
-          "nom": "Numéro Magazine",
-          "url": "https://numero.com/culture/cinema/mariage-au-gout-dorange-critique/"
-        },
-        {
-          "nom": "Numéro Magazine",
-          "url": "https://numero.com/culture/cinema/le-testament-d-ann-lee-chronique/"
-        },
-        {
-          "nom": "Numéro Magazine",
-          "url": "https://numero.com/culture/cinema/drole-mais-inegal-que-vaut-fumer-fait-tousser-le-nouveau-quentin-dupieux/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-11-002",
-      "num": 2,
-      "categorie": "tendances",
-      "label": "Tendances",
-      "confiance": "🔄 multi-sources",
-      "titre": "Skims, The North Face Return With Snowboard-Inspired Collection",
+      "titre": "Taylor Swift’s Icy Pink Sugarplum Fairy Glam Is the Perfect Pop of Color for Winter",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "WWD",
-          "url": "https://wwd.com/fashion-news/fashion-scoops/skims-the-north-face-snowboard-collection-kim-kardashian-1239481050/"
+          "url": "https://wwd.com/pop-culture/celebrity-news/taylor-swift-icy-pink-glam-thr-breakfast-gala-1239476607/"
         },
         {
-          "nom": "Céline Dior Valentino",
-          "url": "https://www.artnews.com/art-news/news/loewes-fall-2026-collection-cosima-von-bonins-in-stores-1234797445"
+          "nom": "WWD",
+          "url": "https://wwd.com/pop-culture/celebrity-news/taylor-swift-surprise-appearance-academy-luncheon-bun-1239486931/"
+        },
+        {
+          "nom": "WWD",
+          "url": "https://wwd.com/pop-culture/celebrity-news/hunter-schafer-pink-glam-2026-game-awards-1239491622/"
+        },
+        {
+          "nom": "WWD",
+          "url": "https://wwd.com/footwear-news/shoe-trends/taylor-swift-boot-style-cowboy-country-christian-louboutin-1239491705/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-002",
+      "num": 2,
+      "categorie": "tendances",
+      "label": "Tendances",
+      "confiance": "🔄 multi-sources",
+      "titre": "33 Club Singapore: The Watch Collectors' Club",
+      "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
+      "sources": [
+        {
+          "nom": "Luxe Digital",
+          "url": "https://luxe.digital/scene/33-club-singapore-membership/"
+        },
+        {
+          "nom": "Luxe Digital",
+          "url": "https://luxe.digital/scene/mandala-club-membership/"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "titre": "Quels livres sur la musique (s’)offrir en 2026 ?",
+      "desc": "",
+      "url": "https://numero.com/culture/musique/les-meilleurs-livres-sur-la-musique-de-2026/"
+    },
     {
       "titre": "Textile Mills May Already Have the Tools to Track Microfiber Pollution",
       "desc": "",
@@ -78,11 +75,6 @@
       "titre": "Talk to My Agent: Small Wins for Agentic Commerce",
       "desc": "",
       "url": "https://wwd.com/sourcing-journal/industry-news/talk-to-my-agent-small-wins-gap-meta-threedium-1239491001/"
-    },
-    {
-      "titre": "After Miami Art Basel Debut, Vans and Andrew Skate’s Era 59 Gets Wider Release",
-      "desc": "",
-      "url": "https://wwd.com/footwear-news/sneaker-news/vans-andrew-skate-era-59-release-date-1239491868/"
     }
   ]
 }
