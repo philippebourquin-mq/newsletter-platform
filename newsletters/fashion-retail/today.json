@@ -1,58 +1,40 @@
 {
-  "date": "2026-12-12",
-  "date_longue": "Samedi 12 décembre 2026",
-  "chapeau": "Édition du Samedi 12 décembre 2026.",
+  "date": "2026-12-13",
+  "date_longue": "Dimanche 13 décembre 2026",
+  "chapeau": "Édition du Dimanche 13 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-12-001",
+      "id": "2026-12-13-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "🔄 multi-sources",
-      "titre": "Has November stolen Christmas? Why the UK’s biggest shopping month could be changing",
-      "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
-      "sources": [
-        {
-          "nom": "Retail Gazette",
-          "url": "https://www.retailgazette.co.uk/blog/2026/12/uks-biggest-shopping-month/"
-        },
-        {
-          "nom": "Just Style",
-          "url": "https://www.just-style.com/news/us-consumers-spent-15-6bn-on-cyber-monday-in-biggest-online-shopping-day-of-all-time/"
-        },
-        {
-          "nom": "Just Style",
-          "url": "https://www.just-style.com/news/us-retail-sales-november-2/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-12-002",
-      "num": 2,
-      "categorie": "tendances",
-      "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Beauty, apparel set to win with last-minute holiday shoppers",
+      "titre": "RH blames low demand on housing market. Analysts are skeptical.",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "Retail Dive",
-          "url": "https://www.retaildive.com/news/beauty-apparel-set-to-win-with-last-minute-holiday-shoppers/876897/"
+          "url": "https://www.retaildive.com/news/rh-blames-low-demand-on-housing-market-analysts-are-skeptical/877091/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-002",
+      "num": 2,
+      "categorie": "tendances",
+      "label": "Tendances",
+      "confiance": "✅ source primaire",
+      "titre": "Rent the Runway adds another Nordstrom alum to its C-suite",
+      "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
+      "sources": [
+        {
+          "nom": "Retail Dive",
+          "url": "https://www.retaildive.com/news/rent-the-runway-adds-another-nordstrom-alum-c-suite-chief-technology-officer/877060/"
         }
       ]
     }
   ],
   "radar": [
-    {
-      "titre": "RH blames low demand on housing market. Analysts are skeptical.",
-      "desc": "",
-      "url": "https://www.retaildive.com/news/rh-blames-low-demand-on-housing-market-analysts-are-skeptical/877091/"
-    },
-    {
-      "titre": "Rent the Runway adds another Nordstrom alum to its C-suite",
-      "desc": "",
-      "url": "https://www.retaildive.com/news/rent-the-runway-adds-another-nordstrom-alum-c-suite-chief-technology-officer/877060/"
-    },
     {
       "titre": "Creators drive $1B in sales on TikTok Shop during Black Friday campaign",
       "desc": "",
@@ -67,6 +49,16 @@
       "titre": "Marketplace France: the 10 best platforms to sell on in 2026",
       "desc": "",
       "url": "https://www.shippypro.com/blog/en/best-marketplaces-in-france-2026"
+    },
+    {
+      "titre": "Lovesac ignites turnaround plan aiming to restore competitive value",
+      "desc": "",
+      "url": "https://www.retaildive.com/news/lovesac-turnaround-plan-restore-competitive-value-q3/876968/"
+    },
+    {
+      "titre": "Petco has been barking up the wrong tree",
+      "desc": "",
+      "url": "https://www.retaildive.com/news/petco-q3-earnings-sales-decline-cat-growth/876938/"
     }
   ]
 }
