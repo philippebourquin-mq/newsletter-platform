@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-13",
+    "date_longue": "Dimanche 13 décembre 2026",
+    "fichier": "newsletter-2026-12-13.html",
+    "is_today": true,
+    "categories": [
+      "fonctionnel"
+    ],
+    "news": [
+      {
+        "titre": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      },
+      {
+        "titre": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "date_longue": "Samedi 12 décembre 2026",
     "fichier": "newsletter-2026-12-12.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "fonctionnel"
     ],

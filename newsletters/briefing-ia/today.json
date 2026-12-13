@@ -1,69 +1,81 @@
 {
-  "date": "2026-12-12",
-  "date_longue": "Samedi 12 décembre 2026",
-  "chapeau": "Édition du Samedi 12 décembre 2026.",
+  "date": "2026-12-13",
+  "date_longue": "Dimanche 13 décembre 2026",
+  "chapeau": "Édition du Dimanche 13 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-12-001",
+      "id": "2026-12-13-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "✅ source primaire",
-      "titre": "OpenAI’s new water and power numbers are missing the big picture",
+      "confiance": "🔄 multi-sources",
+      "titre": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "The Verge AI",
-          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+          "nom": "The Decoder",
+          "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/"
+        },
+        {
+          "nom": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+        },
+        {
+          "nom": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
         }
-      ]
+      ],
+      "rebond_de": {
+        "titre": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
+        "date": "2026-11-30"
+      }
     },
     {
-      "id": "2026-12-12-002",
+      "id": "2026-12-13-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "✅ source primaire",
-      "titre": "Ledger tells Taproot users to move funds",
+      "titre": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "The Verge AI",
-          "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds"
+          "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026"
         }
       ]
     }
   ],
   "radar": [
     {
-      "titre": "Boys Noize on his tech obsessions and investing in yourself",
+      "titre": "My favorite albums of 2026",
       "desc": "",
-      "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire"
+      "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026"
     },
     {
-      "titre": "Teenage Engineering’s KO-Amp is almost a knockout",
+      "titre": "Sega wants players to vote on what franchise to bring back in 2027",
       "desc": "",
-      "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review"
+      "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027"
     },
     {
-      "titre": "Time to get back into Fortnite",
+      "titre": "Boox’s Picco takes the tiny e-reader crown",
       "desc": "",
-      "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer"
+      "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on"
     },
     {
-      "titre": "AI fan films have none of their low-budget predecessors’ human charm",
+      "titre": "Why I’m returning the hottest cameras of the year",
       "desc": "",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+      "url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins"
     },
     {
-      "titre": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "titre": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
       "desc": "",
-      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/"
+      "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend"
     },
     {
-      "titre": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+      "titre": "There’s more to the AI viking slop that’s circulating the internet",
       "desc": "",
-      "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/"
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
     }
   ]
 }
