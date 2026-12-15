@@ -1,64 +1,76 @@
 {
-  "date": "2026-12-14",
-  "date_longue": "Lundi 14 décembre 2026",
-  "chapeau": "Édition du Lundi 14 décembre 2026.",
+  "date": "2026-12-15",
+  "date_longue": "Mardi 15 décembre 2026",
+  "chapeau": "Édition du Mardi 15 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-14-001",
+      "id": "2026-12-15-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "✅ source primaire",
-      "titre": "Armani Group Stake Sale Could Happen This Week",
+      "confiance": "🔄 multi-sources",
+      "titre": "De Chanel à Louis Vuitton, les collections de ski qui habillent les pistes cet hiver",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "WWD",
-          "url": "https://wwd.com/business-news/business-features/armani-group-stake-sale-near-completion-1239496869/"
+          "nom": "Numéro Magazine",
+          "url": "https://numero.com/mode/collections-ski-mode-2026/"
+        },
+        {
+          "nom": "Numéro Magazine",
+          "url": "https://numero.com/mode/mode-homme/lv-lvtitude-louis-vuitton/"
         }
-      ]
+      ],
+      "rebond_de": {
+        "titre": "Louis Vuitton presents 2026 holiday campaign",
+        "date": "2026-12-03"
+      }
     },
     {
-      "id": "2026-12-14-002",
+      "id": "2026-12-15-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "✅ source primaire",
-      "titre": "Inside Adidas’ Latest C-suite Moves",
+      "confiance": "🔄 multi-sources",
+      "titre": "Tiffany opens archives for HBO’s ‘The Gilded Age’",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "WWD",
-          "url": "https://wwd.com/footwear-news/shoe-industry-news/adidas-mathieu-sidokpohou-dan-barnicle-board-members-1239496747/"
+          "nom": "Luxury Daily",
+          "url": "https://www.luxurydaily.com/tiffany-opens-archives-for-hbos-the-gilded-age/"
+        },
+        {
+          "nom": "Numéro Magazine",
+          "url": "https://numero.com/joaillerie/bijoux/tiffany-co-bijoux-the-gilded-age/"
         }
       ]
     }
   ],
   "radar": [
     {
-      "titre": "Nicholas Daley Marks 10th Anniversary With Capsule for Goat",
+      "titre": "How Quinn Shephard Brought Her Teenage Dreams Live With ‘The Body’",
       "desc": "",
-      "url": "https://wwd.com/menswear-news/mens-fashion/nicholas-daley-10th-anniversary-goat-capsule-1239483211/"
+      "url": "https://wwd.com/eye/people/netflix-the-body-quinn-shephard-1239485584/"
     },
     {
-      "titre": "Chrissy Teigen Sports Fresh-Faced Glam at Baby2Baby Holiday Event",
+      "titre": "Michael Jordan’s Air Jordan 6 Is Getting a New Batman-Themed Style Referencing an Obscure Piece of Sneaker Lore",
       "desc": "",
-      "url": "https://wwd.com/pop-culture/celebrity-news/chrissy-teigen-fresh-glam-baby2baby-holiday-event-1239496800/"
+      "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-6-retro-batman-2027-release-date-1239500142/"
     },
     {
-      "titre": "Hilary Duff Shines in Bright Glam at Jingle Ball",
+      "titre": "Here Are Some Surprising Shoe Brands That Are Attracting Gen Z Now",
       "desc": "",
-      "url": "https://wwd.com/pop-culture/celebrity-news/hilary-duff-bright-glowy-makeup-z100-jingle-ball-1239496674/"
+      "url": "https://wwd.com/footwear-news/shoe-industry-news/gen-z-demographics-fashion-footwear-sneakers-1239493370/"
     },
     {
-      "titre": "‘Super Saturday’ Sales to Outpace Last Year, Says NRF",
+      "titre": "United Legwear & Apparel Seen Under Financial Strain",
       "desc": "",
-      "url": "https://wwd.com/sourcing-journal/industry-news/nrf-says-super-saturday-sales-to-outpace-last-year-1239496974/"
+      "url": "https://wwd.com/business-news/financial/united-legwear-apparel-difficulties-brands-1239499221/"
     },
     {
-      "titre": "A Dancing Dynasty’s Van Cleef & Arpels Ballerina Goes to Christie’s",
+      "titre": "Fashion’s Textile Waste Obligations are Multiplying. So Are the Rules.",
       "desc": "",
-      "url": "https://wwd.com/accessories-news/jewelry/christies-jewelry-van-cleef-arpels-ballerina-sandrini-1239496389/"
+      "url": "https://wwd.com/sourcing-journal/industry-news/global-fashion-agenda-textile-epr-waste-regulations-1239498956/"
     }
   ]
 }
