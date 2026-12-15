@@ -13,7 +13,7 @@
       "primaute": 5,
       "clarte": 4,
       "pertinence": 5,
-      "score_global": 2.98,
+      "score_global": 2.96,
       "notes": "Source primaire directe, annonces officielles"
     },
     {
@@ -24,7 +24,7 @@
       "primaute": 5,
       "clarte": 5,
       "pertinence": 5,
-      "score_global": 1.18,
+      "score_global": 1.16,
       "notes": "Source primaire, recherche et annonces Claude"
     },
     {
@@ -35,7 +35,7 @@
       "primaute": 5,
       "clarte": 4,
       "pertinence": 5,
-      "score_global": 1.1,
+      "score_global": 1.08,
       "notes": "Recherche fondamentale et produits Google AI"
     },
     {
@@ -68,7 +68,7 @@
       "primaute": 3,
       "clarte": 5,
       "pertinence": 5,
-      "score_global": 4.94,
+      "score_global": 4.92,
       "notes": "Analyse approfondie, perspective académique"
     },
     {
@@ -79,7 +79,7 @@
       "primaute": 4,
       "clarte": 4,
       "pertinence": 5,
-      "score_global": 4.98,
+      "score_global": 5.0,
       "notes": "Couverture rapide, levées de fonds, produits"
     },
     {
@@ -90,7 +90,7 @@
       "primaute": 4,
       "clarte": 5,
       "pertinence": 4,
-      "score_global": 5.0,
+      "score_global": 4.98,
       "notes": "Vulgarisation de qualité, impact utilisateur"
     },
     {
@@ -101,7 +101,7 @@
       "primaute": 3,
       "clarte": 5,
       "pertinence": 4,
-      "score_global": 2.4,
+      "score_global": 2.5,
       "notes": "Analyse technique approfondie"
     },
     {
@@ -123,7 +123,7 @@
       "primaute": 4,
       "clarte": 4,
       "pertinence": 5,
-      "score_global": 2.0,
+      "score_global": 2.1,
       "notes": "Open source, modèles, communauté"
     },
     {
@@ -134,7 +134,7 @@
       "primaute": 5,
       "clarte": 2,
       "pertinence": 4,
-      "score_global": 1.0,
+      "score_global": 1.1,
       "notes": "Papers de recherche, à vulgariser"
     },
     {
@@ -145,7 +145,7 @@
       "primaute": 3,
       "clarte": 5,
       "pertinence": 5,
-      "score_global": 4.98,
+      "score_global": 5.0,
       "notes": "Couverture AI quotidienne, clair et rapide"
     }
   ],
@@ -5286,8 +5286,33 @@
       "nom": "The Verge AI",
       "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
       "ajoute_le": "2026-12-14"
+    },
+    {
+      "nom": "Ars Technica AI",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "ajoute_le": "2026-12-15"
+    },
+    {
+      "nom": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "ajoute_le": "2026-12-15"
+    },
+    {
+      "nom": "ArXiv AI (papers populaires)",
+      "url": "https://arxiv.org/abs/2404.15159",
+      "ajoute_le": "2026-12-15"
+    },
+    {
+      "nom": "The Decoder",
+      "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+      "ajoute_le": "2026-12-15"
+    },
+    {
+      "nom": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "ajoute_le": "2026-12-15"
     }
   ],
-  "derniere_maj": "2026-12-14",
+  "derniere_maj": "2026-12-15",
   "sources_candidates": []
 }

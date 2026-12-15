@@ -1,69 +1,85 @@
 {
-  "date": "2026-12-14",
-  "date_longue": "Lundi 14 décembre 2026",
-  "chapeau": "Édition du Lundi 14 décembre 2026.",
+  "date": "2026-12-15",
+  "date_longue": "Mardi 15 décembre 2026",
+  "chapeau": "Édition du Mardi 15 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-14-001",
+      "id": "2026-12-15-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "✅ source primaire",
-      "titre": "The sweat-resistant Beats 360 headphones are back to their best price",
+      "confiance": "🔄 multi-sources",
+      "titre": "Microsoft president says AI models converse using \"language\" humans don't understand",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "The Verge AI",
-          "url": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale"
+          "nom": "Ars Technica AI",
+          "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+        },
+        {
+          "nom": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
+        },
+        {
+          "nom": "ArXiv AI (papers populaires)",
+          "url": "https://arxiv.org/abs/2404.15159"
+        },
+        {
+          "nom": "The Decoder",
+          "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/"
         }
-      ]
+      ],
+      "rebond_de": {
+        "titre": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+        "date": "2026-12-05"
+      }
     },
     {
-      "id": "2026-12-14-002",
+      "id": "2026-12-15-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "✅ source primaire",
-      "titre": "Stack Overflow’s boss insists it isn’t dying",
+      "titre": "A new kind of cyberattack is targeting coding agents",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "The Verge AI",
-          "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex"
+          "nom": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
         }
       ]
     }
   ],
   "radar": [
     {
-      "titre": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
+      "titre": "Will a cuter robot get physical AI into homes faster?",
       "desc": "",
-      "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/"
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
     },
     {
-      "titre": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+      "titre": "AI agents are running into a busywork problem",
       "desc": "",
-      "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/"
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
     },
     {
-      "titre": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
+      "titre": "The New York Times reaches AI licensing deal with Google",
       "desc": "",
-      "url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/"
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
     },
     {
-      "titre": "South Korea launches free, government-backed AI service to rival ChatGPT",
+      "titre": "Skylight’s latest smart calendars have returned to their best price of the year",
       "desc": "",
-      "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/"
+      "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal"
     },
     {
-      "titre": "The AI clone economy",
+      "titre": "Bluesky gets an edit button",
       "desc": "",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+      "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button"
     },
     {
-      "titre": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "titre": "Of course the Avengers sat down with Kai Cenat",
       "desc": "",
-      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+      "url": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers"
     }
   ]
 }
