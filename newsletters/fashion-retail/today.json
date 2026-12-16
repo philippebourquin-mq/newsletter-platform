@@ -1,64 +1,72 @@
 {
-  "date": "2026-12-15",
-  "date_longue": "Mardi 15 décembre 2026",
-  "chapeau": "Édition du Mardi 15 décembre 2026.",
+  "date": "2026-12-16",
+  "date_longue": "Mercredi 16 décembre 2026",
+  "chapeau": "Édition du Mercredi 16 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-15-001",
+      "id": "2026-12-16-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "✅ source primaire",
-      "titre": "Lululemon’s turnaround is falling predominantly on two Nike vets. Can they get it right?",
+      "confiance": "🔄 multi-sources",
+      "titre": "Gen Z, millennials turn to AI shopping to lower holiday stress",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "Retail Dive",
-          "url": "https://www.retaildive.com/news/lululemon-turnaround-two-nike-vets/877338/"
+          "url": "https://www.retaildive.com/news/gen-z-millennials-ai-shopping-lower-holiday-stress/876335/"
+        },
+        {
+          "nom": "Retail Dive",
+          "url": "https://www.retaildive.com/news/holiday-retail-spending-grows-lower-income-shoppers/877219/"
         }
       ]
     },
     {
-      "id": "2026-12-15-002",
+      "id": "2026-12-16-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "NYC’s surveillance pricing ban takes effect",
+      "titre": "Comment mettre du fard à paupières et estomper les bords sans démarcation ?",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Retail Dive",
-          "url": "https://www.retaildive.com/news/new-york-city-retail-surveillance-pricing-ban-takes-effect/877372/"
+          "nom": "Journal du Textile",
+          "url": "https://www.journaldutextile.com/comment-mettre-du-fard-a-paupieres"
         }
-      ]
+      ],
+      "rebond_de": {
+        "titre": "Comment porter un gilet sans manche, de la maille au gilet tailleur ?",
+        "date": "2026-12-08"
+      }
     }
   ],
   "radar": [
     {
-      "titre": "Cabela’s parent to buy Sportsman’s Warehouse for $120M",
+      "titre": "The Range, Wilko and Homebase customers hit by cyber attack",
       "desc": "",
-      "url": "https://www.retaildive.com/news/outdoor-retailer-cabelas-owner-acquires-sportsmans-warehouse/877350/"
+      "url": "https://www.retailgazette.co.uk/blog/2026/12/the-range-wilko-and-homebase-customers-hit-by-cyber-attack/"
     },
     {
-      "titre": "Week in review: Why is ‘polyester’ 2026’s top insult?",
+      "titre": "How Kathryn Turner became M&S’ most unlikely marketing star",
       "desc": "",
-      "url": "https://www.just-style.com/comment/week-in-review-why-is-polyester-2026s-top-insult/"
+      "url": "https://www.retailgazette.co.uk/blog/2026/12/kathryn-turner-mands/"
     },
     {
-      "titre": "Stitch Fix gains from weight-loss boom, but is it enough?",
+      "titre": "Trafford Centre could be sold for more than £1bn",
       "desc": "",
-      "url": "https://www.retaildive.com/news/stitch-fix-gains-sales-glp-1-weight-loss-boom/877077/"
+      "url": "https://www.retailgazette.co.uk/blog/2026/12/trafford-centre-could-be-sold-for-more-than-1bn/"
     },
     {
-      "titre": "Dollar General’s SKU cuts hit 1,600",
+      "titre": "Harry Kane-backed brand Reflo faces administration after funding drive falls short",
       "desc": "",
-      "url": "https://www.retaildive.com/news/dollar-generals-sku-cuts-hit-1600/876797/"
+      "url": "https://www.retailgazette.co.uk/blog/2026/12/harry-kane-backed-brand-reflo-faces-administration-after-funding-drive-falls-short/"
     },
     {
-      "titre": "Gen Z, millennials turn to AI shopping to lower holiday stress",
+      "titre": "Aldi overtakes Temu on low prices as shoppers name it best for value",
       "desc": "",
-      "url": "https://www.retaildive.com/news/gen-z-millennials-ai-shopping-lower-holiday-stress/876335/"
+      "url": "https://www.retailgazette.co.uk/blog/2026/12/aldi-overtakes-temu-on-low-prices-as-shoppers-name-it-best-for-value/"
     }
   ]
 }

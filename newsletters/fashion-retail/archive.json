@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-16",
+    "date_longue": "Mercredi 16 décembre 2026",
+    "fichier": "newsletter-2026-12-16.html",
+    "is_today": true,
+    "categories": [
+      "tendances"
+    ],
+    "news": [
+      {
+        "titre": "Gen Z, millennials turn to AI shopping to lower holiday stress",
+        "categorie": "tendances",
+        "label": "Tendances"
+      },
+      {
+        "titre": "Comment mettre du fard à paupières et estomper les bords sans démarcation ?",
+        "categorie": "tendances",
+        "label": "Tendances"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "date_longue": "Mardi 15 décembre 2026",
     "fichier": "newsletter-2026-12-15.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "tendances"
     ],
