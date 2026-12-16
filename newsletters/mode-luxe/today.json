@@ -1,76 +1,64 @@
 {
-  "date": "2026-12-15",
-  "date_longue": "Mardi 15 décembre 2026",
-  "chapeau": "Édition du Mardi 15 décembre 2026.",
+  "date": "2026-12-16",
+  "date_longue": "Mercredi 16 décembre 2026",
+  "chapeau": "Édition du Mercredi 16 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-15-001",
+      "id": "2026-12-16-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "🔄 multi-sources",
-      "titre": "De Chanel à Louis Vuitton, les collections de ski qui habillent les pistes cet hiver",
+      "confiance": "✅ source primaire",
+      "titre": "Here|After Market Launches New LA Denim Trade Show for 2027",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Numéro Magazine",
-          "url": "https://numero.com/mode/collections-ski-mode-2026/"
-        },
-        {
-          "nom": "Numéro Magazine",
-          "url": "https://numero.com/mode/mode-homme/lv-lvtitude-louis-vuitton/"
+          "nom": "WWD",
+          "url": "https://wwd.com/sourcing-journal/sj-denim/here-after-market-launches-new-la-denim-trade-show-1239500894/"
         }
-      ],
-      "rebond_de": {
-        "titre": "Louis Vuitton presents 2026 holiday campaign",
-        "date": "2026-12-03"
-      }
+      ]
     },
     {
-      "id": "2026-12-15-002",
+      "id": "2026-12-16-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "🔄 multi-sources",
-      "titre": "Tiffany opens archives for HBO’s ‘The Gilded Age’",
+      "confiance": "✅ source primaire",
+      "titre": "Guillermo Del Nogal Named Canada Goose’s Chief Commercial Officer",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Luxury Daily",
-          "url": "https://www.luxurydaily.com/tiffany-opens-archives-for-hbos-the-gilded-age/"
-        },
-        {
-          "nom": "Numéro Magazine",
-          "url": "https://numero.com/joaillerie/bijoux/tiffany-co-bijoux-the-gilded-age/"
+          "nom": "WWD",
+          "url": "https://wwd.com/business-news/human-resources/guillermo-del-nogal-canada-goose-chief-commercial-officer-1239500527/"
         }
       ]
     }
   ],
   "radar": [
     {
-      "titre": "How Quinn Shephard Brought Her Teenage Dreams Live With ‘The Body’",
+      "titre": "Scotty James Codesigns Snowboard-Aimed Capsule for K-Way",
       "desc": "",
-      "url": "https://wwd.com/eye/people/netflix-the-body-quinn-shephard-1239485584/"
+      "url": "https://wwd.com/fashion-news/fashion-scoops/scotty-james-snowboard-capsule-k-way-1239498561/"
     },
     {
-      "titre": "Michael Jordan’s Air Jordan 6 Is Getting a New Batman-Themed Style Referencing an Obscure Piece of Sneaker Lore",
+      "titre": "Six Senses Crans-Montana chef designs first-class menus for Swiss Air",
       "desc": "",
-      "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-6-retro-batman-2027-release-date-1239500142/"
+      "url": "https://www.luxurydaily.com/six-senses-crans-montana-chef-designs-first-class-menus-for-swiss-air/"
     },
     {
-      "titre": "Here Are Some Surprising Shoe Brands That Are Attracting Gen Z Now",
+      "titre": "Mercedes-Benz, Coca-Cola mark shared 140th with global holiday campaign",
       "desc": "",
-      "url": "https://wwd.com/footwear-news/shoe-industry-news/gen-z-demographics-fashion-footwear-sneakers-1239493370/"
+      "url": "https://www.luxurydaily.com/mercedes-benz-coca-cola-mark-shared-140th-with-global-holiday-campaign/"
     },
     {
-      "titre": "United Legwear & Apparel Seen Under Financial Strain",
+      "titre": "10 livres de photographie à découvrir absolument",
       "desc": "",
-      "url": "https://wwd.com/business-news/financial/united-legwear-apparel-difficulties-brands-1239499221/"
+      "url": "https://numero.com/art/photographie/selection-de-livre-photographie-a-offrir-art/"
     },
     {
-      "titre": "Fashion’s Textile Waste Obligations are Multiplying. So Are the Rules.",
+      "titre": "Faut-il (re)voir ce film d’anticipation avec Cécile de France et Mylène Farmer ?",
       "desc": "",
-      "url": "https://wwd.com/sourcing-journal/industry-news/global-fashion-agenda-textile-epr-waste-regulations-1239498956/"
+      "url": "https://numero.com/culture/cinema/dalloway-mylene-farmer-cecile-de-france/"
     }
   ]
 }
