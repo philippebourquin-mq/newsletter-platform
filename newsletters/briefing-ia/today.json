@@ -1,85 +1,81 @@
 {
-  "date": "2026-12-15",
-  "date_longue": "Mardi 15 décembre 2026",
-  "chapeau": "Édition du Mardi 15 décembre 2026.",
+  "date": "2026-12-16",
+  "date_longue": "Mercredi 16 décembre 2026",
+  "chapeau": "Édition du Mercredi 16 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-15-001",
+      "id": "2026-12-16-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "🔄 multi-sources",
-      "titre": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "titre": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Ars Technica AI",
-          "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
-        },
-        {
-          "nom": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
-        },
-        {
-          "nom": "ArXiv AI (papers populaires)",
-          "url": "https://arxiv.org/abs/2404.15159"
+          "nom": "The Decoder",
+          "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/"
         },
         {
           "nom": "The Decoder",
-          "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/"
+          "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/"
+        },
+        {
+          "nom": "The Decoder",
+          "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/"
         }
-      ],
-      "rebond_de": {
-        "titre": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
-        "date": "2026-12-05"
-      }
+      ]
     },
     {
-      "id": "2026-12-15-002",
+      "id": "2026-12-16-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "✅ source primaire",
-      "titre": "A new kind of cyberattack is targeting coding agents",
+      "confiance": "🔄 multi-sources",
+      "titre": "Claude users’ biggest request is AI safety",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+        },
+        {
+          "nom": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/"
         }
       ]
     }
   ],
   "radar": [
     {
-      "titre": "Will a cuter robot get physical AI into homes faster?",
+      "titre": "Accelerating Color’s beta development with open models",
       "desc": "",
-      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
+      "url": "https://huggingface.co/blog/color-speech"
     },
     {
-      "titre": "AI agents are running into a busywork problem",
+      "titre": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
       "desc": "",
-      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+      "url": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens"
     },
     {
-      "titre": "The New York Times reaches AI licensing deal with Google",
+      "titre": "States sue AI giants to halt ‘ultrahazardous’ AI development",
       "desc": "",
-      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
     },
     {
-      "titre": "Skylight’s latest smart calendars have returned to their best price of the year",
+      "titre": "Siri AI makes the HomePod Mini 2 smarter but slower",
       "desc": "",
-      "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal"
+      "url": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on"
     },
     {
-      "titre": "Bluesky gets an edit button",
+      "titre": "Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’",
       "desc": "",
-      "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button"
+      "url": "https://www.theverge.com/entertainment/1057352/avengers-doomsday-post-credits-scene-infinity-vision"
     },
     {
-      "titre": "Of course the Avengers sat down with Kai Cenat",
+      "titre": "AI shopping is glitchy, messy, and maybe great for business",
       "desc": "",
-      "url": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers"
+      "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism"
     }
   ]
 }
