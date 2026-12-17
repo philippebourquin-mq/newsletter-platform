@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-17",
+    "date_longue": "Jeudi 17 décembre 2026",
+    "fichier": "newsletter-2026-12-17.html",
+    "is_today": true,
+    "categories": [
+      "tendances"
+    ],
+    "news": [
+      {
+        "titre": "Pre-loved Christmas jumpers: how resale is capitalising on festive fashion demand",
+        "categorie": "tendances",
+        "label": "Tendances"
+      },
+      {
+        "titre": "Fast fashion, définition d’un modèle fondé sur la rotation rapide des collections",
+        "categorie": "tendances",
+        "label": "Tendances"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "date_longue": "Mercredi 16 décembre 2026",
     "fichier": "newsletter-2026-12-16.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "tendances"
     ],

@@ -1,72 +1,72 @@
 {
-  "date": "2026-12-16",
-  "date_longue": "Mercredi 16 décembre 2026",
-  "chapeau": "Édition du Mercredi 16 décembre 2026.",
+  "date": "2026-12-17",
+  "date_longue": "Jeudi 17 décembre 2026",
+  "chapeau": "Édition du Jeudi 17 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-16-001",
+      "id": "2026-12-17-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "🔄 multi-sources",
-      "titre": "Gen Z, millennials turn to AI shopping to lower holiday stress",
+      "titre": "Pre-loved Christmas jumpers: how resale is capitalising on festive fashion demand",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Retail Dive",
-          "url": "https://www.retaildive.com/news/gen-z-millennials-ai-shopping-lower-holiday-stress/876335/"
+          "nom": "Retail Gazette",
+          "url": "https://www.retailgazette.co.uk/blog/2026/12/pre-loved-christmas-jumpers/"
         },
         {
-          "nom": "Retail Dive",
-          "url": "https://www.retaildive.com/news/holiday-retail-spending-grows-lower-income-shoppers/877219/"
+          "nom": "Just Style",
+          "url": "https://www.just-style.com/news/uber-eats-leap-fashion-delivery/"
+        },
+        {
+          "nom": "Just Style",
+          "url": "https://www.just-style.com/news/eu-fashion-microplastic-rules/"
         }
       ]
     },
     {
-      "id": "2026-12-16-002",
+      "id": "2026-12-17-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Comment mettre du fard à paupières et estomper les bords sans démarcation ?",
+      "titre": "Fast fashion, définition d’un modèle fondé sur la rotation rapide des collections",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "Journal du Textile",
-          "url": "https://www.journaldutextile.com/comment-mettre-du-fard-a-paupieres"
+          "url": "https://www.journaldutextile.com/fast-fashion-def"
         }
-      ],
-      "rebond_de": {
-        "titre": "Comment porter un gilet sans manche, de la maille au gilet tailleur ?",
-        "date": "2026-12-08"
-      }
+      ]
     }
   ],
   "radar": [
     {
+      "titre": "Garments at sea: What to check before Section 301 exclusions lapse",
+      "desc": "",
+      "url": "https://www.just-style.com/comment/garments-at-sea-what-to-check-before-section-301-exclusions-lapse/"
+    },
+    {
+      "titre": "Gherzi Americas and REFASHIOND CO:LAB form textile consulting partnership",
+      "desc": "",
+      "url": "https://www.just-style.com/news/gherzi-americas-refashiond-colab-textile/"
+    },
+    {
+      "titre": "UK November retail sales fall short of usual festive sparkle",
+      "desc": "",
+      "url": "https://www.just-style.com/news/uk-november-retail-sales-fall-short-of-usual-festive-sparkle/"
+    },
+    {
+      "titre": "Primark and Comic Relief commit to raising £1m next year to support UK communities",
+      "desc": "",
+      "url": "https://www.retailgazette.co.uk/blog/2026/12/primark-comic-relief/"
+    },
+    {
       "titre": "The Range, Wilko and Homebase customers hit by cyber attack",
       "desc": "",
       "url": "https://www.retailgazette.co.uk/blog/2026/12/the-range-wilko-and-homebase-customers-hit-by-cyber-attack/"
-    },
-    {
-      "titre": "How Kathryn Turner became M&S’ most unlikely marketing star",
-      "desc": "",
-      "url": "https://www.retailgazette.co.uk/blog/2026/12/kathryn-turner-mands/"
-    },
-    {
-      "titre": "Trafford Centre could be sold for more than £1bn",
-      "desc": "",
-      "url": "https://www.retailgazette.co.uk/blog/2026/12/trafford-centre-could-be-sold-for-more-than-1bn/"
-    },
-    {
-      "titre": "Harry Kane-backed brand Reflo faces administration after funding drive falls short",
-      "desc": "",
-      "url": "https://www.retailgazette.co.uk/blog/2026/12/harry-kane-backed-brand-reflo-faces-administration-after-funding-drive-falls-short/"
-    },
-    {
-      "titre": "Aldi overtakes Temu on low prices as shoppers name it best for value",
-      "desc": "",
-      "url": "https://www.retailgazette.co.uk/blog/2026/12/aldi-overtakes-temu-on-low-prices-as-shoppers-name-it-best-for-value/"
     }
   ]
 }
