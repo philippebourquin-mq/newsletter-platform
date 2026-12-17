@@ -1,52 +1,58 @@
 {
-  "date": "2026-12-16",
-  "date_longue": "Mercredi 16 décembre 2026",
-  "chapeau": "Édition du Mercredi 16 décembre 2026.",
+  "date": "2026-12-17",
+  "date_longue": "Jeudi 17 décembre 2026",
+  "chapeau": "Édition du Jeudi 17 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-16-001",
+      "id": "2026-12-17-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "🔄 multi-sources",
-      "titre": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+      "titre": "Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "The Decoder",
-          "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/"
+          "nom": "The Verge AI",
+          "url": "https://www.theverge.com/entertainment/1057352/avengers-doomsday-post-credits-scene-infinity-vision"
         },
         {
-          "nom": "The Decoder",
-          "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/"
-        },
-        {
-          "nom": "The Decoder",
-          "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/"
+          "nom": "The Verge AI",
+          "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review"
         }
       ]
     },
     {
-      "id": "2026-12-16-002",
+      "id": "2026-12-17-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "🔄 multi-sources",
-      "titre": "Claude users’ biggest request is AI safety",
+      "titre": "Introducing AI @ Work",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+          "nom": "MIT Technology Review - AI",
+          "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/"
         },
         {
-          "nom": "The Decoder",
-          "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/"
+          "nom": "MIT Technology Review - AI",
+          "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "titre": "GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap",
+      "desc": "",
+      "url": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/"
+    },
+    {
+      "titre": "The AI clone economy",
+      "desc": "",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+    },
     {
       "titre": "Accelerating Color’s beta development with open models",
       "desc": "",
@@ -66,16 +72,6 @@
       "titre": "Siri AI makes the HomePod Mini 2 smarter but slower",
       "desc": "",
       "url": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on"
-    },
-    {
-      "titre": "Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’",
-      "desc": "",
-      "url": "https://www.theverge.com/entertainment/1057352/avengers-doomsday-post-credits-scene-infinity-vision"
-    },
-    {
-      "titre": "AI shopping is glitchy, messy, and maybe great for business",
-      "desc": "",
-      "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism"
     }
   ]
 }
