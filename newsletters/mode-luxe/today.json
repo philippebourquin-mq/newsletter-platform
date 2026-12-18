@@ -1,76 +1,68 @@
 {
-  "date": "2026-12-17",
-  "date_longue": "Jeudi 17 décembre 2026",
-  "chapeau": "Édition du Jeudi 17 décembre 2026.",
+  "date": "2026-12-18",
+  "date_longue": "Vendredi 18 décembre 2026",
+  "chapeau": "Édition du Vendredi 18 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-17-001",
+      "id": "2026-12-18-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "🔄 multi-sources",
-      "titre": "Les meilleures chansons de Noël récentes selon la rédaction",
+      "titre": "This Year, The Shopper’s First Choice in Fashion is Secondhand",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Numéro Magazine",
-          "url": "https://numero.com/culture/musique/playlist-chansons-de-noel/"
+          "nom": "WWD",
+          "url": "https://wwd.com/sourcing-journal/industry-news/consumer-edge-resale-first-choice-fashion-1239503018/"
         },
         {
-          "nom": "Numéro Magazine",
-          "url": "https://numero.com/culture/cinema/les-meilleurs-films-de-2026/"
+          "nom": "Luxury Daily",
+          "url": "https://www.luxurydaily.com/fashion-innovators-convene-for-first-cfda-x-openai-innovation-hub-showcase/"
         }
       ]
     },
     {
-      "id": "2026-12-17-002",
+      "id": "2026-12-18-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "🔄 multi-sources",
-      "titre": "Robert Pattinson, star de Dune 3, en 11 rôles mémorables",
+      "confiance": "✅ source primaire",
+      "titre": "This Former Argentine Professional Skier Wants Skiwear to Look Cool Again",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Numéro Magazine",
-          "url": "https://numero.com/culture/cinema/les-meilleurs-roles-de-robert-pattinson/"
-        },
-        {
-          "nom": "Numéro Magazine",
-          "url": "https://numero.com/culture/cinema/the-take-robert-pattinson-netflix/"
-        },
-        {
-          "nom": "Numéro Magazine",
-          "url": "https://numero.com/culture/cinema/pourquoi-anya-taylor-joy-nous-fascine-autant/"
+          "nom": "WWD",
+          "url": "https://wwd.com/fashion-news/designer-luxury/carolina-blaquier-eiras-ski-goggles-dover-street-market-1239479949/"
         }
       ]
     }
   ],
   "radar": [
     {
-      "titre": "Hannah Einbinder’s Style Through the Years: Golden Globes Red Carpets and More",
+      "titre": "Ferrari Pre-Fall 2027: Staying in Context",
       "desc": "",
-      "url": "https://wwd.com/pop-culture/celebrity-news/hannah-einbinder-style-through-the-years-red-carpet-1239497622/"
+      "url": "https://wwd.com/runway/pre-fall-2027/milan/ferrari/review/"
     },
     {
-      "titre": "How the Radio City Rockettes Achieve Glam Perfection Without a Hair and Makeup Team",
+      "titre": "QC Spa of Wonders in Expansion Mode",
       "desc": "",
-      "url": "https://wwd.com/pop-culture/celebrity-news/the-radio-city-rockettes-beauty-routine-without-glam-team-1239498036/"
+      "url": "https://wwd.com/beauty-industry-news/wellness/qc-spa-of-wonders-expansion-ceo-strategy-milan-lake-como-france-1239503891/"
     },
     {
-      "titre": "These Paris Vending Machines Sell Flowers, Not Snacks",
+      "titre": "Alanui Embarks on Caribbean Trip With Eden Rock St Barths Collaboration",
       "desc": "",
-      "url": "https://wwd.com/eye/lifestyle/flowers-bouquet-paris-vending-machine-1239499313/"
+      "url": "https://wwd.com/fashion-news/fashion-scoops/alanui-eden-rock-st-barths-fashion-capsule-collection-drop-1239503766/"
     },
     {
-      "titre": "All the World’s a Trench: Burberry Takes Its 170-Year History to Shanghai",
+      "titre": "Faut-il (re)voir ce film d’anticipation avec Cécile de France et Mylène Farmer ?",
       "desc": "",
-      "url": "https://wwd.com/fashion-news/fashion-features/burberry-takes-its-170-year-history-to-shanghai-1239501108/"
+      "url": "https://numero.com/culture/cinema/dalloway-mylene-farmer-cecile-de-france/"
     },
     {
-      "titre": "EXCLUSIVE: With Tossi, the Kalogeras Sisters Want to Be Curl Care’s Next Big Thing",
+      "titre": "Virginia Burlina, la directrice artistique qui va transformer Alexander McQueen",
       "desc": "",
-      "url": "https://wwd.com/beauty-industry-news/hair/kalogeras-sisters-curly-hair-care-brand-tossi-target-1239502245/"
+      "url": "https://numero.com/mode/virginia-burlina-alexander-mcqueen/"
     }
   ]
 }
