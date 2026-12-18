@@ -1,77 +1,101 @@
 {
-  "date": "2026-12-17",
-  "date_longue": "Jeudi 17 décembre 2026",
-  "chapeau": "Édition du Jeudi 17 décembre 2026.",
+  "date": "2026-12-18",
+  "date_longue": "Vendredi 18 décembre 2026",
+  "chapeau": "Édition du Vendredi 18 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-17-001",
+      "id": "2026-12-18-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "🔄 multi-sources",
-      "titre": "Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’",
+      "titre": "GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "The Verge AI",
-          "url": "https://www.theverge.com/entertainment/1057352/avengers-doomsday-post-credits-scene-infinity-vision"
+          "nom": "The Decoder",
+          "url": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/"
         },
         {
-          "nom": "The Verge AI",
-          "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review"
+          "nom": "The Decoder",
+          "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/"
+        },
+        {
+          "nom": "OpenAI Blog",
+          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
+        },
+        {
+          "nom": "OpenAI Blog",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+        },
+        {
+          "nom": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
         }
       ]
     },
     {
-      "id": "2026-12-17-002",
+      "id": "2026-12-18-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "🔄 multi-sources",
-      "titre": "Introducing AI @ Work",
+      "titre": "Accelerating Color’s beta development with open models",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "MIT Technology Review - AI",
-          "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/"
+          "nom": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/color-speech"
         },
         {
-          "nom": "MIT Technology Review - AI",
-          "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
+          "nom": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+        },
+        {
+          "nom": "The Decoder",
+          "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/"
+        },
+        {
+          "nom": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/phonon-small"
+        },
+        {
+          "nom": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
         }
       ]
     }
   ],
   "radar": [
     {
-      "titre": "GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap",
+      "titre": "Making data security an advantage in the AI era",
       "desc": "",
-      "url": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/"
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
     },
     {
-      "titre": "The AI clone economy",
+      "titre": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
       "desc": "",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
     },
     {
-      "titre": "Accelerating Color’s beta development with open models",
+      "titre": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
       "desc": "",
-      "url": "https://huggingface.co/blog/color-speech"
+      "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/"
     },
     {
-      "titre": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
+      "titre": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
       "desc": "",
-      "url": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens"
+      "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy"
     },
     {
-      "titre": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "titre": "India’s deep tech ambitions collide with its VCs’ risk appetite",
       "desc": "",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
     },
     {
-      "titre": "Siri AI makes the HomePod Mini 2 smarter but slower",
+      "titre": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "desc": "",
-      "url": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on"
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
     }
   ]
 }
