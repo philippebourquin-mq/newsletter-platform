@@ -1,53 +1,40 @@
 {
-  "date": "2026-12-17",
-  "date_longue": "Jeudi 17 décembre 2026",
-  "chapeau": "Édition du Jeudi 17 décembre 2026.",
+  "date": "2026-12-18",
+  "date_longue": "Vendredi 18 décembre 2026",
+  "chapeau": "Édition du Vendredi 18 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-17-001",
+      "id": "2026-12-18-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "🔄 multi-sources",
-      "titre": "Pre-loved Christmas jumpers: how resale is capitalising on festive fashion demand",
-      "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
-      "sources": [
-        {
-          "nom": "Retail Gazette",
-          "url": "https://www.retailgazette.co.uk/blog/2026/12/pre-loved-christmas-jumpers/"
-        },
-        {
-          "nom": "Just Style",
-          "url": "https://www.just-style.com/news/uber-eats-leap-fashion-delivery/"
-        },
-        {
-          "nom": "Just Style",
-          "url": "https://www.just-style.com/news/eu-fashion-microplastic-rules/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-002",
-      "num": 2,
-      "categorie": "tendances",
-      "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Fast fashion, définition d’un modèle fondé sur la rotation rapide des collections",
+      "titre": "Dans quelle poubelle jeter les vêtements usagés et quand les déposer en point de collecte ?",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "Journal du Textile",
-          "url": "https://www.journaldutextile.com/fast-fashion-def"
+          "url": "https://www.journaldutextile.com/dans-quelle-poubelle-jeter-les-vetements-usages"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-002",
+      "num": 2,
+      "categorie": "tendances",
+      "label": "Tendances",
+      "confiance": "✅ source primaire",
+      "titre": "Garments at sea: What to check before Section 301 exclusions lapse",
+      "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
+      "sources": [
+        {
+          "nom": "Just Style",
+          "url": "https://www.just-style.com/comment/garments-at-sea-what-to-check-before-section-301-exclusions-lapse/"
         }
       ]
     }
   ],
   "radar": [
-    {
-      "titre": "Garments at sea: What to check before Section 301 exclusions lapse",
-      "desc": "",
-      "url": "https://www.just-style.com/comment/garments-at-sea-what-to-check-before-section-301-exclusions-lapse/"
-    },
     {
       "titre": "Gherzi Americas and REFASHIOND CO:LAB form textile consulting partnership",
       "desc": "",
@@ -67,6 +54,11 @@
       "titre": "The Range, Wilko and Homebase customers hit by cyber attack",
       "desc": "",
       "url": "https://www.retailgazette.co.uk/blog/2026/12/the-range-wilko-and-homebase-customers-hit-by-cyber-attack/"
+    },
+    {
+      "titre": "How Kathryn Turner became M&S’ most unlikely marketing star",
+      "desc": "",
+      "url": "https://www.retailgazette.co.uk/blog/2026/12/kathryn-turner-mands/"
     }
   ]
 }
