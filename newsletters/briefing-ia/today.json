@@ -1,72 +1,63 @@
 {
-  "date": "2026-12-18",
-  "date_longue": "Vendredi 18 décembre 2026",
-  "chapeau": "Édition du Vendredi 18 décembre 2026.",
+  "date": "2026-12-19",
+  "date_longue": "Samedi 19 décembre 2026",
+  "chapeau": "Édition du Samedi 19 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-18-001",
+      "id": "2026-12-19-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "🔄 multi-sources",
-      "titre": "GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap",
+      "titre": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "The Decoder",
-          "url": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/"
+          "nom": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
         },
         {
-          "nom": "The Decoder",
-          "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/"
-        },
-        {
-          "nom": "OpenAI Blog",
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
-        },
-        {
-          "nom": "OpenAI Blog",
-          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
-        },
-        {
-          "nom": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+          "nom": "MIT Technology Review - AI",
+          "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
         }
       ]
     },
     {
-      "id": "2026-12-18-002",
+      "id": "2026-12-19-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "🔄 multi-sources",
-      "titre": "Accelerating Color’s beta development with open models",
+      "titre": "Googlebooks are getting a new Apps Lab for running Linux apps",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/color-speech"
+          "nom": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab"
         },
         {
-          "nom": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
-        },
-        {
-          "nom": "The Decoder",
-          "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/"
-        },
-        {
-          "nom": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/phonon-small"
-        },
-        {
-          "nom": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+          "nom": "The Verge AI",
+          "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "titre": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "desc": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+    },
+    {
+      "titre": "Google Finance lands on iPhone with AI answers about your portfolio",
+      "desc": "",
+      "url": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/"
+    },
+    {
+      "titre": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "desc": "",
+      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/"
+    },
     {
       "titre": "Making data security an advantage in the AI era",
       "desc": "",
@@ -81,21 +72,6 @@
       "titre": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
       "desc": "",
       "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/"
-    },
-    {
-      "titre": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
-      "desc": "",
-      "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy"
-    },
-    {
-      "titre": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "desc": "",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
-    },
-    {
-      "titre": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "desc": "",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
     }
   ]
 }
