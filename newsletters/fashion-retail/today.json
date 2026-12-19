@@ -1,35 +1,47 @@
 {
-  "date": "2026-12-18",
-  "date_longue": "Vendredi 18 décembre 2026",
-  "chapeau": "Édition du Vendredi 18 décembre 2026.",
+  "date": "2026-12-19",
+  "date_longue": "Samedi 19 décembre 2026",
+  "chapeau": "Édition du Samedi 19 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-18-001",
+      "id": "2026-12-19-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "✅ source primaire",
-      "titre": "Dans quelle poubelle jeter les vêtements usagés et quand les déposer en point de collecte ?",
-      "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
-      "sources": [
-        {
-          "nom": "Journal du Textile",
-          "url": "https://www.journaldutextile.com/dans-quelle-poubelle-jeter-les-vetements-usages"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-002",
-      "num": 2,
-      "categorie": "tendances",
-      "label": "Tendances",
-      "confiance": "✅ source primaire",
-      "titre": "Garments at sea: What to check before Section 301 exclusions lapse",
+      "confiance": "🔄 multi-sources",
+      "titre": "UK November retail sales fall short of usual festive sparkle",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "Just Style",
-          "url": "https://www.just-style.com/comment/garments-at-sea-what-to-check-before-section-301-exclusions-lapse/"
+          "url": "https://www.just-style.com/news/uk-november-retail-sales-fall-short-of-usual-festive-sparkle/"
+        },
+        {
+          "nom": "Just Style",
+          "url": "https://www.just-style.com/news/uk-sales-rise-0-3-in-november-as-black-friday-gives-retailers-a-boost/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-002",
+      "num": 2,
+      "categorie": "tendances",
+      "label": "Tendances",
+      "confiance": "🔄 multi-sources",
+      "titre": "Amazon’s same-day delivery with fresh groceries now available in 3,000-plus cities and towns",
+      "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
+      "sources": [
+        {
+          "nom": "Retail Dive",
+          "url": "https://www.retaildive.com/news/amazons-same-day-delivery-with-fresh-groceries-now-available-in-3000-plus/876813/"
+        },
+        {
+          "nom": "Retail Dive",
+          "url": "https://www.retaildive.com/news/amazon-expands-rapid-thirty-minute-delivery-hundreds-markets/877359/"
+        },
+        {
+          "nom": "Retail Dive",
+          "url": "https://www.retaildive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886254/"
         }
       ]
     }
@@ -41,24 +53,24 @@
       "url": "https://www.just-style.com/news/gherzi-americas-refashiond-colab-textile/"
     },
     {
-      "titre": "UK November retail sales fall short of usual festive sparkle",
+      "titre": "Where are the holiday mall shoppers?",
       "desc": "",
-      "url": "https://www.just-style.com/news/uk-november-retail-sales-fall-short-of-usual-festive-sparkle/"
+      "url": "https://www.retaildive.com/news/where-are-the-holiday-mall-shoppers/886284/"
     },
     {
-      "titre": "Primark and Comic Relief commit to raising £1m next year to support UK communities",
+      "titre": "Nike’s turnaround may be running into more trouble",
       "desc": "",
-      "url": "https://www.retailgazette.co.uk/blog/2026/12/primark-comic-relief/"
+      "url": "https://www.retaildive.com/news/nike-turnaround-running-into-trouble-q2-earnings-sales-declines/886265/"
     },
     {
-      "titre": "The Range, Wilko and Homebase customers hit by cyber attack",
+      "titre": "Puma slows down, Kourtney Kardashian Barker’s brand inks acquisition deal",
       "desc": "",
-      "url": "https://www.retailgazette.co.uk/blog/2026/12/the-range-wilko-and-homebase-customers-hit-by-cyber-attack/"
+      "url": "https://www.retaildive.com/news/puma-slows-down-kourtney-kardashian-barkers-brand-inks-acquisition-deal/886255/"
     },
     {
-      "titre": "How Kathryn Turner became M&S’ most unlikely marketing star",
+      "titre": "Outlook 2027: Smaller, smarter supply chains",
       "desc": "",
-      "url": "https://www.retailgazette.co.uk/blog/2026/12/kathryn-turner-mands/"
+      "url": "https://www.just-style.com/features/outlook-2027-smaller-smarter-supply-chains/"
     }
   ]
 }
