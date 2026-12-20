@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-20",
+    "date_longue": "Dimanche 20 décembre 2026",
+    "fichier": "newsletter-2026-12-20.html",
+    "is_today": true,
+    "categories": [
+      "tendances"
+    ],
+    "news": [
+      {
+        "titre": "Nike’s turnaround may be running into more trouble",
+        "categorie": "tendances",
+        "label": "Tendances"
+      },
+      {
+        "titre": "Outlook 2027: Smaller, smarter supply chains",
+        "categorie": "tendances",
+        "label": "Tendances"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "date_longue": "Samedi 19 décembre 2026",
     "fichier": "newsletter-2026-12-19.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "tendances"
     ],
