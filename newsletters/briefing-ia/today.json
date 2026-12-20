@@ -1,58 +1,48 @@
 {
-  "date": "2026-12-19",
-  "date_longue": "Samedi 19 décembre 2026",
-  "chapeau": "Édition du Samedi 19 décembre 2026.",
+  "date": "2026-12-20",
+  "date_longue": "Dimanche 20 décembre 2026",
+  "chapeau": "Édition du Dimanche 20 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-19-001",
+      "id": "2026-12-20-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "🔄 multi-sources",
-      "titre": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "titre": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
         },
         {
-          "nom": "MIT Technology Review - AI",
-          "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+          "nom": "The Decoder",
+          "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/"
         }
       ]
     },
     {
-      "id": "2026-12-19-002",
+      "id": "2026-12-20-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "🔄 multi-sources",
-      "titre": "Googlebooks are getting a new Apps Lab for running Linux apps",
+      "titre": "Google Finance lands on iPhone with AI answers about your portfolio",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "The Verge AI",
-          "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab"
+          "nom": "The Decoder",
+          "url": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/"
         },
         {
-          "nom": "The Verge AI",
-          "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab"
+          "nom": "The Decoder",
+          "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/"
         }
       ]
     }
   ],
   "radar": [
-    {
-      "titre": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "desc": "",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
-    },
-    {
-      "titre": "Google Finance lands on iPhone with AI answers about your portfolio",
-      "desc": "",
-      "url": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/"
-    },
     {
       "titre": "Britain's AI safety watchdog laid out its first playbook for frontier models",
       "desc": "",
@@ -64,6 +54,11 @@
       "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
     },
     {
+      "titre": "This compact 45W power bank with two built-in cables is down to $30",
+      "desc": "",
+      "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale"
+    },
+    {
       "titre": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
       "desc": "",
       "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
@@ -72,6 +67,11 @@
       "titre": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
       "desc": "",
       "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/"
+    },
+    {
+      "titre": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "desc": "",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
     }
   ]
 }
