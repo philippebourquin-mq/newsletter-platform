@@ -1,61 +1,57 @@
 {
-  "date": "2026-12-20",
-  "date_longue": "Dimanche 20 décembre 2026",
-  "chapeau": "Édition du Dimanche 20 décembre 2026.",
+  "date": "2026-12-21",
+  "date_longue": "Lundi 21 décembre 2026",
+  "chapeau": "Édition du Lundi 21 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-20-001",
+      "id": "2026-12-21-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "🔄 multi-sources",
-      "titre": "Nike’s turnaround may be running into more trouble",
+      "confiance": "✅ source primaire",
+      "titre": "Indian textile recycler ReSutra launches circular T-shirts made from discarded clothes",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Retail Dive",
-          "url": "https://www.retaildive.com/news/nike-turnaround-running-into-trouble-q2-earnings-sales-declines/886265/"
-        },
-        {
-          "nom": "Retail Gazette",
-          "url": "https://www.retailgazette.co.uk/blog/2026/12/nike-sales-fall-11/"
+          "nom": "Just Style",
+          "url": "https://www.just-style.com/news/resutra-launches-t-shirts-from-waste/"
         }
-      ],
-      "rebond_de": {
-        "titre": "Lululemon’s turnaround is falling predominantly on two Nike vets. Can they get it right?",
-        "date": "2026-12-15"
-      }
+      ]
     },
     {
-      "id": "2026-12-20-002",
+      "id": "2026-12-21-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "🔄 multi-sources",
-      "titre": "Outlook 2027: Smaller, smarter supply chains",
+      "titre": "Fashion groups demand EU rules to curb textile microplastic shedding",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "Just Style",
-          "url": "https://www.just-style.com/features/outlook-2027-smaller-smarter-supply-chains/"
+          "url": "https://www.just-style.com/news/eu-fashion-microplastic-rules/"
         },
         {
           "nom": "Just Style",
-          "url": "https://www.just-style.com/news/eu-diversifyeu-supply-chain/"
+          "url": "https://www.just-style.com/news/itmf-textile-industry-demand/"
         }
-      ]
+      ],
+      "rebond_de": {
+        "titre": "Pre-loved Christmas jumpers: how resale is capitalising on festive fashion demand",
+        "date": "2026-12-17"
+      }
     }
   ],
   "radar": [
     {
-      "titre": "Fashion groups demand EU rules to curb textile microplastic shedding",
-      "desc": "",
-      "url": "https://www.just-style.com/news/eu-fashion-microplastic-rules/"
-    },
-    {
       "titre": "The Range, Wilko and Homebase customers hit by cyber attack",
       "desc": "",
       "url": "https://www.retailgazette.co.uk/blog/2026/12/the-range-wilko-and-homebase-customers-hit-by-cyber-attack/"
+    },
+    {
+      "titre": "Week in review: Why is ‘polyester’ 2026’s top insult?",
+      "desc": "",
+      "url": "https://www.just-style.com/comment/week-in-review-why-is-polyester-2026s-top-insult/"
     },
     {
       "titre": "Gherzi Americas and REFASHIOND CO:LAB form textile consulting partnership",
