@@ -1,40 +1,59 @@
 {
-  "date": "2026-12-21",
-  "date_longue": "Lundi 21 décembre 2026",
-  "chapeau": "Édition du Lundi 21 décembre 2026.",
+  "date": "2026-12-22",
+  "date_longue": "Mardi 22 décembre 2026",
+  "chapeau": "Édition du Mardi 22 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-21-001",
+      "id": "2026-12-22-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "✅ source primaire",
-      "titre": "Florence Pugh’s Shoe Style Evolution, From Strappy Aquazzura Sandals to Feathered Valentino Heels",
+      "confiance": "🔄 multi-sources",
+      "titre": "Robert Barakett Coming Out of the Shadows After 30 Years",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "WWD",
-          "url": "https://wwd.com/footwear-news/shoe-trends/florence-pugh-red-carpet-shoe-style-1239502072/"
+          "url": "https://wwd.com/menswear-news/mens-designer-luxury/robert-barakett-pima-manufacturing-sleepwear-underwear-jack-victor-1239500525/"
+        },
+        {
+          "nom": "WWD",
+          "url": "https://wwd.com/footwear-news/sneaker-news/nike-ends-kevin-durant-partnership-1239509143/"
         }
       ]
     },
     {
-      "id": "2026-12-21-002",
+      "id": "2026-12-22-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Kering Updates Valuation of Valentino Investment",
+      "titre": "Yoox Takes Over Italian Ski Resort of Courmayeur With Brand Activations",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "WWD",
-          "url": "https://wwd.com/fashion-news/fashion-features/kering-updates-valuation-valentino-investment-1239507676/"
+          "url": "https://wwd.com/fashion-news/fashion-scoops/yoox-brand-activations-ski-resort-courmayeur-italy-1239508198/"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "titre": "The Beauty Influencers That Ruled 2026",
+      "desc": "",
+      "url": "https://wwd.com/beauty-industry-news/beauty-features/top-beauty-influencers-2026-makeup-skin-hair-1239505438/"
+    },
+    {
+      "titre": "Her PR Agency Just Turned 20, but She Has Stories From Twice Those Years",
+      "desc": "",
+      "url": "https://wwd.com/eye/people/noona-smith-petersen-pr-agency-evolution-fashion-anecdotes-1239503376/"
+    },
+    {
+      "titre": "Beauty’s Biggest M&A Deals Announced in 2026",
+      "desc": "",
+      "url": "https://wwd.com/beauty-industry-news/beauty-features/beautys-biggest-ma-deals-announced-2026-1239503655/"
+    },
     {
       "titre": "Tiffany & Co. Brings Its Private Residence Concept to São Paulo",
       "desc": "",
@@ -44,21 +63,6 @@
       "titre": "Bala Teams Up With Ulta Beauty",
       "desc": "",
       "url": "https://wwd.com/beauty-industry-news/wellness/bala-teams-up-ulta-beauty-1239505877/"
-    },
-    {
-      "titre": "Sunspel Targets U.S. Growth as CEO Raul Verdicchi Sees Market Becoming British Brand’s Biggest",
-      "desc": "",
-      "url": "https://wwd.com/menswear-news/mens-retail-business/sunspel-u-s-growth-raul-verdicchi-1239504834/"
-    },
-    {
-      "titre": "Robert Barakett Coming Out of the Shadows After 30 Years",
-      "desc": "",
-      "url": "https://wwd.com/menswear-news/mens-designer-luxury/robert-barakett-pima-manufacturing-sleepwear-underwear-jack-victor-1239500525/"
-    },
-    {
-      "titre": "What Do Americans Want From Their Tailor? Richard and Molly Anderson Think They’ve Found the Answer",
-      "desc": "",
-      "url": "https://wwd.com/menswear-news/mens-designer-luxury/savile-row-tailor-richard-anderson-knows-dress-americans-1239504266/"
     }
   ]
 }
