@@ -1,48 +1,59 @@
 {
-  "date": "2026-12-21",
-  "date_longue": "Lundi 21 décembre 2026",
-  "chapeau": "Édition du Lundi 21 décembre 2026.",
+  "date": "2026-12-22",
+  "date_longue": "Mardi 22 décembre 2026",
+  "chapeau": "Édition du Mardi 22 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-21-001",
+      "id": "2026-12-22-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "🔄 multi-sources",
-      "titre": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "confiance": "✅ source primaire",
+      "titre": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
-        },
-        {
-          "nom": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+          "nom": "The Decoder",
+          "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/"
         }
       ]
     },
     {
-      "id": "2026-12-21-002",
+      "id": "2026-12-22-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "🔄 multi-sources",
-      "titre": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+      "titre": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "The Decoder",
-          "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
+          "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/"
         },
         {
-          "nom": "The Decoder",
-          "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/"
+          "nom": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "titre": "Tech companies are using terms of service to block independent AI tests",
+      "desc": "",
+      "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/"
+    },
+    {
+      "titre": "Maybe your AI setup doesn't need a whole team of agents after all",
+      "desc": "",
+      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/"
+    },
+    {
+      "titre": "Congress approves warrantless surveillance — but swears change is coming",
+      "desc": "",
+      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed"
+    },
     {
       "titre": "The Verge’s 2026 holiday gift guide for kids",
       "desc": "",
@@ -54,24 +65,9 @@
       "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
     },
     {
-      "titre": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
+      "titre": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
       "desc": "",
-      "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/"
-    },
-    {
-      "titre": "Sonos’ original Ace headphones are a great buy at $120 off",
-      "desc": "",
-      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale"
-    },
-    {
-      "titre": "The US is supercharging car dependency",
-      "desc": "",
-      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit"
-    },
-    {
-      "titre": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
-      "desc": "",
-      "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/"
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
     }
   ]
 }
