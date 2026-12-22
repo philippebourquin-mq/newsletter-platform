@@ -1,52 +1,44 @@
 {
-  "date": "2026-12-21",
-  "date_longue": "Lundi 21 décembre 2026",
-  "chapeau": "Édition du Lundi 21 décembre 2026.",
+  "date": "2026-12-22",
+  "date_longue": "Mardi 22 décembre 2026",
+  "chapeau": "Édition du Mardi 22 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-21-001",
+      "id": "2026-12-22-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Indian textile recycler ReSutra launches circular T-shirts made from discarded clothes",
+      "titre": "Pierpaolo Piccioli, les codes d’un créateur entre couleur et volumes couture",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Just Style",
-          "url": "https://www.just-style.com/news/resutra-launches-t-shirts-from-waste/"
+          "nom": "Journal du Textile",
+          "url": "https://www.journaldutextile.com/pierpaolo-piccioli"
         }
       ]
     },
     {
-      "id": "2026-12-21-002",
+      "id": "2026-12-22-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "🔄 multi-sources",
-      "titre": "Fashion groups demand EU rules to curb textile microplastic shedding",
+      "confiance": "✅ source primaire",
+      "titre": "Bangladesh study exposes garment industry’s environmental toll",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "Just Style",
-          "url": "https://www.just-style.com/news/eu-fashion-microplastic-rules/"
-        },
-        {
-          "nom": "Just Style",
-          "url": "https://www.just-style.com/news/itmf-textile-industry-demand/"
+          "url": "https://www.just-style.com/news/bangladesh-garment-environmental-issues/"
         }
-      ],
-      "rebond_de": {
-        "titre": "Pre-loved Christmas jumpers: how resale is capitalising on festive fashion demand",
-        "date": "2026-12-17"
-      }
+      ]
     }
   ],
   "radar": [
     {
-      "titre": "The Range, Wilko and Homebase customers hit by cyber attack",
+      "titre": "The reorder was decided before the first order shipped",
       "desc": "",
-      "url": "https://www.retailgazette.co.uk/blog/2026/12/the-range-wilko-and-homebase-customers-hit-by-cyber-attack/"
+      "url": "https://www.just-style.com/comment/the-reorder-was-decided-before-the-first-order-shipped/"
     },
     {
       "titre": "Week in review: Why is ‘polyester’ 2026’s top insult?",
@@ -54,19 +46,19 @@
       "url": "https://www.just-style.com/comment/week-in-review-why-is-polyester-2026s-top-insult/"
     },
     {
-      "titre": "Gherzi Americas and REFASHIOND CO:LAB form textile consulting partnership",
+      "titre": "Skechers builds out running program, signs 9 athletes",
       "desc": "",
-      "url": "https://www.just-style.com/news/gherzi-americas-refashiond-colab-textile/"
+      "url": "https://www.retaildive.com/news/skechers-signs-9-athletes-aero-running/886440/"
     },
     {
-      "titre": "Where are the holiday mall shoppers?",
+      "titre": "Walmart touts last-minute holiday delivery options",
       "desc": "",
-      "url": "https://www.retaildive.com/news/where-are-the-holiday-mall-shoppers/886284/"
+      "url": "https://www.retaildive.com/news/walmart-last-minute-holiday-shopping-delivery-options/886436/"
     },
     {
-      "titre": "Puma slows down, Kourtney Kardashian Barker’s brand inks acquisition deal",
+      "titre": "Helly Hansen to close Washington distribution center",
       "desc": "",
-      "url": "https://www.retaildive.com/news/puma-slows-down-kourtney-kardashian-barkers-brand-inks-acquisition-deal/886255/"
+      "url": "https://www.retaildive.com/news/helly-hansen-to-close-washington-distribution-center/886076/"
     }
   ]
 }
