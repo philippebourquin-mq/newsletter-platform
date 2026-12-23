@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-23",
+    "date_longue": "Mercredi 23 décembre 2026",
+    "fichier": "newsletter-2026-12-23.html",
+    "is_today": true,
+    "categories": [
+      "fonctionnel"
+    ],
+    "news": [
+      {
+        "titre": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      },
+      {
+        "titre": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "date_longue": "Mardi 22 décembre 2026",
     "fichier": "newsletter-2026-12-22.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "fonctionnel"
     ],

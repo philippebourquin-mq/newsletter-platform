@@ -1,44 +1,64 @@
 {
-  "date": "2026-12-22",
-  "date_longue": "Mardi 22 décembre 2026",
-  "chapeau": "Édition du Mardi 22 décembre 2026.",
+  "date": "2026-12-23",
+  "date_longue": "Mercredi 23 décembre 2026",
+  "chapeau": "Édition du Mercredi 23 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-22-001",
+      "id": "2026-12-23-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "✅ source primaire",
-      "titre": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+      "titre": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "The Decoder",
-          "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/"
+          "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/"
         }
       ]
     },
     {
-      "id": "2026-12-22-002",
+      "id": "2026-12-23-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "🔄 multi-sources",
-      "titre": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+      "titre": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "The Decoder",
-          "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/"
+          "nom": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
         },
         {
-          "nom": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+          "nom": "The Decoder",
+          "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "titre": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "desc": "",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
+    },
+    {
+      "titre": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "desc": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+    },
+    {
+      "titre": "AI agents are running into a busywork problem",
+      "desc": "",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+    },
+    {
+      "titre": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
+      "desc": "",
+      "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/"
+    },
     {
       "titre": "Tech companies are using terms of service to block independent AI tests",
       "desc": "",
@@ -48,26 +68,6 @@
       "titre": "Maybe your AI setup doesn't need a whole team of agents after all",
       "desc": "",
       "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/"
-    },
-    {
-      "titre": "Congress approves warrantless surveillance — but swears change is coming",
-      "desc": "",
-      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed"
-    },
-    {
-      "titre": "The Verge’s 2026 holiday gift guide for kids",
-      "desc": "",
-      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026"
-    },
-    {
-      "titre": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "desc": "",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
-    },
-    {
-      "titre": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "desc": "",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
     }
   ]
 }
