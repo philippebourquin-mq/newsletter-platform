@@ -1,44 +1,62 @@
 {
-  "date": "2026-12-22",
-  "date_longue": "Mardi 22 décembre 2026",
-  "chapeau": "Édition du Mardi 22 décembre 2026.",
+  "date": "2026-12-23",
+  "date_longue": "Mercredi 23 décembre 2026",
+  "chapeau": "Édition du Mercredi 23 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-22-001",
+      "id": "2026-12-23-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "🔄 multi-sources",
-      "titre": "Robert Barakett Coming Out of the Shadows After 30 Years",
+      "titre": "46 idées de cadeaux mode, beauté et design pour les fêtes",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "WWD",
-          "url": "https://wwd.com/menswear-news/mens-designer-luxury/robert-barakett-pima-manufacturing-sleepwear-underwear-jack-victor-1239500525/"
+          "nom": "Numéro Magazine",
+          "url": "https://numero.com/lifestyle/cadeaux-noel-luxe-accessibles-moins-de-200-euros/"
         },
         {
-          "nom": "WWD",
-          "url": "https://wwd.com/footwear-news/sneaker-news/nike-ends-kevin-durant-partnership-1239509143/"
+          "nom": "Numéro Magazine",
+          "url": "https://numero.com/beaute/cadeaux-noel-en-beaute-50-idees-pour-faire-plaisir/"
+        },
+        {
+          "nom": "Numéro Magazine",
+          "url": "https://numero.com/mode/mode-homme/looks-fete-homme-2026/"
+        },
+        {
+          "nom": "Numéro Magazine",
+          "url": "https://numero.com/mode/les-plus-beaux-livres-de-mode-a-soffrir/"
         }
       ]
     },
     {
-      "id": "2026-12-22-002",
+      "id": "2026-12-23-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Yoox Takes Over Italian Ski Resort of Courmayeur With Brand Activations",
+      "titre": "EXCLUSIVE: Taika Waititi, Rita Ora Reveal Investment, Creative Input in Lab Atelier Brands, a Clean Fragrance House",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "WWD",
-          "url": "https://wwd.com/fashion-news/fashion-scoops/yoox-brand-activations-ski-resort-courmayeur-italy-1239508198/"
+          "url": "https://wwd.com/beauty-industry-news/fragrance/taika-waititi-rita-ora-invest-fragrance-lab-atelier-brands-1239509493/"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "titre": "The Marketplace Mambo: Luxury Fashion Starts Syncing With the Online Giants",
+      "desc": "",
+      "url": "https://wwd.com/business-news/business-features/luxury-fashion-marketplace-amazon-walmart-tiktok-1239509458/"
+    },
+    {
+      "titre": "From the Archive: Christmas 1966",
+      "desc": "",
+      "url": "https://wwd.com/fashion-news/fashion-scoops/christmas-1966-archive-1239509179/"
+    },
     {
       "titre": "The Beauty Influencers That Ruled 2026",
       "desc": "",
@@ -53,16 +71,6 @@
       "titre": "Beauty’s Biggest M&A Deals Announced in 2026",
       "desc": "",
       "url": "https://wwd.com/beauty-industry-news/beauty-features/beautys-biggest-ma-deals-announced-2026-1239503655/"
-    },
-    {
-      "titre": "Tiffany & Co. Brings Its Private Residence Concept to São Paulo",
-      "desc": "",
-      "url": "https://wwd.com/accessories-news/jewelry/tiffany-co-bring-private-residence-concept-sao-paulo-brazil-1239506941/"
-    },
-    {
-      "titre": "Bala Teams Up With Ulta Beauty",
-      "desc": "",
-      "url": "https://wwd.com/beauty-industry-news/wellness/bala-teams-up-ulta-beauty-1239505877/"
     }
   ]
 }
