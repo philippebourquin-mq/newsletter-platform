@@ -1,44 +1,54 @@
 {
-  "date": "2026-12-22",
-  "date_longue": "Mardi 22 décembre 2026",
-  "chapeau": "Édition du Mardi 22 décembre 2026.",
+  "date": "2026-12-23",
+  "date_longue": "Mercredi 23 décembre 2026",
+  "chapeau": "Édition du Mercredi 23 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-22-001",
+      "id": "2026-12-23-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Pierpaolo Piccioli, les codes d’un créateur entre couleur et volumes couture",
+      "titre": "Tapis rouge de Cannes, comment se construisent les looks de la montée des marches ?",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "Journal du Textile",
-          "url": "https://www.journaldutextile.com/pierpaolo-piccioli"
+          "url": "https://www.journaldutextile.com/tapis-rouge-cannes"
         }
       ]
     },
     {
-      "id": "2026-12-22-002",
+      "id": "2026-12-23-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Bangladesh study exposes garment industry’s environmental toll",
+      "titre": "Best of 2026: marketing campaigns that stood out",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Just Style",
-          "url": "https://www.just-style.com/news/bangladesh-garment-environmental-issues/"
+          "nom": "Retail Gazette",
+          "url": "https://www.retailgazette.co.uk/blog/2026/12/best-of-2026-marketing/"
         }
       ]
     }
   ],
   "radar": [
     {
+      "titre": "Walmart touts last-minute holiday delivery options",
+      "desc": "",
+      "url": "https://www.retaildive.com/news/walmart-last-minute-holiday-shopping-delivery-options/886436/"
+    },
+    {
       "titre": "The reorder was decided before the first order shipped",
       "desc": "",
       "url": "https://www.just-style.com/comment/the-reorder-was-decided-before-the-first-order-shipped/"
+    },
+    {
+      "titre": "Ingka continues smaller shop format expansion with 200 Ikea shops planned",
+      "desc": "",
+      "url": "https://www.retailgazette.co.uk/blog/2026/12/ingka-200-ikea-shops-planned/"
     },
     {
       "titre": "Week in review: Why is ‘polyester’ 2026’s top insult?",
@@ -46,19 +56,9 @@
       "url": "https://www.just-style.com/comment/week-in-review-why-is-polyester-2026s-top-insult/"
     },
     {
-      "titre": "Skechers builds out running program, signs 9 athletes",
+      "titre": "Amazon finds an outside shopping bot it can live with",
       "desc": "",
-      "url": "https://www.retaildive.com/news/skechers-signs-9-athletes-aero-running/886440/"
-    },
-    {
-      "titre": "Walmart touts last-minute holiday delivery options",
-      "desc": "",
-      "url": "https://www.retaildive.com/news/walmart-last-minute-holiday-shopping-delivery-options/886436/"
-    },
-    {
-      "titre": "Helly Hansen to close Washington distribution center",
-      "desc": "",
-      "url": "https://www.retaildive.com/news/helly-hansen-to-close-washington-distribution-center/886076/"
+      "url": "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/"
     }
   ]
 }

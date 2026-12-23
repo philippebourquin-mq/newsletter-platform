@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-23",
+    "date_longue": "Mercredi 23 décembre 2026",
+    "fichier": "newsletter-2026-12-23.html",
+    "is_today": true,
+    "categories": [
+      "tendances"
+    ],
+    "news": [
+      {
+        "titre": "Tapis rouge de Cannes, comment se construisent les looks de la montée des marches ?",
+        "categorie": "tendances",
+        "label": "Tendances"
+      },
+      {
+        "titre": "Best of 2026: marketing campaigns that stood out",
+        "categorie": "tendances",
+        "label": "Tendances"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "date_longue": "Mardi 22 décembre 2026",
     "fichier": "newsletter-2026-12-22.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "tendances"
     ],
