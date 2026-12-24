@@ -1,64 +1,72 @@
 {
-  "date": "2026-12-23",
-  "date_longue": "Mercredi 23 décembre 2026",
-  "chapeau": "Édition du Mercredi 23 décembre 2026.",
+  "date": "2026-12-24",
+  "date_longue": "Jeudi 24 décembre 2026",
+  "chapeau": "Édition du Jeudi 24 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-23-001",
+      "id": "2026-12-24-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "✅ source primaire",
-      "titre": "Tapis rouge de Cannes, comment se construisent les looks de la montée des marches ?",
+      "confiance": "🔄 multi-sources",
+      "titre": "Walmart touts last-minute holiday delivery options",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Journal du Textile",
-          "url": "https://www.journaldutextile.com/tapis-rouge-cannes"
+          "nom": "Retail Dive",
+          "url": "https://www.retaildive.com/news/walmart-last-minute-holiday-shopping-delivery-options/886436/"
+        },
+        {
+          "nom": "Retail Dive",
+          "url": "https://www.retaildive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886328/"
         }
-      ]
+      ],
+      "rebond_de": {
+        "titre": "Beauty, apparel set to win with last-minute holiday shoppers",
+        "date": "2026-12-12"
+      }
     },
     {
-      "id": "2026-12-23-002",
+      "id": "2026-12-24-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Best of 2026: marketing campaigns that stood out",
+      "titre": "The reorder was decided before the first order shipped",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Retail Gazette",
-          "url": "https://www.retailgazette.co.uk/blog/2026/12/best-of-2026-marketing/"
+          "nom": "Just Style",
+          "url": "https://www.just-style.com/comment/the-reorder-was-decided-before-the-first-order-shipped/"
         }
       ]
     }
   ],
   "radar": [
     {
-      "titre": "Walmart touts last-minute holiday delivery options",
-      "desc": "",
-      "url": "https://www.retaildive.com/news/walmart-last-minute-holiday-shopping-delivery-options/886436/"
-    },
-    {
-      "titre": "The reorder was decided before the first order shipped",
-      "desc": "",
-      "url": "https://www.just-style.com/comment/the-reorder-was-decided-before-the-first-order-shipped/"
-    },
-    {
       "titre": "Ingka continues smaller shop format expansion with 200 Ikea shops planned",
       "desc": "",
       "url": "https://www.retailgazette.co.uk/blog/2026/12/ingka-200-ikea-shops-planned/"
     },
     {
-      "titre": "Week in review: Why is ‘polyester’ 2026’s top insult?",
+      "titre": "J.C. Penney falls further behind as Q3 sales plummet",
       "desc": "",
-      "url": "https://www.just-style.com/comment/week-in-review-why-is-polyester-2026s-top-insult/"
+      "url": "https://www.retaildive.com/news/jc-penney-falls-further-behind-q3-sales-plummet/886692/"
     },
     {
-      "titre": "Amazon finds an outside shopping bot it can live with",
+      "titre": "Bed Bath & Beyond parent company names CFO",
       "desc": "",
-      "url": "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/"
+      "url": "https://www.retaildive.com/news/bed-bath-beyond-neighborhood-intelligence-names-cfo/886713/"
+    },
+    {
+      "titre": "Week of Christmas playing ‘outsized role’ this holiday season",
+      "desc": "",
+      "url": "https://www.retaildive.com/news/retail-holiday-shoppers-christmas-outsized-role-spending/886413/"
+    },
+    {
+      "titre": "Walmart weds creator network, Connect to turn social content into ads",
+      "desc": "",
+      "url": "https://www.retaildive.com/news/walmart-weds-creator-network-connect-to-turn-social-content-into-ads/886454/"
     }
   ]
 }
