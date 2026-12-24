@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-24",
+    "date_longue": "Jeudi 24 décembre 2026",
+    "fichier": "newsletter-2026-12-24.html",
+    "is_today": true,
+    "categories": [
+      "tendances"
+    ],
+    "news": [
+      {
+        "titre": "Known for Collectible Design and Interiors, Achille Salvagni Makes His Hospitality Debut",
+        "categorie": "tendances",
+        "label": "Tendances"
+      },
+      {
+        "titre": "Faut-il (re)voir ce film d’anticipation avec Cécile de France et Mylène Farmer ?",
+        "categorie": "tendances",
+        "label": "Tendances"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "date_longue": "Mercredi 23 décembre 2026",
     "fichier": "newsletter-2026-12-23.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "tendances"
     ],

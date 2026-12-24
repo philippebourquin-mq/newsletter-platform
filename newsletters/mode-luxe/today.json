@@ -1,52 +1,71 @@
 {
-  "date": "2026-12-23",
-  "date_longue": "Mercredi 23 décembre 2026",
-  "chapeau": "Édition du Mercredi 23 décembre 2026.",
+  "date": "2026-12-24",
+  "date_longue": "Jeudi 24 décembre 2026",
+  "chapeau": "Édition du Jeudi 24 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-23-001",
+      "id": "2026-12-24-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "🔄 multi-sources",
-      "titre": "46 idées de cadeaux mode, beauté et design pour les fêtes",
-      "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
-      "sources": [
-        {
-          "nom": "Numéro Magazine",
-          "url": "https://numero.com/lifestyle/cadeaux-noel-luxe-accessibles-moins-de-200-euros/"
-        },
-        {
-          "nom": "Numéro Magazine",
-          "url": "https://numero.com/beaute/cadeaux-noel-en-beaute-50-idees-pour-faire-plaisir/"
-        },
-        {
-          "nom": "Numéro Magazine",
-          "url": "https://numero.com/mode/mode-homme/looks-fete-homme-2026/"
-        },
-        {
-          "nom": "Numéro Magazine",
-          "url": "https://numero.com/mode/les-plus-beaux-livres-de-mode-a-soffrir/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-002",
-      "num": 2,
-      "categorie": "tendances",
-      "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "EXCLUSIVE: Taika Waititi, Rita Ora Reveal Investment, Creative Input in Lab Atelier Brands, a Clean Fragrance House",
+      "titre": "Known for Collectible Design and Interiors, Achille Salvagni Makes His Hospitality Debut",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "WWD",
-          "url": "https://wwd.com/beauty-industry-news/fragrance/taika-waititi-rita-ora-invest-fragrance-lab-atelier-brands-1239509493/"
+          "url": "https://wwd.com/home-design/interior-design/achille-salvagni-makes-hospitality-debut-le-graal-1239507811/"
         }
       ]
+    },
+    {
+      "id": "2026-12-24-002",
+      "num": 2,
+      "categorie": "tendances",
+      "label": "Tendances",
+      "confiance": "🔄 multi-sources",
+      "titre": "Faut-il (re)voir ce film d’anticipation avec Cécile de France et Mylène Farmer ?",
+      "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
+      "sources": [
+        {
+          "nom": "Numéro Magazine",
+          "url": "https://numero.com/culture/cinema/dalloway-mylene-farmer-cecile-de-france/"
+        },
+        {
+          "nom": "Numéro Magazine",
+          "url": "https://numero.com/culture/cinema/eddington-ari-aster-emma-stone/"
+        },
+        {
+          "nom": "Numéro Magazine",
+          "url": "https://numero.com/culture/cinema/steven-spielberg-disclosure-day-emily-blunt/"
+        },
+        {
+          "nom": "Numéro Magazine",
+          "url": "https://numero.com/culture/cinema/hommage-a-olivia-newton-john-actrice-iconique-de-grease-en-trois-scenes-cultes/"
+        }
+      ],
+      "rebond_de": {
+        "titre": "Faut-il (re)voir L’Amour ouf avec Adèle Exarchopoulos ?",
+        "date": "2026-12-11"
+      }
     }
   ],
   "radar": [
+    {
+      "titre": "Vanessa Bryant Reveals an Optimus Prime-Inspired Nike Kobe Sneaker",
+      "desc": "",
+      "url": "https://wwd.com/footwear-news/sneaker-news/nike-kobe-9-protro-high-optimus-prime-1239506342/"
+    },
+    {
+      "titre": "Bala Teams Up With Ulta Beauty",
+      "desc": "",
+      "url": "https://wwd.com/beauty-industry-news/wellness/bala-teams-up-ulta-beauty-1239505877/"
+    },
+    {
+      "titre": "The Best Chanel Red Carpet Looks Throughout History",
+      "desc": "",
+      "url": "https://wwd.com/pop-culture/celebrity-news/chanel-red-carpet-history-1239509442/"
+    },
     {
       "titre": "The Marketplace Mambo: Luxury Fashion Starts Syncing With the Online Giants",
       "desc": "",
@@ -56,21 +75,6 @@
       "titre": "From the Archive: Christmas 1966",
       "desc": "",
       "url": "https://wwd.com/fashion-news/fashion-scoops/christmas-1966-archive-1239509179/"
-    },
-    {
-      "titre": "The Beauty Influencers That Ruled 2026",
-      "desc": "",
-      "url": "https://wwd.com/beauty-industry-news/beauty-features/top-beauty-influencers-2026-makeup-skin-hair-1239505438/"
-    },
-    {
-      "titre": "Her PR Agency Just Turned 20, but She Has Stories From Twice Those Years",
-      "desc": "",
-      "url": "https://wwd.com/eye/people/noona-smith-petersen-pr-agency-evolution-fashion-anecdotes-1239503376/"
-    },
-    {
-      "titre": "Beauty’s Biggest M&A Deals Announced in 2026",
-      "desc": "",
-      "url": "https://wwd.com/beauty-industry-news/beauty-features/beautys-biggest-ma-deals-announced-2026-1239503655/"
     }
   ]
 }
