@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-24",
+    "date_longue": "Jeudi 24 décembre 2026",
+    "fichier": "newsletter-2026-12-24.html",
+    "is_today": true,
+    "categories": [
+      "fonctionnel"
+    ],
+    "news": [
+      {
+        "titre": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      },
+      {
+        "titre": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "date_longue": "Mercredi 23 décembre 2026",
     "fichier": "newsletter-2026-12-23.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "fonctionnel"
     ],
