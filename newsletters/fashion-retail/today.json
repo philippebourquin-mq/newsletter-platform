@@ -1,58 +1,44 @@
 {
-  "date": "2026-12-24",
-  "date_longue": "Jeudi 24 décembre 2026",
-  "chapeau": "Édition du Jeudi 24 décembre 2026.",
+  "date": "2026-12-25",
+  "date_longue": "Vendredi 25 décembre 2026",
+  "chapeau": "Édition du Vendredi 25 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-24-001",
+      "id": "2026-12-25-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "🔄 multi-sources",
-      "titre": "Walmart touts last-minute holiday delivery options",
+      "titre": "Ingka continues smaller shop format expansion with 200 Ikea shops planned",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Retail Dive",
-          "url": "https://www.retaildive.com/news/walmart-last-minute-holiday-shopping-delivery-options/886436/"
+          "nom": "Retail Gazette",
+          "url": "https://www.retailgazette.co.uk/blog/2026/12/ingka-200-ikea-shops-planned/"
         },
         {
           "nom": "Retail Dive",
-          "url": "https://www.retaildive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886328/"
+          "url": "https://www.retaildive.com/news/ikea-opening-three-hundred-small-format-stores/886444/"
         }
-      ],
-      "rebond_de": {
-        "titre": "Beauty, apparel set to win with last-minute holiday shoppers",
-        "date": "2026-12-12"
-      }
+      ]
     },
     {
-      "id": "2026-12-24-002",
+      "id": "2026-12-25-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "The reorder was decided before the first order shipped",
+      "titre": "J.C. Penney falls further behind as Q3 sales plummet",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Just Style",
-          "url": "https://www.just-style.com/comment/the-reorder-was-decided-before-the-first-order-shipped/"
+          "nom": "Retail Dive",
+          "url": "https://www.retaildive.com/news/jc-penney-falls-further-behind-q3-sales-plummet/886692/"
         }
       ]
     }
   ],
   "radar": [
-    {
-      "titre": "Ingka continues smaller shop format expansion with 200 Ikea shops planned",
-      "desc": "",
-      "url": "https://www.retailgazette.co.uk/blog/2026/12/ingka-200-ikea-shops-planned/"
-    },
-    {
-      "titre": "J.C. Penney falls further behind as Q3 sales plummet",
-      "desc": "",
-      "url": "https://www.retaildive.com/news/jc-penney-falls-further-behind-q3-sales-plummet/886692/"
-    },
     {
       "titre": "Bed Bath & Beyond parent company names CFO",
       "desc": "",
@@ -67,6 +53,16 @@
       "titre": "Walmart weds creator network, Connect to turn social content into ads",
       "desc": "",
       "url": "https://www.retaildive.com/news/walmart-weds-creator-network-connect-to-turn-social-content-into-ads/886454/"
+    },
+    {
+      "titre": "GLP-1 boom creates fresh demand for activewear, occasion wear",
+      "desc": "",
+      "url": "https://www.just-style.com/news/glp-1-boom-demand-for-activewear-and-occasion-wear/"
+    },
+    {
+      "titre": "Primark-backed review flags gaps in Bangladesh garment worker helpline",
+      "desc": "",
+      "url": "https://www.just-style.com/news/bangladesh-garment-workers-helpline/"
     }
   ]
 }

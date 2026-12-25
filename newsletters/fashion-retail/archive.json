@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-25",
+    "date_longue": "Vendredi 25 décembre 2026",
+    "fichier": "newsletter-2026-12-25.html",
+    "is_today": true,
+    "categories": [
+      "tendances"
+    ],
+    "news": [
+      {
+        "titre": "Ingka continues smaller shop format expansion with 200 Ikea shops planned",
+        "categorie": "tendances",
+        "label": "Tendances"
+      },
+      {
+        "titre": "J.C. Penney falls further behind as Q3 sales plummet",
+        "categorie": "tendances",
+        "label": "Tendances"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "date_longue": "Jeudi 24 décembre 2026",
     "fichier": "newsletter-2026-12-24.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "tendances"
     ],
