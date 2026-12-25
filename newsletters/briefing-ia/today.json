@@ -1,59 +1,52 @@
 {
-  "date": "2026-12-24",
-  "date_longue": "Jeudi 24 décembre 2026",
-  "chapeau": "Édition du Jeudi 24 décembre 2026.",
+  "date": "2026-12-25",
+  "date_longue": "Vendredi 25 décembre 2026",
+  "chapeau": "Édition du Vendredi 25 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-24-001",
+      "id": "2026-12-25-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "✅ source primaire",
-      "titre": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+      "confiance": "🔄 multi-sources",
+      "titre": "AI in science: 5 existential questions, answered",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "The Decoder",
-          "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/"
+          "nom": "MIT Technology Review - AI",
+          "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+        },
+        {
+          "nom": "MIT Technology Review - AI",
+          "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
         }
       ]
     },
     {
-      "id": "2026-12-24-002",
+      "id": "2026-12-25-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "✅ source primaire",
-      "titre": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+      "confiance": "🔄 multi-sources",
+      "titre": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
+          "nom": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        },
+        {
           "nom": "The Decoder",
-          "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/"
+          "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/"
         }
       ]
     }
   ],
   "radar": [
     {
-      "titre": "Maybe your AI setup doesn't need a whole team of agents after all",
+      "titre": "New text models aim to fool AI detectors into thinking a human wrote the text",
       "desc": "",
-      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/"
-    },
-    {
-      "titre": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "desc": "",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
-    },
-    {
-      "titre": "AI in science: 5 existential questions, answered",
-      "desc": "",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
-    },
-    {
-      "titre": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "desc": "",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/"
     },
     {
       "titre": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
@@ -61,9 +54,24 @@
       "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
     },
     {
-      "titre": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "titre": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "desc": "",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+    },
+    {
+      "titre": "Maybe your AI setup doesn't need a whole team of agents after all",
+      "desc": "",
+      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/"
+    },
+    {
+      "titre": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "desc": "",
+      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
+    },
+    {
+      "titre": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "desc": "",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
     }
   ]
 }

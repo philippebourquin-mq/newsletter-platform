@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-25",
+    "date_longue": "Vendredi 25 décembre 2026",
+    "fichier": "newsletter-2026-12-25.html",
+    "is_today": true,
+    "categories": [
+      "fonctionnel"
+    ],
+    "news": [
+      {
+        "titre": "AI in science: 5 existential questions, answered",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      },
+      {
+        "titre": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "date_longue": "Jeudi 24 décembre 2026",
     "fichier": "newsletter-2026-12-24.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "fonctionnel"
     ],
