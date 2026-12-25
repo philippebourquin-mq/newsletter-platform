@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-25",
+    "date_longue": "Vendredi 25 décembre 2026",
+    "fichier": "newsletter-2026-12-25.html",
+    "is_today": true,
+    "categories": [
+      "tendances"
+    ],
+    "news": [
+      {
+        "titre": "Luxurious Makeup Packages for the Holiday Season",
+        "categorie": "tendances",
+        "label": "Tendances"
+      },
+      {
+        "titre": "Royal Scotsman : à bord du train le plus luxueux d’Écosse",
+        "categorie": "tendances",
+        "label": "Tendances"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "date_longue": "Jeudi 24 décembre 2026",
     "fichier": "newsletter-2026-12-24.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "tendances"
     ],

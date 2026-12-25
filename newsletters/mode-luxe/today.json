@@ -1,53 +1,37 @@
 {
-  "date": "2026-12-24",
-  "date_longue": "Jeudi 24 décembre 2026",
-  "chapeau": "Édition du Jeudi 24 décembre 2026.",
+  "date": "2026-12-25",
+  "date_longue": "Vendredi 25 décembre 2026",
+  "chapeau": "Édition du Vendredi 25 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-24-001",
+      "id": "2026-12-25-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Known for Collectible Design and Interiors, Achille Salvagni Makes His Hospitality Debut",
+      "titre": "Luxurious Makeup Packages for the Holiday Season",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "WWD",
-          "url": "https://wwd.com/home-design/interior-design/achille-salvagni-makes-hospitality-debut-le-graal-1239507811/"
+          "url": "https://wwd.com/fashion-news/fashion-scoops/makeup-packages-victoria-beckham-charlotte-tilbury-dior-1239507824/"
         }
       ]
     },
     {
-      "id": "2026-12-24-002",
+      "id": "2026-12-25-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "🔄 multi-sources",
-      "titre": "Faut-il (re)voir ce film d’anticipation avec Cécile de France et Mylène Farmer ?",
+      "confiance": "✅ source primaire",
+      "titre": "Royal Scotsman : à bord du train le plus luxueux d’Écosse",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "Numéro Magazine",
-          "url": "https://numero.com/culture/cinema/dalloway-mylene-farmer-cecile-de-france/"
-        },
-        {
-          "nom": "Numéro Magazine",
-          "url": "https://numero.com/culture/cinema/eddington-ari-aster-emma-stone/"
-        },
-        {
-          "nom": "Numéro Magazine",
-          "url": "https://numero.com/culture/cinema/steven-spielberg-disclosure-day-emily-blunt/"
-        },
-        {
-          "nom": "Numéro Magazine",
-          "url": "https://numero.com/culture/cinema/hommage-a-olivia-newton-john-actrice-iconique-de-grease-en-trois-scenes-cultes/"
+          "url": "https://numero.com/lifestyle/voyages/royal-scotsman-train-luxe-ecosse/"
         }
-      ],
-      "rebond_de": {
-        "titre": "Faut-il (re)voir L’Amour ouf avec Adèle Exarchopoulos ?",
-        "date": "2026-12-11"
-      }
+      ]
     }
   ],
   "radar": [
@@ -62,19 +46,19 @@
       "url": "https://wwd.com/beauty-industry-news/wellness/bala-teams-up-ulta-beauty-1239505877/"
     },
     {
+      "titre": "Hannah Einbinder’s Style Through the Years: Golden Globes Red Carpets and More",
+      "desc": "",
+      "url": "https://wwd.com/pop-culture/celebrity-news/hannah-einbinder-style-through-the-years-red-carpet-1239497622/"
+    },
+    {
+      "titre": "Harry Potter : 5 choses à faire à Londres quand on est fan de la saga",
+      "desc": "",
+      "url": "https://numero.com/lifestyle/harry-potter-londres-activites/"
+    },
+    {
       "titre": "The Best Chanel Red Carpet Looks Throughout History",
       "desc": "",
       "url": "https://wwd.com/pop-culture/celebrity-news/chanel-red-carpet-history-1239509442/"
-    },
-    {
-      "titre": "The Marketplace Mambo: Luxury Fashion Starts Syncing With the Online Giants",
-      "desc": "",
-      "url": "https://wwd.com/business-news/business-features/luxury-fashion-marketplace-amazon-walmart-tiktok-1239509458/"
-    },
-    {
-      "titre": "From the Archive: Christmas 1966",
-      "desc": "",
-      "url": "https://wwd.com/fashion-news/fashion-scoops/christmas-1966-archive-1239509179/"
     }
   ]
 }
