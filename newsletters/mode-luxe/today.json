@@ -1,44 +1,66 @@
 {
-  "date": "2026-12-25",
-  "date_longue": "Vendredi 25 décembre 2026",
-  "chapeau": "Édition du Vendredi 25 décembre 2026.",
+  "date": "2026-12-26",
+  "date_longue": "Samedi 26 décembre 2026",
+  "chapeau": "Édition du Samedi 26 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-25-001",
+      "id": "2026-12-26-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "✅ source primaire",
-      "titre": "Luxurious Makeup Packages for the Holiday Season",
+      "confiance": "🔄 multi-sources",
+      "titre": "Vanessa Bryant Reveals an Optimus Prime-Inspired Nike Kobe Sneaker",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "WWD",
-          "url": "https://wwd.com/fashion-news/fashion-scoops/makeup-packages-victoria-beckham-charlotte-tilbury-dior-1239507824/"
+          "url": "https://wwd.com/footwear-news/sneaker-news/nike-kobe-9-protro-high-optimus-prime-1239506342/"
+        },
+        {
+          "nom": "WWD",
+          "url": "https://wwd.com/footwear-news/sneaker-news/nike-sb-dunk-low-mesa-orange-luke-skywalker-release-date-1239510453/"
+        },
+        {
+          "nom": "WWD",
+          "url": "https://wwd.com/footwear-news/sneaker-news/nike-air-bakin-sp-electro-purple-total-orange-black-release-date-jj6660-500-1239511644/"
+        },
+        {
+          "nom": "WWD",
+          "url": "https://wwd.com/footwear-news/sneaker-news/nike-shai-002-release-date-1239511697/"
         }
       ]
     },
     {
-      "id": "2026-12-25-002",
+      "id": "2026-12-26-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Royal Scotsman : à bord du train le plus luxueux d’Écosse",
+      "titre": "How Fashion Looked to Its Own Archives in 2026",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Numéro Magazine",
-          "url": "https://numero.com/lifestyle/voyages/royal-scotsman-train-luxe-ecosse/"
+          "nom": "WWD",
+          "url": "https://wwd.com/fashion-news/fashion-scoops/fashion-looked-to-its-own-archives-2026-1239510793/"
         }
       ]
     }
   ],
   "radar": [
     {
-      "titre": "Vanessa Bryant Reveals an Optimus Prime-Inspired Nike Kobe Sneaker",
+      "titre": "Hannah Einbinder’s Style Through the Years: Golden Globes Red Carpets and More",
       "desc": "",
-      "url": "https://wwd.com/footwear-news/sneaker-news/nike-kobe-9-protro-high-optimus-prime-1239506342/"
+      "url": "https://wwd.com/pop-culture/celebrity-news/hannah-einbinder-style-through-the-years-red-carpet-1239497622/"
+    },
+    {
+      "titre": "The 170-Year-Old BHV Department Store Is Closing",
+      "desc": "",
+      "url": "https://wwd.com/business-news/retail/170-year-old-bhv-department-store-close-1239512228/"
+    },
+    {
+      "titre": "Have a Look at London’s Coolest Hipster Hangouts",
+      "desc": "",
+      "url": "https://wwd.com/eye/lifestyle/london-coolest-hipster-hangouts-neighborhood-bars-plates-1239511438/"
     },
     {
       "titre": "Bala Teams Up With Ulta Beauty",
@@ -46,19 +68,9 @@
       "url": "https://wwd.com/beauty-industry-news/wellness/bala-teams-up-ulta-beauty-1239505877/"
     },
     {
-      "titre": "Hannah Einbinder’s Style Through the Years: Golden Globes Red Carpets and More",
-      "desc": "",
-      "url": "https://wwd.com/pop-culture/celebrity-news/hannah-einbinder-style-through-the-years-red-carpet-1239497622/"
-    },
-    {
       "titre": "Harry Potter : 5 choses à faire à Londres quand on est fan de la saga",
       "desc": "",
       "url": "https://numero.com/lifestyle/harry-potter-londres-activites/"
-    },
-    {
-      "titre": "The Best Chanel Red Carpet Looks Throughout History",
-      "desc": "",
-      "url": "https://wwd.com/pop-culture/celebrity-news/chanel-red-carpet-history-1239509442/"
     }
   ]
 }
