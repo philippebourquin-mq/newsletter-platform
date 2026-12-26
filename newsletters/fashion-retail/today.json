@@ -1,39 +1,35 @@
 {
-  "date": "2026-12-25",
-  "date_longue": "Vendredi 25 décembre 2026",
-  "chapeau": "Édition du Vendredi 25 décembre 2026.",
+  "date": "2026-12-26",
+  "date_longue": "Samedi 26 décembre 2026",
+  "chapeau": "Édition du Samedi 26 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-25-001",
+      "id": "2026-12-26-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "🔄 multi-sources",
-      "titre": "Ingka continues smaller shop format expansion with 200 Ikea shops planned",
+      "confiance": "✅ source primaire",
+      "titre": "Recyclage des chaussures, que deviennent les paires après la collecte ?",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Retail Gazette",
-          "url": "https://www.retailgazette.co.uk/blog/2026/12/ingka-200-ikea-shops-planned/"
-        },
-        {
-          "nom": "Retail Dive",
-          "url": "https://www.retaildive.com/news/ikea-opening-three-hundred-small-format-stores/886444/"
+          "nom": "Journal du Textile",
+          "url": "https://www.journaldutextile.com/recyclage-chaussures"
         }
       ]
     },
     {
-      "id": "2026-12-25-002",
+      "id": "2026-12-26-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "J.C. Penney falls further behind as Q3 sales plummet",
+      "titre": "Quel modèle de coiffure au carré choisir pour une femme de 70 ans ?",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Retail Dive",
-          "url": "https://www.retaildive.com/news/jc-penney-falls-further-behind-q3-sales-plummet/886692/"
+          "nom": "Journal du Textile",
+          "url": "https://www.journaldutextile.com/modele-coiffure-pour-femme-de-70-ans-carre"
         }
       ]
     }
