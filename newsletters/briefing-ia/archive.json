@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-26",
+    "date_longue": "Samedi 26 décembre 2026",
+    "fichier": "newsletter-2026-12-26.html",
+    "is_today": true,
+    "categories": [
+      "fonctionnel"
+    ],
+    "news": [
+      {
+        "titre": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      },
+      {
+        "titre": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "date_longue": "Vendredi 25 décembre 2026",
     "fichier": "newsletter-2026-12-25.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "fonctionnel"
     ],

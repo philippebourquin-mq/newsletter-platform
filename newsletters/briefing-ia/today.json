@@ -1,57 +1,71 @@
 {
-  "date": "2026-12-25",
-  "date_longue": "Vendredi 25 décembre 2026",
-  "chapeau": "Édition du Vendredi 25 décembre 2026.",
+  "date": "2026-12-26",
+  "date_longue": "Samedi 26 décembre 2026",
+  "chapeau": "Édition du Samedi 26 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-25-001",
+      "id": "2026-12-26-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "🔄 multi-sources",
-      "titre": "AI in science: 5 existential questions, answered",
+      "titre": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "MIT Technology Review - AI",
-          "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+          "nom": "The Verge AI",
+          "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
         },
         {
-          "nom": "MIT Technology Review - AI",
-          "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
+          "nom": "The Verge AI",
+          "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale"
+        },
+        {
+          "nom": "The Verge AI",
+          "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale"
+        },
+        {
+          "nom": "The Verge AI",
+          "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026"
         }
       ]
     },
     {
-      "id": "2026-12-25-002",
+      "id": "2026-12-26-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "🔄 multi-sources",
-      "titre": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "confiance": "✅ source primaire",
+      "titre": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-        },
-        {
           "nom": "The Decoder",
-          "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/"
+          "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/"
         }
       ]
     }
   ],
   "radar": [
     {
+      "titre": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "desc": "",
+      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
+    },
+    {
+      "titre": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "desc": "",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+    },
+    {
       "titre": "New text models aim to fool AI detectors into thinking a human wrote the text",
       "desc": "",
       "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/"
     },
     {
-      "titre": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "titre": "2026 was the year AI pace-quitting became a thing",
       "desc": "",
-      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
     },
     {
       "titre": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -59,19 +73,9 @@
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
     },
     {
-      "titre": "Maybe your AI setup doesn't need a whole team of agents after all",
+      "titre": "Tiny trackers are unlocking the lives of insects",
       "desc": "",
-      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/"
-    },
-    {
-      "titre": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "desc": "",
-      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
-    },
-    {
-      "titre": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "desc": "",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
     }
   ]
 }
