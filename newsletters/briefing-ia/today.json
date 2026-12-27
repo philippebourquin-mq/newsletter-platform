@@ -1,57 +1,52 @@
 {
-  "date": "2026-12-26",
-  "date_longue": "Samedi 26 décembre 2026",
-  "chapeau": "Édition du Samedi 26 décembre 2026.",
+  "date": "2026-12-27",
+  "date_longue": "Dimanche 27 décembre 2026",
+  "chapeau": "Édition du Dimanche 27 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-26-001",
+      "id": "2026-12-27-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "🔄 multi-sources",
-      "titre": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "titre": "The Download: The year’s worst tech and biology’s AI reckoning",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "The Verge AI",
-          "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
+          "nom": "MIT Technology Review - AI",
+          "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
         },
         {
-          "nom": "The Verge AI",
-          "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale"
-        },
-        {
-          "nom": "The Verge AI",
-          "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale"
-        },
-        {
-          "nom": "The Verge AI",
-          "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026"
+          "nom": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
         }
       ]
     },
     {
-      "id": "2026-12-26-002",
+      "id": "2026-12-27-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "✅ source primaire",
-      "titre": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+      "confiance": "🔄 multi-sources",
+      "titre": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "The Decoder",
-          "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/"
+          "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/"
+        },
+        {
+          "nom": "The Decoder",
+          "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/"
         }
-      ]
+      ],
+      "rebond_de": {
+        "titre": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+        "date": "2026-12-24"
+      }
     }
   ],
   "radar": [
-    {
-      "titre": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "desc": "",
-      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
-    },
     {
       "titre": "Meta ordered to stop selling smart glasses in the Netherlands",
       "desc": "",
@@ -68,14 +63,19 @@
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
     },
     {
-      "titre": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "titre": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "desc": "",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
     },
     {
-      "titre": "Tiny trackers are unlocking the lives of insects",
+      "titre": "One company says Congress just gave it a green light for deep-sea mining",
       "desc": "",
-      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
+    },
+    {
+      "titre": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "desc": "",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs"
     }
   ]
 }
