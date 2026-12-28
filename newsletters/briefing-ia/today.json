@@ -1,56 +1,44 @@
 {
-  "date": "2026-12-27",
-  "date_longue": "Dimanche 27 décembre 2026",
-  "chapeau": "Édition du Dimanche 27 décembre 2026.",
+  "date": "2026-12-28",
+  "date_longue": "Lundi 28 décembre 2026",
+  "chapeau": "Édition du Lundi 28 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-27-001",
+      "id": "2026-12-28-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "🔄 multi-sources",
-      "titre": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "confiance": "✅ source primaire",
+      "titre": "This invisible light could make indoor air safer",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "MIT Technology Review - AI",
-          "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
-        },
-        {
-          "nom": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+          "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
         }
       ]
     },
     {
-      "id": "2026-12-27-002",
+      "id": "2026-12-28-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "🔄 multi-sources",
-      "titre": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+      "confiance": "✅ source primaire",
+      "titre": "What’s next in space for 2027",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "The Decoder",
-          "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/"
-        },
-        {
-          "nom": "The Decoder",
-          "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/"
+          "nom": "MIT Technology Review - AI",
+          "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
         }
-      ],
-      "rebond_de": {
-        "titre": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
-        "date": "2026-12-24"
-      }
+      ]
     }
   ],
   "radar": [
     {
-      "titre": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "titre": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
       "desc": "",
-      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+      "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/"
     },
     {
       "titre": "New text models aim to fool AI detectors into thinking a human wrote the text",
@@ -58,24 +46,24 @@
       "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/"
     },
     {
-      "titre": "2026 was the year AI pace-quitting became a thing",
+      "titre": "Asia-Pacific ends 2026 on high cyber alert",
       "desc": "",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
     },
     {
-      "titre": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "titre": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
       "desc": "",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on"
     },
     {
-      "titre": "One company says Congress just gave it a green light for deep-sea mining",
+      "titre": "How China’s EVs became an existential threat to the US",
       "desc": "",
-      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit"
     },
     {
-      "titre": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "titre": "AI models think GPT-6.2 Astra is hilarious, humans don't",
       "desc": "",
-      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs"
+      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/"
     }
   ]
 }
