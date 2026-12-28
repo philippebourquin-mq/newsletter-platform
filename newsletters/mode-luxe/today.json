@@ -1,64 +1,68 @@
 {
-  "date": "2026-12-27",
-  "date_longue": "Dimanche 27 décembre 2026",
-  "chapeau": "Édition du Dimanche 27 décembre 2026.",
+  "date": "2026-12-28",
+  "date_longue": "Lundi 28 décembre 2026",
+  "chapeau": "Édition du Lundi 28 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-27-001",
+      "id": "2026-12-28-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "✅ source primaire",
-      "titre": "How Men’s Grooming Became the Red Carpet Underdog in 2026",
+      "confiance": "🔄 multi-sources",
+      "titre": "Kevin & Eniko Hart Bring Their Fashion A-Game Courtside with Their Children at Los Angeles Lakers Game",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "WWD",
-          "url": "https://wwd.com/pop-culture/celebrity-news/mens-grooming-red-carpet-2026-timothee-chalamet-1239496673/"
+          "url": "https://wwd.com/pop-culture/celebrity-news/kevin-eniko-hart-courtside-los-angeles-lakers-game-1239512447/"
+        },
+        {
+          "nom": "WWD",
+          "url": "https://wwd.com/footwear-news/shoe-trends/winnie-harlow-dsquared2-booties-los-angeles-lakers-game-1239513021/"
         }
       ]
     },
     {
-      "id": "2026-12-27-002",
+      "id": "2026-12-28-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Six Luxury Shoe Collaborations That Defined 2026",
+      "titre": "Dr. Idriss Skincare Is Entering the Retinol Game at Sephora",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "WWD",
-          "url": "https://wwd.com/footwear-news/shoe-trends/luxury-shoe-collaborations-2026-celine-reebok-1239506189/"
+          "url": "https://wwd.com/beauty-industry-news/skin-care/dr-idriss-skincare-retinol-cream-launch-sephora-1239508669/"
         }
       ]
     }
   ],
   "radar": [
     {
+      "titre": "Holiday Wrap: Retailers Praise Consumers and Overcome Macro Headwinds and the Weather",
+      "desc": "",
+      "url": "https://wwd.com/business-news/retail/2026-holiday-results-positive-macro-eco-headwinds-weather-1239511214/"
+    },
+    {
+      "titre": "Malik Frikah : l’acteur de L’Amour ouf qui préfère prendre son temps",
+      "desc": "",
+      "url": "https://numero.com/culture/cinema/malik-frikah-interview/"
+    },
+    {
+      "titre": "Louis Garrel brille dans le nouveau film de Nanni Moretti",
+      "desc": "",
+      "url": "https://numero.com/culture/cinema/les-coeurs-film-nanni-moretti-louis-garrel/"
+    },
+    {
       "titre": "Everybody Wants a Bite of the Big Apple",
       "desc": "",
       "url": "https://wwd.com/fashion-news/fashion-scoops/everybody-wants-a-bite-of-the-big-apple-in-fashion-2026-1239510806/"
     },
     {
-      "titre": "Hannah Einbinder’s Style Through the Years: Golden Globes Red Carpets and More",
+      "titre": "Saudi Arabia’s Fashion and Beauty Industry Reaches $34 Billion, Driving Economic Transformation",
       "desc": "",
-      "url": "https://wwd.com/pop-culture/celebrity-news/hannah-einbinder-style-through-the-years-red-carpet-1239497622/"
-    },
-    {
-      "titre": "Mariah Carey Doubles Up on Designer Boots from Gucci & Christian Louboutin While in Aspen",
-      "desc": "",
-      "url": "https://wwd.com/footwear-news/shoe-trends/mariah-carey-designer-boots-gucci-christian-louboutin-aspen-1239512528/"
-    },
-    {
-      "titre": "Kevin & Eniko Hart Bring Their Fashion A-Game Courtside with Their Children at Los Angeles Lakers Game",
-      "desc": "",
-      "url": "https://wwd.com/pop-culture/celebrity-news/kevin-eniko-hart-courtside-los-angeles-lakers-game-1239512447/"
-    },
-    {
-      "titre": "The 170-Year-Old BHV Department Store Is Closing",
-      "desc": "",
-      "url": "https://wwd.com/business-news/retail/170-year-old-bhv-department-store-close-1239512228/"
+      "url": "https://wwd.com/sourcing-journal/industry-news/saudi-arabias-fashion-industry-reaches-34-billion-1239512217/"
     }
   ]
 }
