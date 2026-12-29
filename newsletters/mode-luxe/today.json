@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-28",
-  "date_longue": "Lundi 28 décembre 2026",
-  "chapeau": "Édition du Lundi 28 décembre 2026.",
+  "date": "2026-12-29",
+  "date_longue": "Mardi 29 décembre 2026",
+  "chapeau": "Édition du Mardi 29 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-28-001",
+      "id": "2026-12-29-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "🔄 multi-sources",
-      "titre": "Kevin & Eniko Hart Bring Their Fashion A-Game Courtside with Their Children at Los Angeles Lakers Game",
+      "confiance": "✅ source primaire",
+      "titre": "Isabel Marant Parts Ways With Artistic Director Kim Bekker",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "WWD",
-          "url": "https://wwd.com/pop-culture/celebrity-news/kevin-eniko-hart-courtside-los-angeles-lakers-game-1239512447/"
-        },
-        {
-          "nom": "WWD",
-          "url": "https://wwd.com/footwear-news/shoe-trends/winnie-harlow-dsquared2-booties-los-angeles-lakers-game-1239513021/"
+          "url": "https://wwd.com/fashion-news/designer-luxury/isabel-marant-designer-change-kim-bekker-leaves-1239514433/"
         }
       ]
     },
     {
-      "id": "2026-12-28-002",
+      "id": "2026-12-29-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Dr. Idriss Skincare Is Entering the Retinol Game at Sephora",
+      "titre": "Louis Vuitton Goes Deep With Epi Collection",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "WWD",
-          "url": "https://wwd.com/beauty-industry-news/skin-care/dr-idriss-skincare-retinol-cream-launch-sephora-1239508669/"
+          "url": "https://wwd.com/accessories-news/leather-goods/louis-vuitton-epi-collection-leather-2027-1239503240/"
         }
-      ]
+      ],
+      "rebond_de": {
+        "titre": "De Chanel à Louis Vuitton, les collections de ski qui habillent les pistes cet hiver",
+        "date": "2026-12-15"
+      }
     }
   ],
   "radar": [
     {
-      "titre": "Holiday Wrap: Retailers Praise Consumers and Overcome Macro Headwinds and the Weather",
+      "titre": "Meet the Super-Sellers Driving TikTok Shop’s Creator Economy",
       "desc": "",
-      "url": "https://wwd.com/business-news/retail/2026-holiday-results-positive-macro-eco-headwinds-weather-1239511214/"
+      "url": "https://wwd.com/beauty-industry-news/beauty-features/top-tiktok-shop-affiliate-creators-beauty-fashion-1239511046/"
     },
     {
-      "titre": "Malik Frikah : l’acteur de L’Amour ouf qui préfère prendre son temps",
+      "titre": "Beauty Blitz Parent, GBI Holdings, Raises $15 Million as Live-Selling Business Soars on WhatNot",
       "desc": "",
-      "url": "https://numero.com/culture/cinema/malik-frikah-interview/"
+      "url": "https://wwd.com/beauty-industry-news/beauty-features/beauty-blitz-live-sales-investment-tiktok-whatnot-gbi-1239509225/"
     },
     {
-      "titre": "Louis Garrel brille dans le nouveau film de Nanni Moretti",
+      "titre": "Beauty’s Got Milk: The Most Recent Lactose-Inspired Launches by Haus Labs, E.l.f. Skin and More",
       "desc": "",
-      "url": "https://numero.com/culture/cinema/les-coeurs-film-nanni-moretti-louis-garrel/"
+      "url": "https://wwd.com/beauty-industry-news/beauty-features/most-recent-milky-beauty-launches-1239500773/"
     },
     {
-      "titre": "Everybody Wants a Bite of the Big Apple",
+      "titre": "EXCLUSIVE: Drake’s Better World Fragrance House Partners with Candlelight Concerts",
       "desc": "",
-      "url": "https://wwd.com/fashion-news/fashion-scoops/everybody-wants-a-bite-of-the-big-apple-in-fashion-2026-1239510806/"
+      "url": "https://wwd.com/beauty-industry-news/fragrance/drake-better-world-fragrance-partnership-1239508971/"
     },
     {
-      "titre": "Saudi Arabia’s Fashion and Beauty Industry Reaches $34 Billion, Driving Economic Transformation",
+      "titre": "The Best Chanel Red Carpet Looks Throughout History",
       "desc": "",
-      "url": "https://wwd.com/sourcing-journal/industry-news/saudi-arabias-fashion-industry-reaches-34-billion-1239512217/"
+      "url": "https://wwd.com/pop-culture/celebrity-news/chanel-red-carpet-history-1239509442/"
     }
   ]
 }
