@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-28",
-  "date_longue": "Lundi 28 décembre 2026",
-  "chapeau": "Édition du Lundi 28 décembre 2026.",
+  "date": "2026-12-29",
+  "date_longue": "Mardi 29 décembre 2026",
+  "chapeau": "Édition du Mardi 29 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-28-001",
+      "id": "2026-12-29-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "✅ source primaire",
-      "titre": "This invisible light could make indoor air safer",
+      "titre": "How will we know when we’ve found life beyond Earth?",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "MIT Technology Review - AI",
-          "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+          "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
         }
       ]
     },
     {
-      "id": "2026-12-28-002",
+      "id": "2026-12-29-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "✅ source primaire",
-      "titre": "What’s next in space for 2027",
+      "titre": "Four predictions for cybersecurity in 2027",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "MIT Technology Review - AI",
-          "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
+          "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
         }
       ]
     }
   ],
   "radar": [
     {
+      "titre": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+      "desc": "",
+      "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/"
+    },
+    {
+      "titre": "Amazon's Health AI points out potential security flaws in its own code",
+      "desc": "",
+      "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/"
+    },
+    {
       "titre": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
       "desc": "",
       "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/"
     },
     {
+      "titre": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "desc": "",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+    },
+    {
+      "titre": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "desc": "",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    },
+    {
       "titre": "New text models aim to fool AI detectors into thinking a human wrote the text",
       "desc": "",
       "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/"
-    },
-    {
-      "titre": "Asia-Pacific ends 2026 on high cyber alert",
-      "desc": "",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
-    },
-    {
-      "titre": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "desc": "",
-      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on"
-    },
-    {
-      "titre": "How China’s EVs became an existential threat to the US",
-      "desc": "",
-      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit"
-    },
-    {
-      "titre": "AI models think GPT-6.2 Astra is hilarious, humans don't",
-      "desc": "",
-      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/"
     }
   ]
 }
