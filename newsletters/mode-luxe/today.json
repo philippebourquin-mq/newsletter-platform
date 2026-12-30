@@ -1,44 +1,59 @@
 {
-  "date": "2026-12-29",
-  "date_longue": "Mardi 29 décembre 2026",
-  "chapeau": "Édition du Mardi 29 décembre 2026.",
+  "date": "2026-12-30",
+  "date_longue": "Mercredi 30 décembre 2026",
+  "chapeau": "Édition du Mercredi 30 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-29-001",
+      "id": "2026-12-30-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "✅ source primaire",
-      "titre": "Isabel Marant Parts Ways With Artistic Director Kim Bekker",
+      "confiance": "🔄 multi-sources",
+      "titre": "Beauty’s Got Milk: The Most Recent Lactose-Inspired Launches by Haus Labs, E.l.f. Skin and More",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "WWD",
-          "url": "https://wwd.com/fashion-news/designer-luxury/isabel-marant-designer-change-kim-bekker-leaves-1239514433/"
+          "url": "https://wwd.com/beauty-industry-news/beauty-features/most-recent-milky-beauty-launches-1239500773/"
+        },
+        {
+          "nom": "WWD",
+          "url": "https://wwd.com/beauty-industry-news/beauty-features/y2k-golden-globes-beauty-looks-1239504129/"
         }
       ]
     },
     {
-      "id": "2026-12-29-002",
+      "id": "2026-12-30-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Louis Vuitton Goes Deep With Epi Collection",
+      "titre": "From the ‘Dune’ Cast to a CNN Anchor, These Are the Best-Dressed People of 2026",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "WWD",
-          "url": "https://wwd.com/accessories-news/leather-goods/louis-vuitton-epi-collection-leather-2027-1239503240/"
+          "url": "https://wwd.com/pop-culture/celebrity-news/best-dressed-people-of-2026-1239513908/"
         }
-      ],
-      "rebond_de": {
-        "titre": "De Chanel à Louis Vuitton, les collections de ski qui habillent les pistes cet hiver",
-        "date": "2026-12-15"
-      }
+      ]
     }
   ],
   "radar": [
+    {
+      "titre": "Step Into Perfumer Henry Jacques’ New Store in Milan",
+      "desc": "",
+      "url": "https://wwd.com/beauty-industry-news/fragrance/henry-jacques-artisanal-perfumer-fragrance-milan-store-ceo-1239514453/"
+    },
+    {
+      "titre": "From the Archive: Framing Fashion in Protests Past and Present",
+      "desc": "",
+      "url": "https://wwd.com/fashion-news/fashion-features/framing-fashion-in-protests-past-and-present-archive-1239514559/"
+    },
+    {
+      "titre": "Car Crash : les origines tragiques d’une performance hors norme signée Jim Dine",
+      "desc": "",
+      "url": "https://numero.com/art/numero-art/jim-dine-car-crash-performance-voiture/"
+    },
     {
       "titre": "Meet the Super-Sellers Driving TikTok Shop’s Creator Economy",
       "desc": "",
@@ -48,21 +63,6 @@
       "titre": "Beauty Blitz Parent, GBI Holdings, Raises $15 Million as Live-Selling Business Soars on WhatNot",
       "desc": "",
       "url": "https://wwd.com/beauty-industry-news/beauty-features/beauty-blitz-live-sales-investment-tiktok-whatnot-gbi-1239509225/"
-    },
-    {
-      "titre": "Beauty’s Got Milk: The Most Recent Lactose-Inspired Launches by Haus Labs, E.l.f. Skin and More",
-      "desc": "",
-      "url": "https://wwd.com/beauty-industry-news/beauty-features/most-recent-milky-beauty-launches-1239500773/"
-    },
-    {
-      "titre": "EXCLUSIVE: Drake’s Better World Fragrance House Partners with Candlelight Concerts",
-      "desc": "",
-      "url": "https://wwd.com/beauty-industry-news/fragrance/drake-better-world-fragrance-partnership-1239508971/"
-    },
-    {
-      "titre": "The Best Chanel Red Carpet Looks Throughout History",
-      "desc": "",
-      "url": "https://wwd.com/pop-culture/celebrity-news/chanel-red-carpet-history-1239509442/"
     }
   ]
 }
