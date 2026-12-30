@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-30",
+    "date_longue": "Mercredi 30 décembre 2026",
+    "fichier": "newsletter-2026-12-30.html",
+    "is_today": true,
+    "categories": [
+      "tendances"
+    ],
+    "news": [
+      {
+        "titre": "Recyclage du linge de maison, comment sont triés les draps et les serviettes ?",
+        "categorie": "tendances",
+        "label": "Tendances"
+      },
+      {
+        "titre": "Offrir à Noël une initiation aux métiers de la matière à Bordeaux",
+        "categorie": "tendances",
+        "label": "Tendances"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "date_longue": "Mardi 29 décembre 2026",
     "fichier": "newsletter-2026-12-29.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "tendances"
     ],
