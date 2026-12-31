@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-31",
+    "date_longue": "Jeudi 31 décembre 2026",
+    "fichier": "newsletter-2026-12-31.html",
+    "is_today": true,
+    "categories": [
+      "fonctionnel"
+    ],
+    "news": [
+      {
+        "titre": "Washington's latest encryption warning names the algorithms companies should replace first",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      },
+      {
+        "titre": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "date_longue": "Mercredi 30 décembre 2026",
     "fichier": "newsletter-2026-12-30.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "fonctionnel"
     ],

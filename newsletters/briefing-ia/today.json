@@ -1,52 +1,58 @@
 {
-  "date": "2026-12-30",
-  "date_longue": "Mercredi 30 décembre 2026",
-  "chapeau": "Édition du Mercredi 30 décembre 2026.",
+  "date": "2026-12-31",
+  "date_longue": "Jeudi 31 décembre 2026",
+  "chapeau": "Édition du Jeudi 31 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-30-001",
+      "id": "2026-12-31-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "🔄 multi-sources",
-      "titre": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
-      "sources": [
-        {
-          "nom": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
-        },
-        {
-          "nom": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-30-002",
-      "num": 2,
-      "categorie": "fonctionnel",
-      "label": "Fonctionnel",
-      "confiance": "🔄 multi-sources",
-      "titre": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+      "confiance": "✅ source primaire",
+      "titre": "Washington's latest encryption warning names the algorithms companies should replace first",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "The Decoder",
-          "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/"
+          "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-002",
+      "num": 2,
+      "categorie": "fonctionnel",
+      "label": "Fonctionnel",
+      "confiance": "🔄 multi-sources",
+      "titre": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+      "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
+      "sources": [
+        {
+          "nom": "The Decoder",
+          "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/"
         },
         {
           "nom": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
         },
         {
-          "nom": "The Verge AI",
-          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+          "nom": "The Decoder",
+          "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "titre": "The EPA won’t pull the plug on its online archive just yet",
+      "desc": "",
+      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
+    },
+    {
+      "titre": "Anthropic faces criticism over hidden data collection in Claude apps",
+      "desc": "",
+      "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/"
+    },
     {
       "titre": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
       "desc": "",
@@ -66,16 +72,6 @@
       "titre": "Trump’s strikes on Cuba put key energy shipping routes at risk",
       "desc": "",
       "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
-    },
-    {
-      "titre": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
-      "desc": "",
-      "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/"
-    },
-    {
-      "titre": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "desc": "",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
     }
   ]
 }
