@@ -1,64 +1,38 @@
 {
-  "date": "2026-12-30",
-  "date_longue": "Mercredi 30 décembre 2026",
-  "chapeau": "Édition du Mercredi 30 décembre 2026.",
+  "date": "2026-12-31",
+  "date_longue": "Jeudi 31 décembre 2026",
+  "chapeau": "Édition du Jeudi 31 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-30-001",
+      "id": "2026-12-31-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Recyclage du linge de maison, comment sont triés les draps et les serviettes ?",
+      "titre": "Maquillage bio, comment lire les labels et les ingrédients sur l’emballage ?",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "Journal du Textile",
-          "url": "https://www.journaldutextile.com/recyclage-linge-de-maison"
+          "url": "https://www.journaldutextile.com/maquillage-bio"
         }
       ]
     },
     {
-      "id": "2026-12-30-002",
+      "id": "2026-12-31-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Offrir à Noël une initiation aux métiers de la matière à Bordeaux",
+      "titre": "DXL calls off merger with plus-apparel conglomerate FullBeauty",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Journal du Textile",
-          "url": "https://www.journaldutextile.com/initiation-metiers-matiere-bordeaux-noel"
+          "nom": "Retail Dive",
+          "url": "https://www.retaildive.com/news/dxl-calls-off-merger-with-plus-apparel-conglomerate-fullbeauty/886809/"
         }
       ]
     }
   ],
-  "radar": [
-    {
-      "titre": "GLP-1 boom creates fresh demand for activewear, occasion wear",
-      "desc": "",
-      "url": "https://www.just-style.com/news/glp-1-boom-demand-for-activewear-and-occasion-wear/"
-    },
-    {
-      "titre": "Primark-backed review flags gaps in Bangladesh garment worker helpline",
-      "desc": "",
-      "url": "https://www.just-style.com/news/bangladesh-garment-workers-helpline/"
-    },
-    {
-      "titre": "Week in review: Why is ‘polyester’ 2026’s top insult?",
-      "desc": "",
-      "url": "https://www.just-style.com/comment/week-in-review-why-is-polyester-2026s-top-insult/"
-    },
-    {
-      "titre": "Best of 2026: The five biggest supply chain and sustainability moments",
-      "desc": "",
-      "url": "https://www.retailgazette.co.uk/blog/2026/12/best-of-2026-supply-chain/"
-    },
-    {
-      "titre": "Amazon finds an outside shopping bot it can live with",
-      "desc": "",
-      "url": "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/"
-    }
-  ]
+  "radar": []
 }
