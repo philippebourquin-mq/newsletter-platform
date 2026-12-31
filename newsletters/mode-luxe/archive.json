@@ -1,9 +1,30 @@
 [
   {
+    "date": "2026-12-31",
+    "date_longue": "Jeudi 31 décembre 2026",
+    "fichier": "newsletter-2026-12-31.html",
+    "is_today": true,
+    "categories": [
+      "tendances"
+    ],
+    "news": [
+      {
+        "titre": "A Look at Burberry’s 2026 Textbook Turnaround Plan",
+        "categorie": "tendances",
+        "label": "Tendances"
+      },
+      {
+        "titre": "From the Archive: Designing New Year’s Goals",
+        "categorie": "tendances",
+        "label": "Tendances"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "date_longue": "Mercredi 30 décembre 2026",
     "fichier": "newsletter-2026-12-30.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "tendances"
     ],

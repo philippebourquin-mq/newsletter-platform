@@ -1,44 +1,50 @@
 {
-  "date": "2026-12-30",
-  "date_longue": "Mercredi 30 décembre 2026",
-  "chapeau": "Édition du Mercredi 30 décembre 2026.",
+  "date": "2026-12-31",
+  "date_longue": "Jeudi 31 décembre 2026",
+  "chapeau": "Édition du Jeudi 31 décembre 2026.",
   "news": [
     {
-      "id": "2026-12-30-001",
+      "id": "2026-12-31-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
-      "confiance": "🔄 multi-sources",
-      "titre": "Beauty’s Got Milk: The Most Recent Lactose-Inspired Launches by Haus Labs, E.l.f. Skin and More",
+      "confiance": "✅ source primaire",
+      "titre": "A Look at Burberry’s 2026 Textbook Turnaround Plan",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "WWD",
-          "url": "https://wwd.com/beauty-industry-news/beauty-features/most-recent-milky-beauty-launches-1239500773/"
-        },
-        {
-          "nom": "WWD",
-          "url": "https://wwd.com/beauty-industry-news/beauty-features/y2k-golden-globes-beauty-looks-1239504129/"
+          "url": "https://wwd.com/business-news/marketing-promotion/burberry-2026-170th-anniversary-turnaround-game-plan-1239514428/"
         }
       ]
     },
     {
-      "id": "2026-12-30-002",
+      "id": "2026-12-31-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "From the ‘Dune’ Cast to a CNN Anchor, These Are the Best-Dressed People of 2026",
+      "titre": "From the Archive: Designing New Year’s Goals",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "WWD",
-          "url": "https://wwd.com/pop-culture/celebrity-news/best-dressed-people-of-2026-1239513908/"
+          "url": "https://wwd.com/fashion-news/fashion-scoops/designing-new-years-goals-archive-1239515159/"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "titre": "Cinéma, jeux vidéo et fantômes : l’étrange rencontre entre Nicolas Winding Refn et Hideo Kojima",
+      "desc": "",
+      "url": "https://numero.com/art/art-art/nicolas-winding-refn-hideo-kojima-prada-exposition/"
+    },
+    {
+      "titre": "Où sortir à Paris ? Au Bus Palladium, une adresse culte qui se réinvente",
+      "desc": "",
+      "url": "https://numero.com/lifestyle/club-bus-palladium-paris-pigalle/"
+    },
     {
       "titre": "Step Into Perfumer Henry Jacques’ New Store in Milan",
       "desc": "",
@@ -50,19 +56,9 @@
       "url": "https://wwd.com/fashion-news/fashion-features/framing-fashion-in-protests-past-and-present-archive-1239514559/"
     },
     {
-      "titre": "Car Crash : les origines tragiques d’une performance hors norme signée Jim Dine",
+      "titre": "Jeff Bezos’ Designer Sunglasses Have an Amazon Alternative (Of Course) and They’re On Sale for $8",
       "desc": "",
-      "url": "https://numero.com/art/numero-art/jim-dine-car-crash-performance-voiture/"
-    },
-    {
-      "titre": "Meet the Super-Sellers Driving TikTok Shop’s Creator Economy",
-      "desc": "",
-      "url": "https://wwd.com/beauty-industry-news/beauty-features/top-tiktok-shop-affiliate-creators-beauty-fashion-1239511046/"
-    },
-    {
-      "titre": "Beauty Blitz Parent, GBI Holdings, Raises $15 Million as Live-Selling Business Soars on WhatNot",
-      "desc": "",
-      "url": "https://wwd.com/beauty-industry-news/beauty-features/beauty-blitz-live-sales-investment-tiktok-whatnot-gbi-1239509225/"
+      "url": "https://wwd.com/shop/shop-fashion/jeff-bezos-aviator-pilot-sunglasses-dupe-amazon-buy-online-1239516786/"
     }
   ]
 }
