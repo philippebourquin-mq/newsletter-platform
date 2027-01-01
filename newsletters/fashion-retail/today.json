@@ -1,38 +1,54 @@
 {
-  "date": "2026-12-31",
-  "date_longue": "Jeudi 31 décembre 2026",
-  "chapeau": "Édition du Jeudi 31 décembre 2026.",
+  "date": "2027-01-01",
+  "date_longue": "Vendredi 1 janvier 2027",
+  "chapeau": "Édition du Vendredi 1 janvier 2027.",
   "news": [
     {
-      "id": "2026-12-31-001",
+      "id": "2027-01-01-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Maquillage bio, comment lire les labels et les ingrédients sur l’emballage ?",
+      "titre": "Personnaliser les parcours clients grâce à l’IA générative",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Journal du Textile",
-          "url": "https://www.journaldutextile.com/maquillage-bio"
+          "nom": "LSA Conso",
+          "url": "https://www.lsa-conso.fr/personnaliser-les-parcours-clients-grace-a-l-ia-generative,456861"
         }
       ]
     },
     {
-      "id": "2026-12-31-002",
+      "id": "2027-01-01-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "DXL calls off merger with plus-apparel conglomerate FullBeauty",
+      "titre": "Will ChatGPT make buying roles obsolete?",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Retail Dive",
-          "url": "https://www.retaildive.com/news/dxl-calls-off-merger-with-plus-apparel-conglomerate-fullbeauty/886809/"
+          "nom": "Drapers",
+          "url": "https://www.drapersonline.com/insight/chatgpt-vs-human-creativity-will-buying-roles-become-obsolete"
         }
       ]
     }
   ],
-  "radar": []
+  "radar": [
+    {
+      "titre": "The product of intelligence: how AI is reshaping fashion merchandising",
+      "desc": "",
+      "url": "https://www.drapersonline.com/topics/digital-and-tech/headline-how-ai-is-reshaping-fashion-merchandising"
+    },
+    {
+      "titre": "Food-X va rentabiliser le e-commerce de Carrefour",
+      "desc": "",
+      "url": "https://www.lineaires.com/la-distribution/food-x-va-rentabiliser-le-e-commerce-de-carrefour"
+    },
+    {
+      "titre": "Viral Clothing Company Trend 2026: Future Insights",
+      "desc": "",
+      "url": "https://www.accio.com/business/viral-clothing-company-trend-2026"
+    }
+  ]
 }
