@@ -1,43 +1,35 @@
 {
-  "date": "2026-12-31",
-  "date_longue": "Jeudi 31 décembre 2026",
-  "chapeau": "Édition du Jeudi 31 décembre 2026.",
+  "date": "2027-01-01",
+  "date_longue": "Vendredi 1 janvier 2027",
+  "chapeau": "Édition du Vendredi 1 janvier 2027.",
   "news": [
     {
-      "id": "2026-12-31-001",
+      "id": "2027-01-01-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "✅ source primaire",
-      "titre": "Washington's latest encryption warning names the algorithms companies should replace first",
+      "titre": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "The Decoder",
-          "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/"
+          "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
         }
       ]
     },
     {
-      "id": "2026-12-31-002",
+      "id": "2027-01-01-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "🔄 multi-sources",
-      "titre": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+      "confiance": "✅ source primaire",
+      "titre": "Until breathing feels good",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "The Decoder",
-          "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/"
-        },
-        {
-          "nom": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
-        },
-        {
-          "nom": "The Decoder",
-          "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/"
+          "nom": "MIT Technology Review - AI",
+          "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/"
         }
       ]
     }
@@ -49,29 +41,29 @@
       "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
     },
     {
-      "titre": "Anthropic faces criticism over hidden data collection in Claude apps",
+      "titre": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
       "desc": "",
-      "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/"
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/"
     },
     {
-      "titre": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+      "titre": "AI is coming up with math that even experts find strange",
       "desc": "",
-      "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/"
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
     },
     {
-      "titre": "Amazon's Health AI points out potential security flaws in its own code",
+      "titre": "The AI graveyard: a running list of projects and startups that didn’t make it",
       "desc": "",
-      "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/"
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
     },
     {
-      "titre": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "titre": "What made California storms bad enough to postpone the Rose Parade",
       "desc": "",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
     },
     {
-      "titre": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "titre": "2026: a year in art on The Verge",
       "desc": "",
-      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+      "url": "https://www.theverge.com/tech/1063368/art-2026-best"
     }
   ]
 }

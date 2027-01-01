@@ -1,9 +1,30 @@
 [
   {
+    "date": "2027-01-01",
+    "date_longue": "Vendredi 1 janvier 2027",
+    "fichier": "newsletter-2027-01-01.html",
+    "is_today": true,
+    "categories": [
+      "fonctionnel"
+    ],
+    "news": [
+      {
+        "titre": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      },
+      {
+        "titre": "Until breathing feels good",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "date_longue": "Jeudi 31 décembre 2026",
     "fichier": "newsletter-2026-12-31.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "fonctionnel"
     ],
