@@ -1,9 +1,30 @@
 [
   {
+    "date": "2027-01-02",
+    "date_longue": "Samedi 2 janvier 2027",
+    "fichier": "newsletter-2027-01-02.html",
+    "is_today": true,
+    "categories": [
+      "tendances"
+    ],
+    "news": [
+      {
+        "titre": "Rita Ora Gleams in Glossy Winter Ensemble at Dick Clark’s New Year’s Rockin’ Eve Press Conference",
+        "categorie": "tendances",
+        "label": "Tendances"
+      },
+      {
+        "titre": "Augustinus Bader takes sun care to the slopes with Moncler",
+        "categorie": "tendances",
+        "label": "Tendances"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "date_longue": "Vendredi 1 janvier 2027",
     "fichier": "newsletter-2027-01-01.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "tendances"
     ],
