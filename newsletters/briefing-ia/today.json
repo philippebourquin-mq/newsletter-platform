@@ -1,69 +1,77 @@
 {
-  "date": "2027-01-01",
-  "date_longue": "Vendredi 1 janvier 2027",
-  "chapeau": "Édition du Vendredi 1 janvier 2027.",
+  "date": "2027-01-02",
+  "date_longue": "Samedi 2 janvier 2027",
+  "chapeau": "Édition du Samedi 2 janvier 2027.",
   "news": [
     {
-      "id": "2027-01-01-001",
+      "id": "2027-01-02-001",
       "num": 1,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
       "confiance": "✅ source primaire",
-      "titre": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+      "titre": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
           "nom": "The Decoder",
-          "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
+          "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/"
         }
-      ]
+      ],
+      "rebond_de": {
+        "titre": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+        "date": "2026-12-24"
+      }
     },
     {
-      "id": "2027-01-01-002",
+      "id": "2027-01-02-002",
       "num": 2,
       "categorie": "fonctionnel",
       "label": "Fonctionnel",
-      "confiance": "✅ source primaire",
-      "titre": "Until breathing feels good",
+      "confiance": "🔄 multi-sources",
+      "titre": "Google pulls yet another Pixel AI feature that it hyped at launch",
       "body": "Signal important dans le domaine fonctionnel. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "MIT Technology Review - AI",
-          "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/"
+          "nom": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+        },
+        {
+          "nom": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
         }
       ]
     }
   ],
   "radar": [
     {
-      "titre": "The EPA won’t pull the plug on its online archive just yet",
+      "titre": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
       "desc": "",
-      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
+      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
     },
     {
-      "titre": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+      "titre": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
       "desc": "",
-      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/"
+      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/"
     },
     {
-      "titre": "AI is coming up with math that even experts find strange",
+      "titre": "How to regain control of your feed if you’re sticking with social media",
       "desc": "",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
     },
     {
-      "titre": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "titre": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
       "desc": "",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+      "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/"
     },
     {
-      "titre": "What made California storms bad enough to postpone the Rose Parade",
+      "titre": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
       "desc": "",
-      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
+      "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/"
     },
     {
-      "titre": "2026: a year in art on The Verge",
+      "titre": "Plaud says a hacker may have accessed your private recordings and conversations",
       "desc": "",
-      "url": "https://www.theverge.com/tech/1063368/art-2026-best"
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
     }
   ]
 }

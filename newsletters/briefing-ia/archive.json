@@ -1,9 +1,30 @@
 [
   {
+    "date": "2027-01-02",
+    "date_longue": "Samedi 2 janvier 2027",
+    "fichier": "newsletter-2027-01-02.html",
+    "is_today": true,
+    "categories": [
+      "fonctionnel"
+    ],
+    "news": [
+      {
+        "titre": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      },
+      {
+        "titre": "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "categorie": "fonctionnel",
+        "label": "Fonctionnel"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "date_longue": "Vendredi 1 janvier 2027",
     "fichier": "newsletter-2027-01-01.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "fonctionnel"
     ],
