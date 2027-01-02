@@ -1,40 +1,59 @@
 {
-  "date": "2027-01-01",
-  "date_longue": "Vendredi 1 janvier 2027",
-  "chapeau": "Édition du Vendredi 1 janvier 2027.",
+  "date": "2027-01-02",
+  "date_longue": "Samedi 2 janvier 2027",
+  "chapeau": "Édition du Samedi 2 janvier 2027.",
   "news": [
     {
-      "id": "2027-01-01-001",
+      "id": "2027-01-02-001",
       "num": 1,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Personnaliser les parcours clients grâce à l’IA générative",
+      "titre": "Coupe de cheveux mi-longue avec dégradé effilé et frange à 60 ans, comment la choisir ?",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "LSA Conso",
-          "url": "https://www.lsa-conso.fr/personnaliser-les-parcours-clients-grace-a-l-ia-generative,456861"
+          "nom": "Journal du Textile",
+          "url": "https://www.journaldutextile.com/coupe-cheveux-mi-long-degrade-effile-avec-frange-60-ans"
         }
-      ]
+      ],
+      "rebond_de": {
+        "titre": "Cheveux courts méchés, où placer les touches de lumière selon la coupe ?",
+        "date": "2026-12-29"
+      }
     },
     {
-      "id": "2027-01-01-002",
+      "id": "2027-01-02-002",
       "num": 2,
       "categorie": "tendances",
       "label": "Tendances",
       "confiance": "✅ source primaire",
-      "titre": "Will ChatGPT make buying roles obsolete?",
+      "titre": "H&M Competitors & Alternatives (2026)",
       "body": "Signal important dans le domaine tendances. Consultez les sources pour les détails complets de cette annonce.",
       "sources": [
         {
-          "nom": "Drapers",
-          "url": "https://www.drapersonline.com/insight/chatgpt-vs-human-creativity-will-buying-roles-become-obsolete"
+          "nom": "Zara H&M Primark",
+          "url": "https://www.zoominfo.com/competitors/h--m-hennes--mauritz-ab/407785951"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "titre": "Code promo Kare > 10% de réduction - avr. 2026",
+      "desc": "",
+      "url": "https://www.poulpeo.com/reductions-kare-click.htm"
+    },
+    {
+      "titre": "Marché des textiles de maison en France - Taille, part et analyse du secteur",
+      "desc": "",
+      "url": "https://www.mordorintelligence.com/fr/industry-reports/france-home-textile-market"
+    },
+    {
+      "titre": "IA, le chamboule-tout des formations d'ingénieurs",
+      "desc": "",
+      "url": "https://www.lenouveleconomiste.fr/lesdossiers/ia-le-chamboule-tout-des-formations-dingenieurs"
+    },
     {
       "titre": "The product of intelligence: how AI is reshaping fashion merchandising",
       "desc": "",
@@ -44,11 +63,6 @@
       "titre": "Food-X va rentabiliser le e-commerce de Carrefour",
       "desc": "",
       "url": "https://www.lineaires.com/la-distribution/food-x-va-rentabiliser-le-e-commerce-de-carrefour"
-    },
-    {
-      "titre": "Viral Clothing Company Trend 2026: Future Insights",
-      "desc": "",
-      "url": "https://www.accio.com/business/viral-clothing-company-trend-2026"
     }
   ]
 }

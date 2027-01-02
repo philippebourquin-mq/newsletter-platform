@@ -1,9 +1,30 @@
 [
   {
+    "date": "2027-01-02",
+    "date_longue": "Samedi 2 janvier 2027",
+    "fichier": "newsletter-2027-01-02.html",
+    "is_today": true,
+    "categories": [
+      "tendances"
+    ],
+    "news": [
+      {
+        "titre": "Coupe de cheveux mi-longue avec dégradé effilé et frange à 60 ans, comment la choisir ?",
+        "categorie": "tendances",
+        "label": "Tendances"
+      },
+      {
+        "titre": "H&M Competitors & Alternatives (2026)",
+        "categorie": "tendances",
+        "label": "Tendances"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "date_longue": "Vendredi 1 janvier 2027",
     "fichier": "newsletter-2027-01-01.html",
-    "is_today": true,
+    "is_today": false,
     "categories": [
       "tendances"
     ],
